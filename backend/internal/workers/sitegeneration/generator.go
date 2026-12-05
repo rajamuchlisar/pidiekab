@@ -219,8 +219,8 @@ func (g *Generator) Generate(ctx context.Context, targetDir string) error {
 	}
 
 	// 7. Render Root Redirect index.html (redirects / to /id/)
-	rootTitle := "PidieKab — Eksplorasi Pidie, Pesona Pidie, Wisata Pidie, Kuliner Pidie & Budaya Kabupaten Pidie"
-	rootDesc := "Portal independen eksplorasi dan pesona Kabupaten Pidie. Panduan lengkap destinasi wisata Pidie, ragam kuliner khas, cagar budaya, dan warisan sejarah Tanah Pedir, Aceh."
+	rootTitle := "PidieKab — Portal Wisata, Kuliner & Budaya Kabupaten Pidie"
+	rootDesc := "Portal independen wisata, kuliner khas, cagar budaya, dan informasi daerah Kabupaten Pidie (Tanah Pedir), Aceh. Bukan situs resmi pemerintah."
 	if siteCtx != nil && siteCtx.TaglineID != "" {
 		rootDesc = siteCtx.TaglineID
 	}
@@ -796,6 +796,38 @@ func buildHeaderNavHTML(
 			targetAttr = ` rel="nofollow noopener noreferrer"`
 		}
 
+		var subItems []ContentRender
+		if m.ItemType == "category" && m.TargetID != nil {
+			if cat, ok := cats[*m.TargetID]; ok {
+				for _, c := range contents {
+					if c.CategorySlug == cat.Slug {
+						subItems = append(subItems, c)
+					}
+				}
+			}
+		} else if strings.Contains(href, "/layanan-publik") || strings.Contains(href, "/public-services") {
+			for _, c := range contents {
+				if c.CategorySlug == "layanan-publik" || c.CategorySlug == "public-services" {
+					subItems = append(subItems, c)
+				}
+			}
+		}
+
+		if len(subItems) > 0 {
+			var subSb strings.Builder
+			subSb.WriteString(`<li class="header-nav-item has-dropdown">`)
+			subSb.WriteString(fmt.Sprintf(`<a href="%s"%s class="dropdown-trigger"><span>%s</span><svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>`, template.HTMLEscapeString(href), targetAttr, template.HTMLEscapeString(title)))
+			subSb.WriteString(`<ul class="header-dropdown-menu">`)
+			for idx, item := range subItems {
+				itemURL := fmt.Sprintf("/%s/%s/%s/", locale, item.CategorySlug, item.Slug)
+				numStr := fmt.Sprintf("%02d.", idx+1)
+				subSb.WriteString(fmt.Sprintf(`<li><a href="%s"><span class="sub-num">%s</span><span class="sub-title">%s</span></a></li>`, template.HTMLEscapeString(itemURL), numStr, template.HTMLEscapeString(item.Title)))
+			}
+			subSb.WriteString(`</ul></li>`)
+			sb.WriteString(subSb.String())
+		} else {
+			sb.WriteString(fmt.Sprintf(`<li class="header-nav-item"><a href="%s"%s>%s</a></li>`, template.HTMLEscapeString(href), targetAttr, template.HTMLEscapeString(title)))
+		}
 		sb.WriteString(fmt.Sprintf(`<li class="header-nav-item"><a href="%s"%s>%s</a></li>`, template.HTMLEscapeString(href), targetAttr, template.HTMLEscapeString(title)))
 	}
 
@@ -808,6 +840,27 @@ func buildHeaderNavHTML(
 		}
 		sb.WriteString(fmt.Sprintf(`<li class="header-nav-item"><a href="/%s/">%s</a></li>`, locale, homeText))
 		for _, cat := range cats {
+			var catSubItems []ContentRender
+			for _, c := range contents {
+				if c.CategorySlug == cat.Slug {
+					catSubItems = append(catSubItems, c)
+				}
+			}
+			if len(catSubItems) > 0 && (cat.Slug == "layanan-publik" || cat.Slug == "public-services") {
+				var subSb strings.Builder
+				subSb.WriteString(`<li class="header-nav-item has-dropdown">`)
+				subSb.WriteString(fmt.Sprintf(`<a href="/%s/%s/" class="dropdown-trigger"><span>%s</span><svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>`, locale, cat.Slug, template.HTMLEscapeString(cat.Name)))
+				subSb.WriteString(`<ul class="header-dropdown-menu">`)
+				for idx, item := range catSubItems {
+					itemURL := fmt.Sprintf("/%s/%s/%s/", locale, item.CategorySlug, item.Slug)
+					numStr := fmt.Sprintf("%02d.", idx+1)
+					subSb.WriteString(fmt.Sprintf(`<li><a href="%s"><span class="sub-num">%s</span><span class="sub-title">%s</span></a></li>`, template.HTMLEscapeString(itemURL), numStr, template.HTMLEscapeString(item.Title)))
+				}
+				subSb.WriteString(`</ul></li>`)
+				sb.WriteString(subSb.String())
+			} else {
+				sb.WriteString(fmt.Sprintf(`<li class="header-nav-item"><a href="/%s/%s/">%s</a></li>`, locale, cat.Slug, template.HTMLEscapeString(cat.Name)))
+			}
 			sb.WriteString(fmt.Sprintf(`<li class="header-nav-item"><a href="/%s/%s/">%s</a></li>`, locale, cat.Slug, template.HTMLEscapeString(cat.Name)))
 		}
 		if len(pages) > 0 {
@@ -1040,6 +1093,78 @@ body {
 .header-nav-item a:hover {
     color: #047857;
 }
+.header-nav-item.has-dropdown {
+    position: relative;
+}
+.header-nav-item.has-dropdown .dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+.header-nav-item.has-dropdown .dropdown-arrow {
+    transition: transform 0.2s ease;
+}
+.header-nav-item.has-dropdown:hover .dropdown-arrow {
+    transform: rotate(180deg);
+}
+.header-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.3rem);
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 320px;
+    max-width: 400px;
+    max-height: 480px;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    padding: 0.5rem 0;
+    margin: 0;
+    list-style: none;
+    z-index: 100;
+}
+.header-nav-item.has-dropdown:hover .header-dropdown-menu,
+.header-nav-item.has-dropdown:focus-within .header-dropdown-menu {
+    display: block;
+}
+.header-dropdown-menu li {
+    margin: 0;
+    padding: 0;
+}
+.header-dropdown-menu li a {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #334155;
+    text-decoration: none;
+    border-bottom: 1px solid #f1f5f9;
+    white-space: normal;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+.header-dropdown-menu li:last-child a {
+    border-bottom: none;
+}
+.header-dropdown-menu li a:hover {
+    background: #ecfdf5;
+    color: #047857;
+}
+.header-dropdown-menu .sub-num {
+    font-weight: 700;
+    color: #059669;
+    font-size: 0.75rem;
+    min-width: 1.5rem;
+    flex-shrink: 0;
+}
+.header-dropdown-menu .sub-title {
+    flex: 1;
+}
 .header-right {
     display: flex;
     align-items: center;
@@ -1085,6 +1210,25 @@ body {
         font-size: 0.95rem;
         display: block;
         padding: 0.4rem 0;
+    }
+    .header-nav-item.has-dropdown {
+        width: 100%;
+    }
+    .header-dropdown-menu {
+        position: static;
+        transform: none;
+        box-shadow: none;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        margin-top: 0.5rem;
+        max-height: none;
+        background: #f8fafc;
+        display: block;
+        width: 100%;
+    }
+    .header-dropdown-menu li a {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.825rem;
     }
 }
 .brand-group {
@@ -1188,7 +1332,7 @@ body {
 @media (min-width: 640px) {
     .hero { padding: 1.75rem 2rem; margin: 2rem 0; border-radius: 16px; }
 }
-.hero h2 {
+.hero h1 {
     font-size: clamp(1.2rem, 3.5vw, 1.75rem);
     font-weight: 800;
     color: #064e3b;
@@ -3090,10 +3234,10 @@ html {
 
 	// 1. Render Homepage: <locale>/index.html
 	homeCanonical := fmt.Sprintf("%s/%s/", g.baseURL, locale)
-	homeTitle := "PidieKab — Eksplorasi Pidie, Pesona Pidie, Wisata Pidie, Kuliner Pidie & Budaya Kabupaten Pidie"
-	homeDesc := "Portal independen eksplorasi dan pesona Kabupaten Pidie. Panduan lengkap destinasi wisata Pidie, ragam kuliner khas, cagar budaya, dan warisan sejarah Tanah Pedir, Aceh."
+	homeTitle := "PidieKab — Portal Wisata, Kuliner & Budaya Kabupaten Pidie"
+	homeDesc := "Portal independen wisata, kuliner khas, cagar budaya, dan informasi daerah Kabupaten Pidie (Tanah Pedir), Aceh. Bukan situs resmi pemerintah."
 	if locale == "en" {
-		homeTitle = "PidieKab — Explore Pidie, Travel Guide, Culinary, Heritage & Culture of Pidie Regency"
+		homeTitle = "PidieKab — Explore Travel, Culinary & Culture of Pidie Regency"
 		homeDesc = "Independent editorial portal exploring the wonders of Pidie Regency (Land of Pedir): travel guide, culinary heritage, culture, and nature in Aceh, Indonesia."
 	}
 	homeSEO := renderSEOHeadTags(sc, g.baseURL, SEOMetadata{
@@ -3125,7 +3269,7 @@ html {
 %s
     <main class="site-wrapper">
         <section class="hero">
-            <h2>%s</h2>
+            <h1>%s</h1>
             <p>%s</p>
         </section>
 %s
@@ -4257,21 +4401,19 @@ func (g *Generator) renderLLMsTxt(
 	sb.WriteString("# PidieKab — Dokumentasi Digital & Eksplorasi Kabupaten Pidie\n")
 	sb.WriteString("> Platform editorial independen dokumentasi potensi daerah, pesona wisata, kuliner legendaris, dan warisan budaya Kabupaten Pidie (Tanah Pedir), Provinsi Aceh, Indonesia.\n\n")
 
-	sb.WriteString("## Informasi Entitas & Identitas Resmi\n")
-	sb.WriteString("- Nama Entitas: Kabupaten Pidie (historis: Tanah Pedir / Kerajaan Pedir)\n")
-	sb.WriteString("- Wilayah: Provinsi Aceh, Indonesia\n")
-	sb.WriteString("- Pusat Pemerintahan: Kota Sigli\n")
+	sb.WriteString("## Identitas Platform Independen\n")
+	sb.WriteString("- Nama Platform: PidieKab (pidiekab.web.id)\n")
+	sb.WriteString("- Status: Portal Editorial Independen (Bukan website resmi Pemerintah Kabupaten Pidie / pidiekab.go.id)\n")
+	sb.WriteString("- Topik Utama: Wisata, Kuliner, Sejarah & Budaya Kabupaten Pidie (Tanah Pedir), Aceh, Indonesia\n")
 	sb.WriteString(fmt.Sprintf("- URL Platform: %s/\n", g.baseURL))
-	sb.WriteString("- Pendiri & Pengelola: Raja Muchlisar (Software Programmer & Founder)\n")
-	sb.WriteString("- Referensi Wikidata: https://www.wikidata.org/wiki/Q5935 (Q5935)\n")
-	sb.WriteString("- Referensi Wikipedia: https://id.wikipedia.org/wiki/Kabupaten_Pidie\n\n")
+	sb.WriteString("- Pendiri & Pengelola: Raja Muchlisar (Software Programmer & Founder)\n\n")
 
 	sb.WriteString("## 5 Pilar Utama Informasi (Core Topic Pillars)\n")
 	sb.WriteString(fmt.Sprintf("- [Eksplorasi Pidie](%s/id/wisata-alam/): Panduan ekspedisi bentang alam karst Guha Tujoh Laweung di pesisir Selat Malaka, petualangan arung jeram Tangse, dan perbukitan Geumpang.\n", g.baseURL))
 	sb.WriteString(fmt.Sprintf("- [Pesona Pidie](%s/id/): Panorama keindahan lanskap agraris persawahan terasering, lembah pegunungan Bukit Barisan, pesisir Selat Malaka, dan keelokan arsitektur vernakular Rumoh Aceh.\n", g.baseURL))
 	sb.WriteString(fmt.Sprintf("- [Wisata Pidie](%s/id/wisata-alam/): Direktori destinasi wisata alam, wisata sejarah cagar budaya, pemandian alami, rute perjalanan, dan fasilitas pendukung terlengkap di Kabupaten Pidie.\n", g.baseURL))
-	sb.WriteString(fmt.Sprintf("- [Kuliner Pidie](%s/id/kuliner/): Cita rasa autentik Tanah Pedir: Kerupuk Mulieng Beureunuen (sentra emping melinjo terbaik), Kue Adee tradisional legit manis, Meuseukat, dan rempah Aceh.\n", g.baseURL))
-	sb.WriteString(fmt.Sprintf("- [Budaya Kabupaten Pidie](%s/id/budaya-sejarah/): Napak tilas kejayaan peradaban maritim Kerajaan Pedir dalam jalur rempah dunia, jejak Masjid Kuno Po Teumeureuhom Mila abad ke-17, dan tradisi dayah.\n\n", g.baseURL))
+	sb.WriteString(fmt.Sprintf("- [Kuliner Pidie](%s/id/kuliner-khas/): Cita rasa autentik Tanah Pedir: Kerupuk Mulieng Beureunuen (sentra emping melinjo terbaik), Kue Adee tradisional legit manis, Meuseukat, dan rempah Aceh.\n", g.baseURL))
+	sb.WriteString(fmt.Sprintf("- [Budaya Kabupaten Pidie](%s/id/sejarah-budaya/): Napak tilas kejayaan peradaban maritim Kerajaan Pedir dalam jalur rempah dunia, jejak Masjid Kuno Po Teumeureuhom Mila abad ke-17, dan tradisi dayah.\n\n", g.baseURL))
 
 	sb.WriteString("## Direktori Artikel Terverifikasi (Bahasa Indonesia)\n")
 	for _, c := range contentsID {
@@ -4506,12 +4648,12 @@ func buildJSONLD(sc *SiteContext, baseURL string, meta SEOMetadata, imageURL str
 	}
 
 	orgSchema := map[string]any{
-		"@type":         []string{"Organization", "NewsMediaOrganization"},
+		"@type":         "Organization",
 		"@id":           baseURL + "/#organization",
-		"name":          "pidiekab.web.id",
-		"alternateName": []string{"PidieKab", "Pidie Regency Documentation Platform"},
+		"name":          "PidieKab",
+		"alternateName": "pidiekab.web.id",
 		"url":           baseURL + "/",
-		"description":   "Portal editorial independen eksplorasi potensi daerah, pesona wisata, kuliner legendaris, dan warisan budaya Kabupaten Pidie (Tanah Pedir), Provinsi Aceh, Indonesia.",
+		"description":   "Platform editorial independen wisata, kuliner, budaya, dan informasi publik Kabupaten Pidie, Provinsi Aceh, Indonesia. Bukan situs resmi pemerintah daerah.",
 		"founder": map[string]any{
 			"@type":    "Person",
 			"name":     "Raja Muchlisar",
@@ -4519,18 +4661,14 @@ func buildJSONLD(sc *SiteContext, baseURL string, meta SEOMetadata, imageURL str
 			"url":      baseURL + "/id/hubungi/",
 		},
 		"sameAs": []string{
-			"https://id.wikipedia.org/wiki/Kabupaten_Pidie",
-			"https://www.wikidata.org/wiki/Q5935",
 			"https://github.com/rajamuchlisar/pidiekab",
+			"https://instagram.com/pidiekab.web.id",
 		},
 		"knowsAbout": []string{
 			"Kabupaten Pidie",
-			"Eksplorasi Pidie",
-			"Pesona Pidie",
-			"Wisata Pidie",
-			"Kuliner Pidie",
-			"Budaya Kabupaten Pidie",
-			"Kerajaan Pedir",
+			"Wisata Alam Pidie",
+			"Kuliner Khas Aceh",
+			"Sejarah Kerajaan Pedir",
 			"Guha Tujoh Laweung",
 			"Kue Adee",
 			"Kerupuk Mulieng Beureunuen",
@@ -4545,7 +4683,7 @@ func buildJSONLD(sc *SiteContext, baseURL string, meta SEOMetadata, imageURL str
 
 	if meta.Type == "article" {
 		articleSchema := map[string]any{
-			"@type":            []string{"Article", "NewsArticle"},
+			"@type":            "Article",
 			"@id":              meta.CanonicalURL + "#article",
 			"headline":         meta.Title,
 			"description":      meta.Description,
@@ -4563,11 +4701,10 @@ func buildJSONLD(sc *SiteContext, baseURL string, meta SEOMetadata, imageURL str
 				"cssSelector": []string{".editorial-lead", ".editorial-prose > p:first-of-type", "h1", "h2"},
 			},
 			"about": map[string]any{
-				"@type":  "Thing",
+				"@type":  "Place",
 				"name":   "Kabupaten Pidie",
 				"sameAs": "https://id.wikipedia.org/wiki/Kabupaten_Pidie",
 			},
-			"keywords": "Eksplorasi Pidie, Pesona Pidie, Wisata Pidie, Kuliner Pidie, Budaya Kabupaten Pidie, Tanah Pedir, Aceh",
 		}
 		if imageURL != "" {
 			articleSchema["image"] = imageURL
@@ -4610,7 +4747,7 @@ func buildJSONLD(sc *SiteContext, baseURL string, meta SEOMetadata, imageURL str
 			"@type":         "WebSite",
 			"@id":           meta.CanonicalURL + "#website",
 			"url":           meta.CanonicalURL,
-			"name":          "PidieKab — Eksplorasi Pidie, Pesona Pidie, Wisata Pidie, Kuliner Pidie & Budaya Kabupaten Pidie",
+			"name":          "PidieKab — Portal Wisata, Kuliner & Budaya Kabupaten Pidie",
 			"alternateName": "pidiekab.web.id",
 			"description":   meta.Description,
 			"inLanguage":    []string{"id", "en"},
