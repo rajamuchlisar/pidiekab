@@ -1,47 +1,17 @@
 package main
 
 import (
-	"bufio"
 	"encoding/base64"
 	"fmt"
 	"io"
 	"log"
 	"net"
-	"net/http"
 	"os"
 	"strings"
 	"time"
 
 	"golang.org/x/crypto/ssh"
 )
-
-func dialWithProxyFallback(targetHost string, timeout time.Duration) (net.Conn, error) {
-	conn, err := net.DialTimeout("tcp", targetHost, 3*time.Second)
-	if err == nil {
-		return conn, nil
-	}
-	proxyAddr := "10.15.3.20:80"
-	pConn, pErr := net.DialTimeout("tcp", proxyAddr, timeout)
-	if pErr != nil {
-		return nil, fmt.Errorf("direct failed and proxy failed: %w", pErr)
-	}
-	req := fmt.Sprintf("CONNECT %s HTTP/1.1\r\nHost: %s\r\nProxy-Connection: Keep-Alive\r\n\r\n", targetHost, targetHost)
-	if _, err := pConn.Write([]byte(req)); err != nil {
-		pConn.Close()
-		return nil, err
-	}
-	br := bufio.NewReader(pConn)
-	resp, err := http.ReadResponse(br, nil)
-	if err != nil {
-		pConn.Close()
-		return nil, err
-	}
-	if resp.StatusCode != 200 {
-		pConn.Close()
-		return nil, fmt.Errorf("proxy HTTP %s", resp.Status)
-	}
-	return pConn, nil
-}
 
 func main() {
 	var cmd string
@@ -55,7 +25,7 @@ func main() {
 		cmd = string(bytes)
 	}
 
-	conn, err := dialWithProxyFallback("43.157.247.26:22", 10*time.Second)
+	conn, err := net.DialTimeout("tcp", "43.157.247.26:22", 10*time.Second)
 	if err != nil {
 		log.Fatalf("Dial failed: %v", err)
 	}
