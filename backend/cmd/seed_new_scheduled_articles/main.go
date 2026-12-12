@@ -141,26 +141,42 @@ func main() {
 			continue
 		}
 
+		tx, err := pool.Begin(ctx)
+		if err != nil {
+			log.Fatalf("failed to begin tx for %q: %v", art.IDTitle, err)
+		}
+
 		var contentID int64
-		err = pool.QueryRow(ctx, `
+		err = tx.QueryRow(ctx, `
 			INSERT INTO contents (category_id, address, created_by, updated_by, created_at, updated_at)
 			VALUES ($1, $2, $3, $3, NOW(), NOW())
 			RETURNING id
 		`, art.CategoryID, art.Address, adminID).Scan(&contentID)
 		if err != nil {
+			_ = tx.Rollback(ctx)
 			log.Fatalf("failed to insert content for %q: %v", art.IDTitle, err)
 		}
 
-		_, err = pool.Exec(ctx, `
+		srcType := art.SourceType
+		switch srcType {
+		case "official", "research", "visit", "social":
+		case "government":
+			srcType = "official"
+		default:
+			srcType = "research"
+		}
+
+		_, err = tx.Exec(ctx, `
 			INSERT INTO content_sources (content_id, source_name, source_type, source_url, notes, created_by, created_at)
 			VALUES ($1, $2, $3, $4, $5, $6, NOW())
-		`, contentID, art.SourceName, art.SourceType, art.SourceURL, art.SourceNote, adminID)
+		`, contentID, art.SourceName, srcType, art.SourceURL, art.SourceNote, adminID)
 		if err != nil {
+			_ = tx.Rollback(ctx)
 			log.Fatalf("failed to insert source for content #%d: %v", contentID, err)
 		}
 
 		idBodyJSON, _ := json.Marshal(map[string]any{"html": art.IDBodyHTML, "markdown": art.IDBodyHTML})
-		_, err = pool.Exec(ctx, `
+		_, err = tx.Exec(ctx, `
 			INSERT INTO content_translations (
 				content_id, locale, title, slug, summary, body, seo_title, seo_description,
 				status, scheduled_at, published_by, updated_by, search_vector, created_at, updated_at
@@ -173,11 +189,12 @@ func main() {
 			)
 		`, contentID, art.IDTitle, art.IDSlug, art.IDSummary, idBodyJSON, art.IDSEOTitle, art.IDSEODesc, art.ScheduleDate, adminID)
 		if err != nil {
+			_ = tx.Rollback(ctx)
 			log.Fatalf("failed to insert ID translation for #%d: %v", contentID, err)
 		}
 
 		enBodyJSON, _ := json.Marshal(map[string]any{"html": art.ENBodyHTML, "markdown": art.ENBodyHTML})
-		_, err = pool.Exec(ctx, `
+		_, err = tx.Exec(ctx, `
 			INSERT INTO content_translations (
 				content_id, locale, title, slug, summary, body, seo_title, seo_description,
 				status, scheduled_at, published_by, updated_by, search_vector, created_at, updated_at
@@ -190,7 +207,12 @@ func main() {
 			)
 		`, contentID, art.ENTitle, art.ENSlug, art.ENSummary, enBodyJSON, art.ENSEOTitle, art.ENSEODesc, art.ScheduleDate, adminID)
 		if err != nil {
+			_ = tx.Rollback(ctx)
 			log.Fatalf("failed to insert EN translation for #%d: %v", contentID, err)
+		}
+
+		if err := tx.Commit(ctx); err != nil {
+			log.Fatalf("failed to commit tx for #%d: %v", contentID, err)
 		}
 
 		created++
