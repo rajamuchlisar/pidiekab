@@ -3,6 +3,7 @@ import { useAuthStore } from '../stores/auth'
 
 import LoginView from '../views/LoginView.vue'
 import DashboardView from '../views/DashboardView.vue'
+import VisitorAnalyticsView from '../views/analytics/VisitorAnalyticsView.vue'
 import ContentListView from '../views/contents/ContentListView.vue'
 import ContentEditorView from '../views/contents/ContentEditorView.vue'
 import CategoryListView from '../views/categories/CategoryListView.vue'
@@ -36,6 +37,12 @@ const routes: RouteRecordRaw[] = [
     name: 'dashboard',
     component: DashboardView,
     meta: { requiresAuth: true, title: 'Dashboard Operasional', module: 'dashboard' },
+  },
+  {
+    path: '/analytics',
+    name: 'analytics',
+    component: VisitorAnalyticsView,
+    meta: { requiresAuth: true, title: 'Statistik Pengunjung & Analitik Real-Time', module: 'dashboard' },
   },
   {
     path: '/contents',

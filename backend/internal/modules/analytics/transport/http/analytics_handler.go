@@ -29,6 +29,7 @@ func (h *AnalyticsHandler) RegisterRoutes(mux *http.ServeMux) {
 
 	// Admin stats endpoint
 	mux.Handle("GET /api/v1/admin/dashboard/stats", authMiddleware(http.HandlerFunc(h.HandleGetDashboardStats)))
+	mux.Handle("GET /api/v1/admin/analytics/visitors", authMiddleware(http.HandlerFunc(h.HandleGetVisitorAnalytics)))
 
 	// Public tracking beacon endpoint
 	mux.HandleFunc("POST /api/v1/public/analytics/track", h.HandleTrackPublic)
@@ -51,6 +52,31 @@ func (h *AnalyticsHandler) HandleGetDashboardStats(w http.ResponseWriter, r *htt
 	w.Header().Set("Content-Type", "application/json; charset=utf-8")
 	_ = json.NewEncoder(w).Encode(map[string]any{
 		"data": stats,
+	})
+}
+
+func (h *AnalyticsHandler) HandleGetVisitorAnalytics(w http.ResponseWriter, r *http.Request) {
+	period := r.URL.Query().Get("period")
+	if period == "" {
+		period = "daily"
+	}
+
+	report, err := h.service.GetVisitorAnalyticsReport(r.Context(), period)
+	if err != nil {
+		w.Header().Set("Content-Type", "application/json; charset=utf-8")
+		w.WriteHeader(http.StatusInternalServerError)
+		_ = json.NewEncoder(w).Encode(map[string]any{
+			"error": map[string]string{
+				"code":    "INTERNAL_ERROR",
+				"message": "Failed to retrieve visitor analytics report",
+			},
+		})
+		return
+	}
+
+	w.Header().Set("Content-Type", "application/json; charset=utf-8")
+	_ = json.NewEncoder(w).Encode(map[string]any{
+		"data": report,
 	})
 }
 

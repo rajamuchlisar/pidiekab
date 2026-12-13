@@ -192,6 +192,11 @@ func (s *AnalyticsService) GetDashboardStats(ctx context.Context) (domain.Dashbo
 	return stats, nil
 }
 
+func (s *AnalyticsService) GetVisitorAnalyticsReport(ctx context.Context, period string) (domain.VisitorAnalyticsReport, error) {
+	activeNow := s.GetActiveVisitorsCount()
+	return s.repo.GetVisitorAnalyticsReport(ctx, period, activeNow)
+}
+
 func getClientIP(r *http.Request) string {
 	if xff := r.Header.Get("X-Forwarded-For"); xff != "" {
 		parts := strings.Split(xff, ",")

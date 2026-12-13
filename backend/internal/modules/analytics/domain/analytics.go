@@ -78,3 +78,57 @@ type RecentArticle struct {
 	Views        int64     `json:"views"`
 	UpdatedAt    time.Time `json:"updated_at"`
 }
+
+type TrafficPoint struct {
+	Label    string `json:"label"`
+	FullDate string `json:"full_date"`
+	Views    int64  `json:"views"`
+	Visitors int64  `json:"visitors"`
+}
+
+type BreakdownItem struct {
+	Name       string  `json:"name"`
+	Count      int64   `json:"count"`
+	Percentage float64 `json:"percentage"`
+}
+
+type TopPageStat struct {
+	Path     string `json:"path"`
+	Locale   string `json:"locale"`
+	Views    int64  `json:"views"`
+	Visitors int64  `json:"visitors"`
+}
+
+type RecentHit struct {
+	Path       string    `json:"path"`
+	Locale     string    `json:"locale"`
+	DeviceType string    `json:"device_type"`
+	Referrer   string    `json:"referrer"`
+	CreatedAt  time.Time `json:"created_at"`
+}
+
+type VisitorAnalyticsSummary struct {
+	ActiveVisitorsNow int64 `json:"active_visitors_now"`
+	ViewsToday        int64 `json:"views_today"`
+	VisitorsToday     int64 `json:"visitors_today"`
+	ViewsThisMonth    int64 `json:"views_this_month"`
+	VisitorsThisMonth int64 `json:"visitors_this_month"`
+	ViewsThisYear     int64 `json:"views_this_year"`
+	VisitorsThisYear  int64 `json:"visitors_this_year"`
+	ViewsAllTime      int64 `json:"views_all_time"`
+}
+
+type VisitorAnalyticsReport struct {
+	Period          string                  `json:"period"`
+	PeriodViews     int64                   `json:"period_views"`
+	PeriodVisitors  int64                   `json:"period_visitors"`
+	Summary         VisitorAnalyticsSummary `json:"summary"`
+	Series          []TrafficPoint          `json:"series"`
+	Devices         []BreakdownItem         `json:"devices"`
+	Locales         []BreakdownItem         `json:"locales"`
+	Referrers       []BreakdownItem         `json:"referrers"`
+	TopPages        []TopPageStat           `json:"top_pages"`
+	TopArticles     []TopArticle            `json:"top_articles"`
+	RecentHits      []RecentHit             `json:"recent_hits"`
+	GeneratedAt     time.Time               `json:"generated_at"`
+}

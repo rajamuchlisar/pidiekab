@@ -361,6 +361,620 @@ func (r *AnalyticsRepository) GetCategoryTraffic(ctx context.Context, limit int)
 	return list, nil
 }
 
+func (r *AnalyticsRepository) GetVisitorAnalyticsReport(ctx context.Context, period string, inMemoryActive int64) (domain.VisitorAnalyticsReport, error) {
+	switch period {
+	case "realtime", "daily", "monthly", "yearly":
+	default:
+		period = "daily"
+	}
+
+	report := domain.VisitorAnalyticsReport{
+		Period:      period,
+		Series:      make([]domain.TrafficPoint, 0),
+		Devices:     make([]domain.BreakdownItem, 0),
+		Locales:     make([]domain.BreakdownItem, 0),
+		Referrers:   make([]domain.BreakdownItem, 0),
+		TopPages:    make([]domain.TopPageStat, 0),
+		TopArticles: make([]domain.TopArticle, 0),
+		RecentHits:  make([]domain.RecentHit, 0),
+		GeneratedAt: time.Now(),
+	}
+
+	// 1. Summary KPIs (Real DB data, Asia/Jakarta timezone)
+	var dbActive int64
+	_ = r.pool.QueryRow(ctx, `
+		SELECT COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '5 minutes'
+	`).Scan(&dbActive)
+	if inMemoryActive > dbActive {
+		report.Summary.ActiveVisitorsNow = inMemoryActive
+	} else {
+		report.Summary.ActiveVisitorsNow = dbActive
+	}
+
+	_ = r.pool.QueryRow(ctx, `
+		SELECT
+			COUNT(*) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*)
+		FROM page_views
+	`).Scan(
+		&report.Summary.ViewsToday,
+		&report.Summary.VisitorsToday,
+		&report.Summary.ViewsThisMonth,
+		&report.Summary.VisitorsThisMonth,
+		&report.Summary.ViewsThisYear,
+		&report.Summary.VisitorsThisYear,
+		&report.Summary.ViewsAllTime,
+	)
+
+	// 2. Period time window condition & series query
+	windowInterval := "30 days"
+	var seriesQuery string
+	switch period {
+	case "realtime":
+		windowInterval = "60 minutes"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '55 minutes' - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					'5 minutes'::interval
+				) AS bucket_start
+			)
+			SELECT
+				TO_CHAR(b.bucket_start, 'HH24:MI') AS label,
+				TO_CHAR(b.bucket_start, 'YYYY-MM-DD HH24:MI') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta') >= b.bucket_start
+				AND (pv.created_at AT TIME ZONE 'Asia/Jakarta') < b.bucket_start + INTERVAL '5 minutes'
+			GROUP BY b.bucket_start
+			ORDER BY b.bucket_start ASC
+		`
+	case "daily":
+		windowInterval = "30 days"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date - INTERVAL '29 days',
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date,
+					'1 day'::interval
+				)::date AS day_date
+			)
+			SELECT
+				TO_CHAR(b.day_date, 'DD Mon') AS label,
+				TO_CHAR(b.day_date, 'YYYY-MM-DD') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta')::date = b.day_date
+			GROUP BY b.day_date
+			ORDER BY b.day_date ASC
+		`
+	case "monthly":
+		windowInterval = "12 months"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '11 months',
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 month'::interval
+				) AS month_start
+			)
+			SELECT
+				TO_CHAR(b.month_start, 'Mon YY') AS label,
+				TO_CHAR(b.month_start, 'YYYY-MM') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('month', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.month_start
+			GROUP BY b.month_start
+			ORDER BY b.month_start ASC
+		`
+	case "yearly":
+		windowInterval = "5 years"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '4 years',
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 year'::interval
+				) AS year_start
+			)
+			SELECT
+				TO_CHAR(b.year_start, 'YYYY') AS label,
+				TO_CHAR(b.year_start, 'YYYY') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('year', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.year_start
+			GROUP BY b.year_start
+			ORDER BY b.year_start ASC
+		`
+	}
+
+	if rows, err := r.pool.Query(ctx, seriesQuery); err == nil {
+		for rows.Next() {
+			var pt domain.TrafficPoint
+			if err := rows.Scan(&pt.Label, &pt.FullDate, &pt.Views, &pt.Visitors); err == nil {
+				report.Series = append(report.Series, pt)
+			}
+		}
+		rows.Close()
+	}
+
+	// 3. Total Views & Unique Visitors in selected window
+	_ = r.pool.QueryRow(ctx, fmt.Sprintf(`
+		SELECT COUNT(*), COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+	`, windowInterval)).Scan(&report.PeriodViews, &report.PeriodVisitors)
+
+	// 4. Device breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			COALESCE(NULLIF(device_type, ''), 'desktop') AS dev,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY dev
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Devices = append(report.Devices, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 5. Locale breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE WHEN locale = 'en' THEN 'English (EN)' ELSE 'Indonesia (ID)' END AS loc,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY loc
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Locales = append(report.Locales, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 6. Referrer breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE
+				WHEN referrer IS NULL OR BTRIM(referrer) = '' THEN 'Direct / Akses Langsung'
+				ELSE SUBSTRING(referrer FROM 'https?://([^/]+)')
+			END AS ref_host,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY ref_host
+		ORDER BY cnt DESC
+		LIMIT 8
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var name *string
+			var cnt int64
+			if err := rows.Scan(&name, &cnt); err == nil {
+				label := "Direct / Akses Langsung"
+				if name != nil && *name != "" {
+					label = *name
+				}
+				var pct float64
+				if report.PeriodViews > 0 {
+					pct = float64(cnt) / float64(report.PeriodViews) * 100.0
+				}
+				report.Referrers = append(report.Referrers, domain.BreakdownItem{
+					Name:       label,
+					Count:      cnt,
+					Percentage: pct,
+				})
+			}
+		}
+		rows.Close()
+	}
+
+	// 7. Top Pages in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT path, locale, COUNT(*) AS views, COUNT(DISTINCT ip_hash) AS visitors
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY path, locale
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var p domain.TopPageStat
+			if err := rows.Scan(&p.Path, &p.Locale, &p.Views, &p.Visitors); err == nil {
+				report.TopPages = append(report.TopPages, p)
+			}
+		}
+		rows.Close()
+	}
+
+	// 8. Top Articles in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			c.id,
+			COALESCE(ct_id.title, ct_en.title, 'Artikel #' || c.id) AS title,
+			COALESCE(cat_t.name, 'Umum') AS category_name,
+			COALESCE(ct_id.slug, ct_en.slug, '') AS slug,
+			'id' AS locale,
+			COUNT(pv.id) AS views
+		FROM page_views pv
+		JOIN contents c ON pv.content_id = c.id
+		LEFT JOIN content_translations ct_id ON ct_id.content_id = c.id AND ct_id.locale = 'id'
+		LEFT JOIN content_translations ct_en ON ct_en.content_id = c.id AND ct_en.locale = 'en'
+		LEFT JOIN categories cat ON cat.id = c.category_id
+		LEFT JOIN category_translations cat_t ON cat_t.category_id = cat.id AND cat_t.locale = 'id'
+		WHERE pv.created_at >= NOW() - INTERVAL '%s'
+		  AND pv.content_id IS NOT NULL
+		GROUP BY c.id, ct_id.title, ct_en.title, cat_t.name, ct_id.slug, ct_en.slug
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var a domain.TopArticle
+			if err := rows.Scan(&a.ContentID, &a.Title, &a.CategoryName, &a.Slug, &a.Locale, &a.Views); err == nil {
+				report.TopArticles = append(report.TopArticles, a)
+			}
+		}
+		rows.Close()
+	}
+
+	// 9. Recent 20 real-time hits
+	if rows, err := r.pool.Query(ctx, `
+		SELECT path, locale, COALESCE(NULLIF(device_type, ''), 'desktop'), COALESCE(referrer, ''), created_at
+		FROM page_views
+		ORDER BY created_at DESC
+		LIMIT 20
+	`); err == nil {
+		for rows.Next() {
+			var h domain.RecentHit
+			if err := rows.Scan(&h.Path, &h.Locale, &h.DeviceType, &h.Referrer, &h.CreatedAt); err == nil {
+				report.RecentHits = append(report.RecentHits, h)
+			}
+		}
+		rows.Close()
+	}
+
+	return report, nil
+}
+
+func (r *AnalyticsRepository) GetVisitorAnalyticsReport(ctx context.Context, period string, inMemoryActive int64) (domain.VisitorAnalyticsReport, error) {
+	switch period {
+	case "realtime", "daily", "monthly", "yearly":
+	default:
+		period = "daily"
+	}
+
+	report := domain.VisitorAnalyticsReport{
+		Period:      period,
+		Series:      make([]domain.TrafficPoint, 0),
+		Devices:     make([]domain.BreakdownItem, 0),
+		Locales:     make([]domain.BreakdownItem, 0),
+		Referrers:   make([]domain.BreakdownItem, 0),
+		TopPages:    make([]domain.TopPageStat, 0),
+		TopArticles: make([]domain.TopArticle, 0),
+		RecentHits:  make([]domain.RecentHit, 0),
+		GeneratedAt: time.Now(),
+	}
+
+	// 1. Summary KPIs (Real DB data, Asia/Jakarta timezone)
+	var dbActive int64
+	_ = r.pool.QueryRow(ctx, `
+		SELECT COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '5 minutes'
+	`).Scan(&dbActive)
+	if inMemoryActive > dbActive {
+		report.Summary.ActiveVisitorsNow = inMemoryActive
+	} else {
+		report.Summary.ActiveVisitorsNow = dbActive
+	}
+
+	_ = r.pool.QueryRow(ctx, `
+		SELECT
+			COUNT(*) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*)
+		FROM page_views
+	`).Scan(
+		&report.Summary.ViewsToday,
+		&report.Summary.VisitorsToday,
+		&report.Summary.ViewsThisMonth,
+		&report.Summary.VisitorsThisMonth,
+		&report.Summary.ViewsThisYear,
+		&report.Summary.VisitorsThisYear,
+		&report.Summary.ViewsAllTime,
+	)
+
+	// 2. Period time window condition & series query
+	windowInterval := "30 days"
+	var seriesQuery string
+	switch period {
+	case "realtime":
+		windowInterval = "60 minutes"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '55 minutes' - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					'5 minutes'::interval
+				) AS bucket_start
+			)
+			SELECT
+				TO_CHAR(b.bucket_start, 'HH24:MI') AS label,
+				TO_CHAR(b.bucket_start, 'YYYY-MM-DD HH24:MI') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta') >= b.bucket_start
+				AND (pv.created_at AT TIME ZONE 'Asia/Jakarta') < b.bucket_start + INTERVAL '5 minutes'
+			GROUP BY b.bucket_start
+			ORDER BY b.bucket_start ASC
+		`
+	case "daily":
+		windowInterval = "30 days"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date - INTERVAL '29 days',
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date,
+					'1 day'::interval
+				)::date AS day_date
+			)
+			SELECT
+				TO_CHAR(b.day_date, 'DD Mon') AS label,
+				TO_CHAR(b.day_date, 'YYYY-MM-DD') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta')::date = b.day_date
+			GROUP BY b.day_date
+			ORDER BY b.day_date ASC
+		`
+	case "monthly":
+		windowInterval = "12 months"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '11 months',
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 month'::interval
+				) AS month_start
+			)
+			SELECT
+				TO_CHAR(b.month_start, 'Mon YY') AS label,
+				TO_CHAR(b.month_start, 'YYYY-MM') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('month', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.month_start
+			GROUP BY b.month_start
+			ORDER BY b.month_start ASC
+		`
+	case "yearly":
+		windowInterval = "5 years"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '4 years',
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 year'::interval
+				) AS year_start
+			)
+			SELECT
+				TO_CHAR(b.year_start, 'YYYY') AS label,
+				TO_CHAR(b.year_start, 'YYYY') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('year', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.year_start
+			GROUP BY b.year_start
+			ORDER BY b.year_start ASC
+		`
+	}
+
+	if rows, err := r.pool.Query(ctx, seriesQuery); err == nil {
+		for rows.Next() {
+			var pt domain.TrafficPoint
+			if err := rows.Scan(&pt.Label, &pt.FullDate, &pt.Views, &pt.Visitors); err == nil {
+				report.Series = append(report.Series, pt)
+			}
+		}
+		rows.Close()
+	}
+
+	// 3. Total Views & Unique Visitors in selected window
+	_ = r.pool.QueryRow(ctx, fmt.Sprintf(`
+		SELECT COUNT(*), COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+	`, windowInterval)).Scan(&report.PeriodViews, &report.PeriodVisitors)
+
+	// 4. Device breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			COALESCE(NULLIF(device_type, ''), 'desktop') AS dev,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY dev
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Devices = append(report.Devices, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 5. Locale breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE WHEN locale = 'en' THEN 'English (EN)' ELSE 'Indonesia (ID)' END AS loc,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY loc
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Locales = append(report.Locales, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 6. Referrer breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE
+				WHEN referrer IS NULL OR BTRIM(referrer) = '' THEN 'Direct / Akses Langsung'
+				ELSE SUBSTRING(referrer FROM 'https?://([^/]+)')
+			END AS ref_host,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY ref_host
+		ORDER BY cnt DESC
+		LIMIT 8
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var name *string
+			var cnt int64
+			if err := rows.Scan(&name, &cnt); err == nil {
+				label := "Direct / Akses Langsung"
+				if name != nil && *name != "" {
+					label = *name
+				}
+				var pct float64
+				if report.PeriodViews > 0 {
+					pct = float64(cnt) / float64(report.PeriodViews) * 100.0
+				}
+				report.Referrers = append(report.Referrers, domain.BreakdownItem{
+					Name:       label,
+					Count:      cnt,
+					Percentage: pct,
+				})
+			}
+		}
+		rows.Close()
+	}
+
+	// 7. Top Pages in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT path, locale, COUNT(*) AS views, COUNT(DISTINCT ip_hash) AS visitors
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY path, locale
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var p domain.TopPageStat
+			if err := rows.Scan(&p.Path, &p.Locale, &p.Views, &p.Visitors); err == nil {
+				report.TopPages = append(report.TopPages, p)
+			}
+		}
+		rows.Close()
+	}
+
+	// 8. Top Articles in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			c.id,
+			COALESCE(ct_id.title, ct_en.title, 'Artikel #' || c.id) AS title,
+			COALESCE(cat_t.name, 'Umum') AS category_name,
+			COALESCE(ct_id.slug, ct_en.slug, '') AS slug,
+			'id' AS locale,
+			COUNT(pv.id) AS views
+		FROM page_views pv
+		JOIN contents c ON pv.content_id = c.id
+		LEFT JOIN content_translations ct_id ON ct_id.content_id = c.id AND ct_id.locale = 'id'
+		LEFT JOIN content_translations ct_en ON ct_en.content_id = c.id AND ct_en.locale = 'en'
+		LEFT JOIN categories cat ON cat.id = c.category_id
+		LEFT JOIN category_translations cat_t ON cat_t.category_id = cat.id AND cat_t.locale = 'id'
+		WHERE pv.created_at >= NOW() - INTERVAL '%s'
+		  AND pv.content_id IS NOT NULL
+		GROUP BY c.id, ct_id.title, ct_en.title, cat_t.name, ct_id.slug, ct_en.slug
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var a domain.TopArticle
+			if err := rows.Scan(&a.ContentID, &a.Title, &a.CategoryName, &a.Slug, &a.Locale, &a.Views); err == nil {
+				report.TopArticles = append(report.TopArticles, a)
+			}
+		}
+		rows.Close()
+	}
+
+	// 9. Recent 20 real-time hits
+	if rows, err := r.pool.Query(ctx, `
+		SELECT path, locale, COALESCE(NULLIF(device_type, ''), 'desktop'), COALESCE(referrer, ''), created_at
+		FROM page_views
+		ORDER BY created_at DESC
+		LIMIT 20
+	`); err == nil {
+		for rows.Next() {
+			var h domain.RecentHit
+			if err := rows.Scan(&h.Path, &h.Locale, &h.DeviceType, &h.Referrer, &h.CreatedAt); err == nil {
+				report.RecentHits = append(report.RecentHits, h)
+			}
+		}
+		rows.Close()
+	}
+
+	return report, nil
+}
+
 func (r *AnalyticsRepository) GetRecentArticlesWithViews(ctx context.Context, limit int) ([]domain.RecentArticle, error) {
 	if limit <= 0 {
 		limit = 5
@@ -399,4 +1013,311 @@ func (r *AnalyticsRepository) GetRecentArticlesWithViews(ctx context.Context, li
 		}
 	}
 	return list, nil
+}
+
+func (r *AnalyticsRepository) GetVisitorAnalyticsReport(ctx context.Context, period string, inMemoryActive int64) (domain.VisitorAnalyticsReport, error) {
+	switch period {
+	case "realtime", "daily", "monthly", "yearly":
+	default:
+		period = "daily"
+	}
+
+	report := domain.VisitorAnalyticsReport{
+		Period:      period,
+		Series:      make([]domain.TrafficPoint, 0),
+		Devices:     make([]domain.BreakdownItem, 0),
+		Locales:     make([]domain.BreakdownItem, 0),
+		Referrers:   make([]domain.BreakdownItem, 0),
+		TopPages:    make([]domain.TopPageStat, 0),
+		TopArticles: make([]domain.TopArticle, 0),
+		RecentHits:  make([]domain.RecentHit, 0),
+		GeneratedAt: time.Now(),
+	}
+
+	// 1. Summary KPIs (Real DB data, Asia/Jakarta timezone)
+	var dbActive int64
+	_ = r.pool.QueryRow(ctx, `
+		SELECT COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '5 minutes'
+	`).Scan(&dbActive)
+	if inMemoryActive > dbActive {
+		report.Summary.ActiveVisitorsNow = inMemoryActive
+	} else {
+		report.Summary.ActiveVisitorsNow = dbActive
+	}
+
+	_ = r.pool.QueryRow(ctx, `
+		SELECT
+			COUNT(*) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE (created_at AT TIME ZONE 'Asia/Jakarta')::date = (NOW() AT TIME ZONE 'Asia/Jakarta')::date),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('month', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(DISTINCT ip_hash) FILTER (WHERE DATE_TRUNC('year', created_at AT TIME ZONE 'Asia/Jakarta') = DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta')),
+			COUNT(*)
+		FROM page_views
+	`).Scan(
+		&report.Summary.ViewsToday,
+		&report.Summary.VisitorsToday,
+		&report.Summary.ViewsThisMonth,
+		&report.Summary.VisitorsThisMonth,
+		&report.Summary.ViewsThisYear,
+		&report.Summary.VisitorsThisYear,
+		&report.Summary.ViewsAllTime,
+	)
+
+	// 2. Period time window condition & series query
+	windowInterval := "30 days"
+	var seriesQuery string
+	switch period {
+	case "realtime":
+		windowInterval = "60 minutes"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '55 minutes' - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					DATE_TRUNC('minute', NOW() AT TIME ZONE 'Asia/Jakarta') - ((EXTRACT(MINUTE FROM (NOW() AT TIME ZONE 'Asia/Jakarta'))::int % 5) * INTERVAL '1 minute'),
+					'5 minutes'::interval
+				) AS bucket_start
+			)
+			SELECT
+				TO_CHAR(b.bucket_start, 'HH24:MI') AS label,
+				TO_CHAR(b.bucket_start, 'YYYY-MM-DD HH24:MI') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta') >= b.bucket_start
+				AND (pv.created_at AT TIME ZONE 'Asia/Jakarta') < b.bucket_start + INTERVAL '5 minutes'
+			GROUP BY b.bucket_start
+			ORDER BY b.bucket_start ASC
+		`
+	case "daily":
+		windowInterval = "30 days"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date - INTERVAL '29 days',
+					(NOW() AT TIME ZONE 'Asia/Jakarta')::date,
+					'1 day'::interval
+				)::date AS day_date
+			)
+			SELECT
+				TO_CHAR(b.day_date, 'DD Mon') AS label,
+				TO_CHAR(b.day_date, 'YYYY-MM-DD') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON (pv.created_at AT TIME ZONE 'Asia/Jakarta')::date = b.day_date
+			GROUP BY b.day_date
+			ORDER BY b.day_date ASC
+		`
+	case "monthly":
+		windowInterval = "12 months"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '11 months',
+					DATE_TRUNC('month', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 month'::interval
+				) AS month_start
+			)
+			SELECT
+				TO_CHAR(b.month_start, 'Mon YY') AS label,
+				TO_CHAR(b.month_start, 'YYYY-MM') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('month', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.month_start
+			GROUP BY b.month_start
+			ORDER BY b.month_start ASC
+		`
+	case "yearly":
+		windowInterval = "5 years"
+		seriesQuery = `
+			WITH buckets AS (
+				SELECT generate_series(
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta') - INTERVAL '4 years',
+					DATE_TRUNC('year', NOW() AT TIME ZONE 'Asia/Jakarta'),
+					'1 year'::interval
+				) AS year_start
+			)
+			SELECT
+				TO_CHAR(b.year_start, 'YYYY') AS label,
+				TO_CHAR(b.year_start, 'YYYY') AS full_date,
+				COUNT(pv.id) AS views,
+				COUNT(DISTINCT pv.ip_hash) AS visitors
+			FROM buckets b
+			LEFT JOIN page_views pv
+				ON DATE_TRUNC('year', pv.created_at AT TIME ZONE 'Asia/Jakarta') = b.year_start
+			GROUP BY b.year_start
+			ORDER BY b.year_start ASC
+		`
+	}
+
+	if rows, err := r.pool.Query(ctx, seriesQuery); err == nil {
+		for rows.Next() {
+			var pt domain.TrafficPoint
+			if err := rows.Scan(&pt.Label, &pt.FullDate, &pt.Views, &pt.Visitors); err == nil {
+				report.Series = append(report.Series, pt)
+			}
+		}
+		rows.Close()
+	}
+
+	// 3. Total Views & Unique Visitors in selected window
+	_ = r.pool.QueryRow(ctx, fmt.Sprintf(`
+		SELECT COUNT(*), COUNT(DISTINCT ip_hash)
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+	`, windowInterval)).Scan(&report.PeriodViews, &report.PeriodVisitors)
+
+	// 4. Device breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			COALESCE(NULLIF(device_type, ''), 'desktop') AS dev,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY dev
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Devices = append(report.Devices, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 5. Locale breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE WHEN locale = 'en' THEN 'English (EN)' ELSE 'Indonesia (ID)' END AS loc,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY loc
+		ORDER BY cnt DESC
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var item domain.BreakdownItem
+			if err := rows.Scan(&item.Name, &item.Count); err == nil {
+				if report.PeriodViews > 0 {
+					item.Percentage = float64(item.Count) / float64(report.PeriodViews) * 100.0
+				}
+				report.Locales = append(report.Locales, item)
+			}
+		}
+		rows.Close()
+	}
+
+	// 6. Referrer breakdown in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			CASE
+				WHEN referrer IS NULL OR BTRIM(referrer) = '' THEN 'Direct / Akses Langsung'
+				ELSE SUBSTRING(referrer FROM 'https?://([^/]+)')
+			END AS ref_host,
+			COUNT(*) AS cnt
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY ref_host
+		ORDER BY cnt DESC
+		LIMIT 8
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var name *string
+			var cnt int64
+			if err := rows.Scan(&name, &cnt); err == nil {
+				label := "Direct / Akses Langsung"
+				if name != nil && *name != "" {
+					label = *name
+				}
+				var pct float64
+				if report.PeriodViews > 0 {
+					pct = float64(cnt) / float64(report.PeriodViews) * 100.0
+				}
+				report.Referrers = append(report.Referrers, domain.BreakdownItem{
+					Name:       label,
+					Count:      cnt,
+					Percentage: pct,
+				})
+			}
+		}
+		rows.Close()
+	}
+
+	// 7. Top Pages in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT path, locale, COUNT(*) AS views, COUNT(DISTINCT ip_hash) AS visitors
+		FROM page_views
+		WHERE created_at >= NOW() - INTERVAL '%s'
+		GROUP BY path, locale
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var p domain.TopPageStat
+			if err := rows.Scan(&p.Path, &p.Locale, &p.Views, &p.Visitors); err == nil {
+				report.TopPages = append(report.TopPages, p)
+			}
+		}
+		rows.Close()
+	}
+
+	// 8. Top Articles in selected window
+	if rows, err := r.pool.Query(ctx, fmt.Sprintf(`
+		SELECT
+			c.id,
+			COALESCE(ct_id.title, ct_en.title, 'Artikel #' || c.id) AS title,
+			COALESCE(cat_t.name, 'Umum') AS category_name,
+			COALESCE(ct_id.slug, ct_en.slug, '') AS slug,
+			'id' AS locale,
+			COUNT(pv.id) AS views
+		FROM page_views pv
+		JOIN contents c ON pv.content_id = c.id
+		LEFT JOIN content_translations ct_id ON ct_id.content_id = c.id AND ct_id.locale = 'id'
+		LEFT JOIN content_translations ct_en ON ct_en.content_id = c.id AND ct_en.locale = 'en'
+		LEFT JOIN categories cat ON cat.id = c.category_id
+		LEFT JOIN category_translations cat_t ON cat_t.category_id = cat.id AND cat_t.locale = 'id'
+		WHERE pv.created_at >= NOW() - INTERVAL '%s'
+		  AND pv.content_id IS NOT NULL
+		GROUP BY c.id, ct_id.title, ct_en.title, cat_t.name, ct_id.slug, ct_en.slug
+		ORDER BY views DESC
+		LIMIT 10
+	`, windowInterval)); err == nil {
+		for rows.Next() {
+			var a domain.TopArticle
+			if err := rows.Scan(&a.ContentID, &a.Title, &a.CategoryName, &a.Slug, &a.Locale, &a.Views); err == nil {
+				report.TopArticles = append(report.TopArticles, a)
+			}
+		}
+		rows.Close()
+	}
+
+	// 9. Recent 20 real-time hits
+	if rows, err := r.pool.Query(ctx, `
+		SELECT path, locale, COALESCE(NULLIF(device_type, ''), 'desktop'), COALESCE(referrer, ''), created_at
+		FROM page_views
+		ORDER BY created_at DESC
+		LIMIT 20
+	`); err == nil {
+		for rows.Next() {
+			var h domain.RecentHit
+			if err := rows.Scan(&h.Path, &h.Locale, &h.DeviceType, &h.Referrer, &h.CreatedAt); err == nil {
+				report.RecentHits = append(report.RecentHits, h)
+			}
+		}
+		rows.Close()
+	}
+
+	return report, nil
 }

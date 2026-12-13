@@ -35,6 +35,11 @@ async function handleLogout() {
           <span class="nav-label">Dashboard</span>
         </router-link>
 
+        <router-link v-if="authStore.canAccess('dashboard')" to="/analytics" class="nav-item" :class="{ active: currentRouteName === 'analytics' }">
+          <span class="nav-icon"><BladeIcon name="presentation-chart-line" size="20" /></span>
+          <span class="nav-label">Statistik Pengunjung</span>
+        </router-link>
+
         <router-link v-if="authStore.canAccess('contents')" to="/contents" class="nav-item" :class="{ active: String(currentRouteName).startsWith('content') }">
           <span class="nav-icon"><BladeIcon name="document-text" size="20" /></span>
           <span class="nav-label">Kelola Konten</span>
