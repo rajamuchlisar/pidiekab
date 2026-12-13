@@ -92,14 +92,13 @@ func (r *RemoteExecutor) Sudo(script string) (string, error) {
 	session.Stdout = &stdout
 	session.Stderr = &stdout
 
-	sudoCmd := "sudo -S -p 'PIDIE_SUDO_PROMPT:' bash -s"
+	sudoCmd := "sudo -n bash -s"
 	if err := session.Start(sudoCmd); err != nil {
 		return "", err
 	}
 
 	go func() {
 		defer stdin.Close()
-		fmt.Fprintf(stdin, "%s\n", r.pass)
 		io.WriteString(stdin, script+"\n")
 	}()
 
@@ -201,7 +200,7 @@ git log -1 --oneline
 
 	fmt.Println("\n=== 1b. Running Goose Migrations on Production DB ===")
 	migrateCmd := `
-export PATH="/snap/bin:/usr/local/bin:$PATH"
+export PATH="/usr/local/go/bin:/usr/bin:/snap/bin:/usr/local/bin:$PATH"
 goose -dir /home/ubuntu/pidiekab/migrations postgres "postgres://pidiekab:pidiekab_strong_pass_2026!@127.0.0.1:5432/pidiekab_production?sslmode=disable" up
 `
 	out, err = exec.Sudo(migrateCmd)
@@ -210,7 +209,7 @@ goose -dir /home/ubuntu/pidiekab/migrations postgres "postgres://pidiekab:pidiek
 	fmt.Println("\n=== 2. Compiling Go binary on server ===")
 	compileCmd := `
 set -e
-export PATH="/snap/bin:/usr/local/bin:$PATH"
+export PATH="/usr/local/go/bin:/usr/bin:/snap/bin:/usr/local/bin:$PATH"
 cd /home/ubuntu/pidiekab/backend
 CGO_ENABLED=0 go build -ldflags="-s -w" -o /opt/pidiekab/current/bin/pidiekab.new ./cmd/pidiekab
 chown pidiekab:pidiekab /opt/pidiekab/current/bin/pidiekab.new
