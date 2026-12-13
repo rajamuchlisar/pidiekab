@@ -66,6 +66,8 @@ type ContentRender struct {
 	Title        string
 	Slug         string
 	Summary      string
+	SeoTitle     string
+	SeoDesc      string
 	BodyHTML     template.HTML
 	Address      string
 	Latitude     *float64
@@ -504,7 +506,8 @@ func (g *Generator) fetchPublishedContents(ctx context.Context) ([]ContentRender
 	// 2. Fetch published contents
 	query := `
 		SELECT
-			c.id, ct.locale, ct.title, ct.slug, COALESCE(ct.summary, ''), ct.body,
+			c.id, ct.locale, ct.title, ct.slug, COALESCE(ct.summary, ''),
+			COALESCE(ct.seo_title, ''), COALESCE(ct.seo_description, ''), ct.body,
 			COALESCE(c.address, ''), c.latitude, c.longitude,
 			cat_t.slug, cat_t.name,
 			COALESCE(m.storage_key, ''),
@@ -529,7 +532,8 @@ func (g *Generator) fetchPublishedContents(ctx context.Context) ([]ContentRender
 		var bodyBytes []byte
 		var mediaStorageKey string
 		if err := rows.Scan(
-			&item.ID, &item.Locale, &item.Title, &item.Slug, &item.Summary, &bodyBytes,
+			&item.ID, &item.Locale, &item.Title, &item.Slug, &item.Summary,
+			&item.SeoTitle, &item.SeoDesc, &bodyBytes,
 			&item.Address, &item.Latitude, &item.Longitude,
 			&item.CategorySlug, &item.CategoryName,
 			&mediaStorageKey,
@@ -3112,6 +3116,10 @@ html {
 		headerTopBanners = fmt.Sprintf(`<div class="site-wrapper" style="padding-top:0.5rem;">%s</div>`, headerTopBanners)
 	}
 	belowHeroBanners := renderBanners(banners, "below_hero")
+	indepHeroNotice := `<p style="margin-top:0.65rem;font-size:0.8125rem;color:#047857;font-weight:600;">Portal Informasi Independen Kabupaten Pidie — Bukan Situs Resmi Pemerintah</p>`
+	if locale == "en" {
+		indepHeroNotice = `<p style="margin-top:0.65rem;font-size:0.8125rem;color:#047857;font-weight:600;">Independent Information Portal of Pidie Regency — Not an Official Government Website</p>`
+	}
 
 	homeHTML := fmt.Sprintf(`<!DOCTYPE html>
 <html lang="%s">
@@ -3127,6 +3135,7 @@ html {
         <section class="hero">
             <h1>%s</h1>
             <p>%s</p>
+            `+indepHeroNotice+`
         </section>
 %s
         <section class="category-nav-section" aria-label="Kategori">
@@ -3220,8 +3229,13 @@ html {
 			catImageURL = toAbsoluteURL(g.baseURL, catContents[0].MainMediaURL)
 		}
 
+		catTitle := fmt.Sprintf("%s Kabupaten Pidie — Panduan & Direktori", cat.Name)
+		if locale == "en" {
+			catTitle = fmt.Sprintf("%s of Pidie Regency — Guide & Directory", cat.Name)
+		}
+
 		catSEO := renderSEOHeadTags(sc, g.baseURL, SEOMetadata{
-			Title:        cat.Name,
+			Title:        catTitle,
 			Description:  catDesc,
 			CanonicalURL: catCanonical,
 			AlternateID:  catAlternateID,
@@ -3302,10 +3316,10 @@ html {
 <body>
 %s
     <main class="site-wrapper" style="padding-top: 1.5rem;">
-        <p><a href="/%s/" class="back-btn">%s</a></p>
+        <nav aria-label="Breadcrumb"><p><a href="/%s/" class="back-btn">%s</a></p></nav>
         <section class="hero" style="margin-top: 0.5rem;">
             <span class="badge" style="background: rgba(5,150,105,0.15); color: #047857;">%s</span>
-            <h2>%s</h2>
+            <h1>%s</h1>
             <p>%s</p>
         </section>
         <section style="margin-top: 2rem;">
@@ -3461,9 +3475,18 @@ html {
 			contentImageURL = toAbsoluteURL(g.baseURL, sc.LogoURL)
 		}
 
+		seoTitle := c.Title
+		if strings.TrimSpace(c.SeoTitle) != "" {
+			seoTitle = c.SeoTitle
+		}
+		seoDesc := c.Summary
+		if strings.TrimSpace(c.SeoDesc) != "" {
+			seoDesc = c.SeoDesc
+		}
+
 		contentSEO := renderSEOHeadTags(sc, g.baseURL, SEOMetadata{
-			Title:        c.Title,
-			Description:  c.Summary,
+			Title:        seoTitle,
+			Description:  seoDesc,
 			CanonicalURL: canonical,
 			AlternateID:  altIDURL,
 			AlternateEN:  altENURL,
@@ -3494,6 +3517,47 @@ html {
 		}
 		articleMetaHTML := strings.Join(articleMetaParts, ` <span style="color:#cbd5e1;">•</span> `)
 
+		var relatedHTML strings.Builder
+		var relatedItems []ContentRender
+		for _, other := range contents {
+			if other.ID != c.ID && other.CategorySlug == c.CategorySlug {
+				relatedItems = append(relatedItems, other)
+				if len(relatedItems) >= 4 {
+					break
+				}
+			}
+		}
+		if len(relatedItems) > 0 {
+			relatedTitle := fmt.Sprintf("Artikel Terkait di %s", c.CategoryName)
+			if locale == "en" {
+				relatedTitle = fmt.Sprintf("Related Articles in %s", c.CategoryName)
+			}
+			relatedHTML.WriteString(fmt.Sprintf(`
+                <section class="related-articles-section" style="margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid #e2e8f0;">
+                    <h2 class="section-title" style="font-size:1.15rem;margin-bottom:1rem;">%s</h2>
+                    <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">`, template.HTMLEscapeString(relatedTitle)))
+			for _, rel := range relatedItems {
+				relPath := fmt.Sprintf("/%s/%s/%s/", locale, rel.CategorySlug, rel.Slug)
+				relatedHTML.WriteString(fmt.Sprintf(`
+                        <article class="card" style="padding:1rem;">
+                            <div>
+                                <span class="badge">%s</span>
+                                <h3 style="font-size:0.95rem;"><a href="%s">%s</a></h3>
+                            </div>
+                            <a href="%s" class="card-action">%s</a>
+                        </article>`,
+					template.HTMLEscapeString(rel.CategoryName),
+					relPath,
+					template.HTMLEscapeString(rel.Title),
+					relPath,
+					readMoreText,
+				))
+			}
+			relatedHTML.WriteString(`
+                    </div>
+                </section>`)
+		}
+
 		shareSidebarHTML, shareScriptHTML := renderArticleShareSidebar(c.Title, canonical, contentImageURL, locale)
 
 		detailHTML := fmt.Sprintf(`<!DOCTYPE html>
@@ -3506,11 +3570,13 @@ html {
 <body>
 %s
     <main class="site-wrapper article-page-container">
-        <p style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;font-size:0.85rem;margin-bottom:1.25rem;">
-            <a href="/%s/" class="back-btn" style="margin-bottom:0;">%s</a>
-            <span style="color:#94a3b8;">/</span>
-            <a href="/%s/%s/" class="back-btn" style="margin-bottom:0;">%s</a>
-        </p>
+        <nav aria-label="Breadcrumb">
+            <p style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;font-size:0.85rem;margin-bottom:1.25rem;">
+                <a href="/%s/" class="back-btn" style="margin-bottom:0;">%s</a>
+                <span style="color:#94a3b8;">/</span>
+                <a href="/%s/%s/" class="back-btn" style="margin-bottom:0;">%s</a>
+            </p>
+        </nav>
         <div class="article-layout">
             %s
             <div class="article-main-col">
@@ -3523,6 +3589,7 @@ html {
                     %s
                     %s
                 </article>
+                %s
             </div>
             %s
         </div>
@@ -3548,6 +3615,7 @@ html {
 			articleMetaHTML,
 			processedBodyHTML,
 			sourcesHTML.String(),
+			relatedHTML.String(),
 			tocSidebarHTML,
 			footerHTML,
 			shareScriptHTML,
@@ -4203,23 +4271,35 @@ func (g *Generator) renderSitemap(
 	// Contents ID
 	for _, c := range contentsID {
 		url := fmt.Sprintf("%s/id/%s/%s/", g.baseURL, c.CategorySlug, c.Slug)
+		lastmodTag := ""
+		if c.UpdatedAt != nil && !c.UpdatedAt.IsZero() {
+			lastmodTag = fmt.Sprintf("\n    <lastmod>%s</lastmod>", c.UpdatedAt.Format(time.RFC3339))
+		} else if c.PublishedAt != nil && !c.PublishedAt.IsZero() {
+			lastmodTag = fmt.Sprintf("\n    <lastmod>%s</lastmod>", c.PublishedAt.Format(time.RFC3339))
+		}
 		sb.WriteString(fmt.Sprintf(`  <url>
-    <loc>%s</loc>
+    <loc>%s</loc>%s
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-`, url))
+`, url, lastmodTag))
 	}
 
 	// Contents EN
 	for _, c := range contentsEN {
 		url := fmt.Sprintf("%s/en/%s/%s/", g.baseURL, c.CategorySlug, c.Slug)
+		lastmodTag := ""
+		if c.UpdatedAt != nil && !c.UpdatedAt.IsZero() {
+			lastmodTag = fmt.Sprintf("\n    <lastmod>%s</lastmod>", c.UpdatedAt.Format(time.RFC3339))
+		} else if c.PublishedAt != nil && !c.PublishedAt.IsZero() {
+			lastmodTag = fmt.Sprintf("\n    <lastmod>%s</lastmod>", c.PublishedAt.Format(time.RFC3339))
+		}
 		sb.WriteString(fmt.Sprintf(`  <url>
-    <loc>%s</loc>
+    <loc>%s</loc>%s
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-`, url))
+`, url, lastmodTag))
 	}
 
 	// Pages ID & EN
