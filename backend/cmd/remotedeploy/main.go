@@ -209,11 +209,13 @@ goose -dir /home/ubuntu/pidiekab/migrations postgres "postgres://pidiekab:pidiek
 
 	fmt.Println("\n=== 2. Compiling Go binary on server ===")
 	compileCmd := `
+set -e
 export PATH="/snap/bin:/usr/local/bin:$PATH"
 cd /home/ubuntu/pidiekab/backend
-CGO_ENABLED=0 go build -ldflags="-s -w" -o /opt/pidiekab/current/bin/pidiekab ./cmd/pidiekab
-chown pidiekab:pidiekab /opt/pidiekab/current/bin/pidiekab
-chmod +x /opt/pidiekab/current/bin/pidiekab
+CGO_ENABLED=0 go build -ldflags="-s -w" -o /opt/pidiekab/current/bin/pidiekab.new ./cmd/pidiekab
+chown pidiekab:pidiekab /opt/pidiekab/current/bin/pidiekab.new
+chmod +x /opt/pidiekab/current/bin/pidiekab.new
+mv -f /opt/pidiekab/current/bin/pidiekab.new /opt/pidiekab/current/bin/pidiekab
 rm -f /opt/pidiekab/current/pidiekab
 rm -rf /home/ubuntu/pidiekab/frontend/public-site /home/ubuntu/pidiekab/perencanaan
 `
