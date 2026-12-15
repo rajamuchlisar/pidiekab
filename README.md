@@ -96,10 +96,10 @@ Binary PidieKab dilengkapi perintah diagnostik dan pemeliharaan mandiri:
 ./bin/pidiekab admin list
 
 # Membuat akun administrator baru
-./bin/pidiekab admin create --email admin@pidiekab.go.id --name "Super Administrator" --password "AdminKuat1234!"
+./bin/pidiekab admin create --email admin@domain --name "Super Administrator" --password "Isi-Passwordmu"
 
 # Reset password administrator dan otomatis mencabut seluruh sesi login aktif
-./bin/pidiekab admin reset-password --email admin@pidiekab.go.id --password "PasswordBaru123!"
+./bin/pidiekab admin reset-password --email admin@domain --password "Isi-Passwordmu"
 
 # Mengisi database dengan baseline wilayah dan data demo
 ./bin/pidiekab seed
