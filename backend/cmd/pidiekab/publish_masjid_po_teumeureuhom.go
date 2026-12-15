@@ -131,9 +131,9 @@ func publishMasjidPoTeumeureuhomStory(ctx context.Context, dbPool *pgxpool.Pool,
     <figcaption>Masjid Bersejarah Po Teumeureuhom di Gampong Dayah Sinthop, Kecamatan Mila, Kabupaten Pidie: atap tumpang tiga tingkat berbahan sirap kayu tua berpadu dengan kolam kulah mata air abadi dan nisan kuno era Kesultanan Aceh abad ke-16/17. (Foto Dok. Editorial pidiekab.web.id)</figcaption>
 </figure>
 
-<p class="editorial-lead">Di ceruk lembah pedalaman Kecamatan Mila, sekitar dua belas kilometer ke arah barat daya dari hiruk-pikuk Kota Sigli, waktu seakan melambat dan meluruhkan kecongkakan zaman. Di bawah bayang-bayang kabut pegunungan Bukit Barisan yang membiru di kejauhan, berdiri sebuah monumen kayu yang bersahaja namun memancarkan wibawa spiritual yang tak tertandingi: <strong>Masjid Po Teumeureuhom</strong>. Lebih dari empat abad berselang sejak tiang-tiang kayu ulinnya pertama kali dipancangkan ke bumi, situs cagar budaya ini tetap tegak berdiri sebagai episentrum ingatan kolektif, lentera tarekat, serta saksi bisu jalinan diplomasi maritim internasional yang pernah menghubungkan Tanah Pedir dengan takhta-takhta agung di Semenanjung Melayu.</p>
+<p class="editorial-lead">Di ceruk lembah pedalaman Kecamatan Mila, sekitar dua belas kilometer ke arah barat daya dari Kota Sigli, berdiri bangunan kayu bersahaja di bawah bayang-bayang pegunungan Bukit Barisan: <strong>Masjid Po Teumeureuhom</strong>. Lebih dari empat abad sejak tiang-tiang kayu ulinnya dipancangkan ke bumi, situs cagar budaya ini tetap tegak menjadi pusat ingatan kolektif, tempat pengajaran tarekat, serta peninggalan diplomasi maritim yang pernah menghubungkan Tanah Pedir dengan kesultanan di Semenanjung Melayu.</p>
 
-<p>Bagi masyarakat Kabupaten Pidie, nama <em>Mila</em> dan <em>Po Teumeureuhom</em> bukan sekadar koordinat geografis atau catatan kering di atas kertas silsilah. Keduanya adalah ruh dari sebuah peradaban agraris dan spiritual yang kokoh. Di sinilah kosmologi Islam Nusantara bertaut mesra dengan kearifan lokal Aceh, melahirkan sebuah harmoni tempat kekuasaan politik tunduk pada kesucian syariat, dan keindahan arsitektur menjadi wujud sembah sujud kepada Sang Maha Pencipta.</p>
+<p>Bagi masyarakat Kabupaten Pidie, nama <em>Mila</em> dan <em>Po Teumeureuhom</em> melekat sebagai bagian dari peradaban agraris dan spiritual setempat. Di kawasan ini, tradisi keislaman berpadu dengan kearifan lokal Aceh dalam tata ruang masjid yang sarat makna arsitektural.</p>
 
 <h2 id="i-hakikat-gelar-po-teumeureuhom" class="editorial-chapter-title">I. Hakikat Gelar Po Teumeureuhom: Menyusuri Jejak Sang Sultan dan Pemimpin Agung</h2>
 <p>Untuk memahami kedalaman sejarah situs ini, kita mesti menyingkap lapis demi lapis makna di balik frasa <strong>Po Teumeureuhom</strong>. Dalam leksikon bahasa dan sosiologi masyarakat Aceh klasik, <em>Po</em> adalah sapaan takzim tertinggi yang bermakna “Tuan”, “Gusti”, atau “Paduka Pemimpin”, sedangkan <em>Teumeureuhom</em> berakar dari kata serapan bahasa Arab <em>al-Marhum</em>, yakni sosok mulia yang telah berpulang ke haribaan Ilahi dan senantiasa dilimpahi curahan rahmat-Nya.</p>
@@ -186,12 +186,12 @@ func publishMasjidPoTeumeureuhomStory(ctx context.Context, dbPool *pgxpool.Pool,
 <h2 id="vi-benteng-spiritual-perang-aceh" class="editorial-chapter-title">VI. Benteng Spiritual Perang Aceh dan Kobaran Semangat Tiro</h2>
 <p>Ketika genderang Perang Aceh meletus dahsyat pada tahun 1873 menyusul agresi militer pemerintah kolonial Hindia Belanda, wilayah Pidie bertransformasi menjadi palagan gerilya yang paling gigih dan pantang menyerah. Kecamatan Mila, bersama tetangganya Kecamatan Tiro, membentuk poros perlawanan semesta yang dipimpin oleh para ulama pejuang garis depan, terutama wangsa <strong>Teungku Chik di Tiro (Muhammad Saman)</strong>.</p>
 
-<p>Masjid Po Teumeureuhom memainkan peranan sentral sebagai benteng spiritual pertahanan rakyat. Di serambi masjid berlantai papan ini, para pejuang berkumpul di malam-malam gulita sebelum melancarkan serangan gerilya ke pos-pos konsentrasi Belanda di benteng Sigli dan Keumala. Di bawah pendar lampu teplok minyak kelapa, bait-bait epik <em>Hikayat Prang Sabi</em> dilantunkan dengan nada bergetar yang menyulut keberanian para mujahidin menentang penindasan kolonial.</p>
+<p>Masjid Po Teumeureuhom menjadi pusat spiritual pertahanan rakyat. Di serambi masjid berlantai papan ini, para pejuang berkumpul di malam hari sebelum melancarkan serangan gerilya ke pos-pos konsentrasi Belanda di benteng Sigli dan Keumala. Di bawah pendar lampu teplok minyak kelapa, bait-bait epik <em>Hikayat Prang Sabi</em> dilantunkan untuk mengobarkan keberanian para mujahidin menentang penindasan kolonial.</p>
 
 <p>Catatan militer korps marsose Belanda di bawah pimpinan J.B. van Heutsz dan penasihat orientalis Snouck Hurgronje mengakui bahwa menundukkan pedalaman Pidie adalah tugas yang mustahil hanya dengan senjata api, karena kekuatan utama rakyat berakar pada keyakinan iman yang dipompa dari masjid-masjid keramat seperti yang ada di Mila dan Tiro.</p>
 
 <h2 id="vii-tradisi-komunal-yang-terus-berdenyut" class="editorial-chapter-title">VII. Tradisi Komunal yang Terus Berdenyut: Ziarah, Nazar, dan Khanduri Blang</h2>
-<p>Hingga memasuki dekade ketiga abad ke-21, denyut kehidupan sosial dan ritual keagamaan di Masjid Po Teumeureuhom tidak pernah padam. Situs ini bukan sekadar museum mati yang sunyi dari langkah kaki manusia, melainkan ruang komunal yang berdenyut aktif bersama kehidupan warganya:</p>
+<p>Hingga memasuki dekade ketiga abad ke-21, aktivitas sosial dan ritual keagamaan di Masjid Po Teumeureuhom tetap berlangsung. Situs ini aktif digunakan sebagai ruang komunal warga setempat:</p>
 
 <ul>
     <li><strong>Tradisi Peuleuh Kaoy (Melepas Nazar):</strong> Masyarakat Pidie, khususnya kaum perantau yang mengadu nasib di Jakarta, Malaysia, atau jazirah Arab, memiliki kebiasaan bernazar. Ketika mereka sembuh dari sakit parah, dikaruniai keturunan, atau meraih keberhasilan dalam niaga, mereka akan pulang ke gampong halaman dan menggelar kenduri pelepasan nazar di Masjid Po Teumeureuhom dengan memotong kambing atau lembu untuk dibagikan kepada fakir miskin dan anak yatim.</li>
@@ -199,18 +199,18 @@ func publishMasjidPoTeumeureuhomStory(ctx context.Context, dbPool *pgxpool.Pool,
     <li><strong>Peringatan Maulid Nabi (Khanduri Mulod):</strong> Selama bulan Rabiul Awal hingga Jumadil Akhir, masjid ini dipenuhi gema selawat dan pertunjukan seni zikir meurukon yang dilantunkan semalam suntuk oleh kelompok pemuda gampong.</li>
 </ul>
 
-<h2 id="viii-tantangan-pelestarian" class="editorial-chapter-title">VIII. Tantangan Pelestarian: Menjaga Nafas Cagar Budaya di Era Modern</h2>
+<h2 id="viii-tantangan-pelestarian" class="editorial-chapter-title">VIII. Tantangan Pelestarian: Menjaga Cagar Budaya pada Masa Kini</h2>
 <p>Sebagai salah satu warisan sejarah tertua di Provinsi Aceh, Masjid Po Teumeureuhom Mila telah ditetapkan sebagai <strong>Situs Cagar Budaya Peringkat Kabupaten dan Provinsi</strong> di bawah pembinaan Balai Pelestarian Kebudayaan (BPK) Wilayah I Aceh dan Dinas Kebudayaan Kabupaten Pidie.</p>
 
 <p>Namun, merawat bangunan kayu berusia empat abad tentu menghadapi tantangan konservasi yang tidak ringan. Perubahan iklim tropis, kelembapan udara tinggi, pelapukan alami serat kayu, serta ancaman rayap membutuhkan penanganan konservasi saintifik berkala tanpa merusak nilai keaslian (*otentisitas*) struktur aslinya. Komunitas adat Dayah Sinthop bersama juru pelihara cagar budaya secara swadaya terus mengawasi kebersihan kolam kulah, merawat batu nisan dari lumut kerak, dan menjaga agar setiap renovasi minor tetap patuh pada kaidah pemugaran warisan sejarah.</p>
 
-<h2 id="epilog-cahaya-abadi" class="editorial-chapter-title">Epilog: Cahaya Abadi di Bumi Po Teumeureuhom</h2>
-<p>Menjelang senja di Kecamatan Mila, manakala mentari surut di balik punggung perbukitan Bukit Barisan, pantulan rona langit jingga tembaga berpendar di atas air kolam kulah purba. Suara azan Magrib berkumandang merdu dari pengeras suara masjid, bersahut-sahutan dengan desir angin lembah yang menyusup di antara celah-celah ukiran kayu kuno.</p>
+<h2 id="epilog-cahaya-abadi" class="editorial-chapter-title">Epilog: Warisan Sejarah di Bumi Po Teumeureuhom</h2>
+<p>Menjelang senja di Kecamatan Mila, saat matahari turun di balik punggung perbukitan Bukit Barisan, pantulan langit jingga tampak di atas air kolam kulah tua. Suara azan Magrib berkumandang dari masjid, beriringan dengan angin lembah yang melewati celah-celah ukiran kayu kuno.</p>
 
-<p>Masjid Po Teumeureuhom Mila adalah bukti hidup bahwa kebesaran sebuah peradaban tidak diukur dari kemegahan kubah emas atau menara beton yang menjulang pongah, melainkan dari ketulusan nilai, keteguhan tauhid, dan ketahanan batin para pembangunnya. Di tanah Mila, jejak para sultan dan ulama abad ke-17 masih terus bernafas, mengingatkan generasi hari ini bahwa dari kearifan masa lalulah, fondasi masa depan ditegakkan dengan penuh martabat.</p>
+<p>Masjid Po Teumeureuhom Mila menunjukkan bahwa kekuatan sebuah peradaban terletak pada ketulusan nilai dan keteguhan tauhid para pembangunnya. Di tanah Mila, jejak para sultan dan ulama abad ke-17 tetap terjaga untuk dipelajari oleh generasi masa kini.</p>
 
 <div class="editorial-sources-box">
-    <h4>📚 Rujukan Pustaka, Manuskrip, &amp; Arsip Kredibel:</h4>
+    <h4>Rujukan Pustaka, Manuskrip, &amp; Arsip Kredibel:</h4>
     <ol>
         <li><strong>Ar-Raniri, Syekh Nuruddin (1638–1644 M)</strong>. <em>Bustan al-Salatin fi Dhikr al-Awwalin wa al-Akhirin</em>. Naskah historiografi Kesultanan Aceh Darussalam.</li>
         <li><strong>Lombard, Denys (1991)</strong>. <em>Kerajaan Aceh: Zaman Sultan Iskandar Muda (1607–1636)</em>. Jakarta: Balai Pustaka &amp; École française d'Extrême-Orient.</li>

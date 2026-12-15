@@ -15,19 +15,19 @@ func getBatch3() []EditorialArticle {
 			ScheduleDate: time.Date(2026, 12, 6, 9, 0, 0, 0, wib).UTC(),
 			IDTitle:      "Benteng Kuta Asan Sigli: Jejak Epik Benteng Pertahanan Melawan Invasi Kolonial",
 			IDSlug:       "benteng-kuta-asan-sigli-jejak-benteng-pertahanan",
-			IDSummary:    "Situs pertahanan maritim bersejarah yang menjadi saksi bisu kegigihan pejuang Pidie dalam menahan gempuran armada penjajah.",
-			IDSEOTitle:   "Benteng Kuta Asan Sigli: Saksi Bisu Perlawanan Maritim Rakyat Pidie",
+			IDSummary:    "Situs pertahanan maritim bersejarah yang merekam kegigihan pejuang Pidie dalam menahan gempuran armada penjajah.",
+			IDSEOTitle:   "Benteng Kuta Asan Sigli: Jejak Perlawanan Maritim Rakyat Pidie",
 			IDSEODesc:    "Menelusuri sejarah heroik Benteng Kuta Asan di Kota Sigli, Pidie. Arsitektur benteng pertahanan pantai, meriam Kupaleh, dan riwayat Perang Aceh abad ke-19.",
 			IDBodyHTML: `
 <h2>Benteng Karang Penjaga Pintu Masuk Pesisir Pedir</h2>
-<p>Di jantung kawasan perkotaan Sigli, tepatnya di tepian muara aliran sungai Krueng Baro yang bermuara ke Selat Malaka, berdiri sebuah saksi bisu heroisme masa lampau: <strong>Benteng Kuta Asan</strong>. Bagi masyarakat Kabupaten Pidie, situs cagar budaya militer ini bukan sekadar reruntuhan susunan batu bata merah kuno, melainkan simbol abadi kegigihan, patriotisme, dan keteguhan iman para syuhada Aceh dalam mempertahankan kedaulatan tanah air dari agresi militer armada kolonial Belanda pada paruh akhir abad ke-19.</p>
+<p>Di kawasan perkotaan Sigli, tepatnya di tepian muara sungai Krueng Baro yang bermuara ke Selat Malaka, berdiri peninggalan pertahanan masa lampau: <strong>Benteng Kuta Asan</strong>. Bagi masyarakat Kabupaten Pidie, situs cagar budaya militer ini melambangkan kegigihan dan keteguhan para syuhada Aceh dalam mempertahankan kedaulatan tanah air dari agresi armada kolonial Belanda pada paruh akhir abad ke-19.</p>
 
-<p>Kawasan pesisir Pedir (nama kuno bagi wilayah Pidie) sejak zaman kejayaan Kesultanan Aceh Darussalam telah memegang peranan geopolitik dan maritim yang sangat krusial. Sigli merupakan pelabuhan niaga dan logistik utama tempat kapal-kapal dagang dari Gujarat, Tiongkok, Arab, dan Eropa bersandar untuk memuat komoditas lada hitam dan hasil bumi. Sadar akan posisi strategis pelabuhan ini sebagai pintu gerbang menuju pedalaman lembah pertanian Pidie yang makmur, para penguasa dan panglima perang setempat mendirikan benteng pertahanan pantai yang kokoh bernama Kuta Asan.</p>
+<p>Kawasan pesisir Pedir (nama kuno wilayah Pidie) sejak masa Kesultanan Aceh Darussalam memiliki peran geopolitik dan maritim yang penting. Sigli merupakan pelabuhan niaga dan logistik utama tempat kapal-kapal dagang dari Gujarat, Tiongkok, Arab, dan Eropa bersandar untuk memuat lada hitam dan hasil bumi. Menyadari posisi strategis pelabuhan ini sebagai pintu masuk menuju pedalaman lembah pertanian Pidie, para penguasa dan panglima perang setempat mendirikan benteng pertahanan pantai bernama Kuta Asan.</p>
 
 <h2>Arsitektur Militer Tradisional: Perpaduan Bata Merah dan Karang Laut</h2>
-<p>Kuta Asan dibangun dengan teknik rekayasa pertahanan militer tradisional yang sangat tangguh. Struktur dinding benteng memiliki ketebalan mencapai lebih dari satu meter, dirancang khusus untuk mampu meredam daya hancur proyektil meriam kapal perang musuh yang ditembakkan dari laut lepas.</p>
+<p>Kuta Asan dibangun dengan teknik rekayasa pertahanan militer tradisional yang tangguh. Struktur dinding benteng memiliki ketebalan lebih dari satu meter untuk meredam daya hancur proyektil meriam kapal perang musuh yang ditembakkan dari laut lepas.</p>
 
-<p>Material penyusun dinding benteng merupakan perpaduan antara batu bata tanah liat bakar lokal berkualitas tinggi dengan pecahan bongkahan batu karang laut padat (<em>karang meuseugit</em>). Sebagai perekat antarbatuan, para tukang bangunan kuno tidak menggunakan semen modern, melainkan adonan lepa kapur tradisional yang dicampur getah pohon, pasir pantai halus, dan putih telur unggas—sebuah teknologi vernakular yang terbukti membuat struktur benteng tetap berdiri kokoh meski telah berusia lebih dari satu abad.</p>
+<p>Material penyusun dinding benteng memadukan batu bata tanah liat bakar lokal dengan pecahan bongkahan batu karang laut padat (<em>karang meuseugit</em>). Sebagai perekat antarbatuan, para tukang bangunan kuno memakai adonan lepa kapur tradisional yang dicampur getah pohon, pasir pantai halus, dan putih telur unggas, sebuah teknik konstruksi yang menjaga struktur benteng tetap kokoh hingga lebih dari satu abad.</p>
 
 <p>Di sudut-sudut benteng, dibangun menara pengintai pengawas (<em>bastion</em>) yang dilengkapi dengan lubang-lubang bidik tembak senapan (<em>embrasure</em>) dan landasan peletakan meriam artileri pantai. Dalam toponimi lisan masyarakat Sigli, meriam-meriam pertahanan Kuta Asan kerap disebut dengan nama kehormatan <em>Kupaleh</em>, senjata pertahanan yang beberapa kali berhasil memukul mundur pendaratan pasukan infanteri musuh di bibir pantai muara Sigli.</p>
 
@@ -39,7 +39,7 @@ func getBatch3() []EditorialArticle {
 <h2>Revitalisasi Cagar Budaya dan Edukasi Generasi Muda</h2>
 <p>Kini, sisa-sisa reruntuhan Benteng Kuta Asan di Sigli telah ditetapkan sebagai situs cagar budaya yang dilindungi undang-undang. Kompleks bersejarah ini dirawat dan ditata kembali sebagai ruang terbuka hijau edukatif, tempat generasi muda, pelajar, dan wisatawan dapat belajar menelusuri jejak-jejak patriotisme leluhur.</p>
 
-<p>Mengunjungi Benteng Kuta Asan, menyentuh tekstur bata merah tuanya yang kokoh sembari memandang hamparan ombak Selat Malaka yang memecah di kejauhan, menghadirkan debar emosional mendalam tentang harga mahal dari sebuah kemerdekaan. Kuta Asan adalah monumen abadi jiwa ksatria Pidie—menegaskan kepada dunia bahwa tanah ini dibangun di atas pondasi keberanian, kehormatan, dan cinta tanah air yang tak lekang oleh zaman.</p>
+<p>Mengunjungi Benteng Kuta Asan, menyentuh bata merah tuanya sembari memandang ombak Selat Malaka di kejauhan, mengingatkan pengunjung akan mahalnya harga sebuah kemerdekaan. Kuta Asan tetap berdiri sebagai pengingat keberanian dan kecintaan rakyat Pidie terhadap tanah airnya.</p>
 `,
 			ENTitle:    "Kuta Asan Fort Sigli: Epic Bastion of Maritime Resistance Against Colonial Forces",
 			ENSlug:     "kuta-asan-fort-sigli-bastion-maritime-resistance",
@@ -89,12 +89,12 @@ func getBatch3() []EditorialArticle {
 			IDSEODesc:    "Ziarah cagar budaya Makam Pahlawan Nasional Teungku Chik Di Tiro (Muhammad Saman) di Tiro, Pidie. Sejarah Perang Sabil, Hikayat Prang Sabi, dan teladan juang.",
 			IDBodyHTML: `
 <h2>Persemayaman Abadi Panglima Besar Perang Sabil</h2>
-<p>Di kaki perbukitan hijau Kemukiman Truseb yang tenang dan berhawa sejuk di Kecamatan Tiro, Kabupaten Pidie, bersemayam jasad salah seorang putra terbaik bangsa Indonesia: <strong>Teungku Chik Di Tiro</strong> (Muhammad Saman). Kompleks makam cagar budaya nasional ini bukan sekadar pusara peristirahatan terakhir seorang tokoh sejarah, melainkan monumen spiritual yang mengabadikan riwayat kepemimpinan seorang ulama intelektual, mujahid kharismatik, dan panglima perang agung yang berhasil mengobarkan kembali api perlawanan semesta rakyat Aceh melawan tirani penjajahan kolonial Belanda pada paruh akhir abad ke-19.</p>
+<p>Di kaki perbukitan hijau Kemukiman Truseb yang sejuk di Kecamatan Tiro, Kabupaten Pidie, bersemayam jasad salah seorang putra terbaik bangsa Indonesia: <strong>Teungku Chik Di Tiro</strong> (Muhammad Saman). Kompleks makam cagar budaya nasional ini mengabadikan riwayat kepemimpinan seorang ulama intelektual dan panglima perang yang mengobarkan kembali perlawanan semesta rakyat Aceh melawan penjajahan kolonial Belanda pada paruh akhir abad ke-19.</p>
 
 <p>Lahir di Gampong Dayah Meunara, Kemukiman Tiro pada tahun 1836 dari garis keluarga ulama terkemuka, Muhammad Saman muda menempuh pendidikan keagamaan mendalam di berbagai dayah dan pesantren terkemuka di Aceh sebelum menunaikan ibadah haji dan memperdalam wawasan peradaban Islam di Tanah Suci Mekkah. Di sanalah beliau bersentuhan dengan gerakan pembaruan Islam global dan gerakan pembebasan bangsa-bangsa Muslim dari cengkeraman imperialisme Barat.</p>
 
 <h2>Hikayat Prang Sabi: Sastra Epik Pengobar Jihad Kebangsaan</h2>
-<p>Sekembalinya ke Tanah Rencong ketika Perang Aceh sedang berkecamuk dengan dahsyat, Teungku Chik Di Tiro menyaksikan kondisi moral perjuangan rakyat yang sempat melemah akibat gugurnya sejumlah pemimpin militer terkemuka. Dengan kepiawaian intelektual dan kedalaman spiritualnya, beliau mereorganisasi kekuatan laskar perlawanan rakyat tidak hanya melalui taktik militer di medan laga, melainkan melalui gerakan kebudayaan yang sangat monumental: menyebarkan dan mempopulerkan sastra epik <strong>Hikayat Prang Sabi</strong>.</p>
+<p>Sekembalinya ke Tanah Rencong saat Perang Aceh berkecamuk, Teungku Chik Di Tiro menyaksikan kondisi moral perjuangan rakyat yang sempat melemah akibat gugurnya sejumlah pemimpin militer. Dengan kecakapan intelektual dan keteguhan imannya, beliau menata ulang laskar perlawanan rakyat lewat taktik militer sekaligus gerakan kebudayaan: menyebarkan dan mempopulerkan sastra epik <strong>Hikayat Prang Sabi</strong>.</p>
 
 <p>Syair-syair heroik Hikayat Prang Sabi yang digubah dalam bahasa Aceh yang indah dan berima magis dilantunkan di setiap meunasah, masjid, dan dayah di pelosok gampong. Syair ini membangkitkan kesadaran teologis bahwa berjuang membela tanah air, martabat bangsa, dan agama dari ketidakadilan penjajah adalah kewajiban suci (<em>fardhu 'ain</em>). Dampaknya luar biasa; gelombang ribuan pejuang sukarela dari kalangan ulama, santri, bangsawan, hingga rakyat jelata berbondong-bondong menyatukan barisan di bawah panji kepemimpinan Teungku Chik Di Tiro.</p>
 
@@ -182,9 +182,9 @@ func getBatch3() []EditorialArticle {
 
 <ol>
   <li><strong>Saleum (Salam Penghormatan):</strong> Penari membuka pementasan dengan melantunkan salam ta'zim, memohon berkah Ilahi, dan menyapa para tamu kehormatan.</li>
-  <li><strong>Likok (Gerak Dinamis):</strong> Fase tarian di mana gerakan fisik tubuh, petikan jari, dan tempo tepukan dada mulai dipercepat secara bergelombang.</li>
+  <li><strong>Likok (Gerak Dinamis):</strong> Fase tarian ketika gerakan fisik tubuh, petikan jari, dan tempo tepukan dada mulai dipercepat secara bergelombang.</li>
   <li><strong>Saman & Kisah:</strong> Penari duduk bersila atau berlutut serempak, menggerakkan kepala dan dada mengikuti lantunan kisah moral, sejarah Kesultanan, atau wejangan etika kehidupan dari Aneuk Syahi.</li>
-  <li><strong>Lanie (Puncak Kecepatan):</strong> Klimaks tarian di mana ritme gerak dan hentakan kaki mencapai kecepatan puncaknya yang eksplosif, menguji batas ketahanan fisik dan kekompakan para penari hingga akhir pementasan.</li>
+  <li><strong>Lanie (Puncak Kecepatan):</strong> Klimaks tarian saat ritme gerak dan hentakan kaki mencapai kecepatan puncaknya yang eksplosif, menguji ketahanan fisik dan kekompakan para penari hingga akhir pementasan.</li>
 </ol>
 
 <p>Tari Seudati adalah mahakarya kebudayaan Kabupaten Pidie yang telah memikat panggung-panggung festival seni budaya di Paris, Tokyo, London, hingga New York. Tarian ini membuktikan bahwa tubuh manusia, ketika digerakkan oleh ketulusan jiwa, kekompakan persaudaraan, dan nilai spiritualitas luhur, mampu menjadi instrumen musik paling agung di dunia.</p>
@@ -253,7 +253,7 @@ func getBatch3() []EditorialArticle {
 <h2>Kemewahan Seni Kriya Tekstil Kerajaan di Gampong Aree</h2>
 <p>Dalam tata upacara adat dan kebesaran masyarakat Aceh, kilau kemilau benang emas dan perak yang menghiasi pelaminan pengantin serta dekorasi rumah adat selalu memancarkan aura kemegahan aristokratik yang memukau. Di balik kemewahan visual tersebut, terdapat sebuah sentra kriya tekstil tradisional tertua dan paling prestisius di Kabupaten Pidie yang memproduksi mahakarya tersebut: <strong>Sentra Kerajinan Sulam Kasab</strong> di Kemukiman Gampong Aree, Kecamatan Delima.</p>
 
-<p>Sulam Kasab (atau sering disebut tekat benang emas) adalah seni kriya tradisional menyulam dan merekatkan benang emas atau benang perak secara timbul di atas lembaran kain beludru (<em>velvet</em>) berkualitas tinggi. Sejak masa kejayaan Kesultanan Aceh Darussalam pada abad ke-16 dan ke-17, sulaman kasab telah menjadi penanda status sosial, kebangsawanan, dan kehormatan keluarga. Karya seni kriya dari Delima ini menghiasi singgasana raja, tirai dinding istana (<em>tabir</em>), sarung bantal adat (<em>bantal meukutep</em>), tudung saji (<em>sange</em>), hingga busana pengantin tradisional Aceh yang sarat filosofi.</p>
+<p>Sulam Kasab (sering disebut tekat benang emas) adalah seni kriya tradisional menyematkan dan merekatkan benang emas atau benang perak secara timbul di atas lembaran kain beludru (<em>velvet</em>) berkualitas tinggi. Sejak masa kejayaan Kesultanan Aceh Darussalam pada abad ke-16 dan ke-17, sulaman kasab telah menjadi penanda status sosial, kebangsawanan, dan kehormatan keluarga. Karya seni kriya dari Delima ini menghiasi singgasana raja, tirai dinding istana (<em>tabir</em>), sarung bantal adat (<em>bantal meukutep</em>), tudung saji (<em>sange</em>), hingga busana pengantin tradisional Aceh yang sarat filosofi.</p>
 
 <h2>Ketelitian Jemari Pande Kasab: Proses Pengerjaan Tangan Berbulan-bulan</h2>
 <p>Menciptakan selembar kain sulam kasab bukanlah pekerjaan mekanis pabrik, melainkan kerja kesenian tangan murni yang menuntut ketekunan luar biasa, kesabaran jiwa, dan ketelitian mata dari para perajin wanita yang di gampong dikenal dengan sebutan kehormatan <em>Pande Kasab</em>. Sebagian besar proses pengerjaan dilakukan di rumah-rumah panggung tradisional dengan memanfaatkan bingkai pemidang kayu mendatar (<em>ram</em>).</p>
@@ -273,13 +273,13 @@ func getBatch3() []EditorialArticle {
 <p>Setiap goresan motif pada Sulam Kasab Delima tidak sekadar dirancang untuk keindahan visual, melainkan mengandung pesan filosofis dan doa restu para leluhur bagi pasangan pengantin atau pemilik rumah:</p>
 
 <ul>
-  <li><strong>Motif Pucuk Rebung:</strong> Simbol tunas bambu muda yang melambangkan pertumbuhan generasi baru yang tangguh, kesuburan keluarga, serta kerendahan hati—sebagaimana bambu yang semakin tinggi semakin merunduk.</li>
+  <li><strong>Motif Pucuk Rebung:</strong> Simbol tunas bambu muda yang melambangkan pertumbuhan generasi baru yang tangguh, kesuburan keluarga, serta kerendahan hati, sebagaimana bambu yang semakin tinggi semakin merunduk.</li>
   <li><strong>Motif Bungong Kalimah & Bungong Geulima:</strong> Ornamen floral bergaya geometris terinspirasi dari kuntum bunga delima dan ukiran kaligrafi Islam, melambangkan keharuman akhlak, keindahan budi pekerti, dan kepatuhan pada syariat.</li>
   <li><strong>Motif Awan Meucanek (Awan Berarak):</strong> Garis-garis lengkung berkelok menyerupai formasi awan di langit senja, menyimbolkan ketenangan batin, keharmonisan rumah tangga, dan keluasan rezeki yang mengalir tiada henti.</li>
 </ul>
 
 <h2>Ketahanan Ekonomi Kreatif dan Pengakuan Nasional</h2>
-<p>Di era modern saat ini, kriya Sulam Kasab dari Kecamatan Delima terus bertahan dan bertransformasi menjadi komoditas ekonomi kreatif unggulan Kabupaten Pidie. Di bawah pembinaan Dewan Kerajinan Nasional Daerah (Dekranasda) Kabupaten Pidie, para pengrajin di Gampong Aree kini tidak hanya memproduksi perlengkapan pelaminan tradisional, tetapi juga mendiversifikasi produk ke dalam bentuk cinderamata modern seperti tas pesta, dompet kasab, hiasan dinding kaligrafi, hingga kotak perhiasan mewah.</p>
+<p>Kini, kriya Sulam Kasab dari Kecamatan Delima bertahan dan berkembang menjadi komoditas ekonomi kreatif unggulan Kabupaten Pidie. Di bawah pembinaan Dewan Kerajinan Nasional Daerah (Dekranasda) Kabupaten Pidie, para pengrajin di Gampong Aree memproduksi perlengkapan pelaminan tradisional sekaligus mengembangkan produk cenderamata modern seperti tas pesta, dompet kasab, hiasan dinding kaligrafi, hingga kotak perhiasan.</p>
 
 <p>Karya sulam kasab Delima kerap mewakili Provinsi Aceh dalam berbagai pameran kriya bergengsi tingkat nasional seperti Inacraft di Jakarta dan pameran kriya internasional, membuktikan bahwa kemewahan benang emas warisan leluhur Pidie tetap memancarkan pesona abadi yang dikagumi melintasi zaman.</p>
 `,
@@ -367,7 +367,7 @@ func getBatch3() []EditorialArticle {
 </ul>
 
 <h2>Jangkauan Pasar Nasional Hingga Ekspor Mancanegara</h2>
-<p>Dari ruko-ruko dan gudang-gudang distribusi di Beureunuen, puluhan ton Kerupuk Mulieng dikirimkan setiap pekan ke berbagai kota besar di Sumatra dan Pulau Jawa, seperti Banda Aceh, Medan, Pekanbaru, Padang, Batam, Jakarta, hingga Surabaya. Tidak hanya merajai pasar domestik, Kerupuk Mulieng Beureunuen juga telah menembus pasar ekspor regional ke Malaysia, Singapura, Brunei Darussalam, hingga menjadi komoditas diaspora yang dikirim ke Australia dan negara-negara Timur Tengah.</p>
+<p>Dari ruko dan gudang distribusi di Beureunuen, puluhan ton Kerupuk Mulieng dikirim setiap pekan ke berbagai kota besar di Sumatra dan Pulau Jawa, seperti Banda Aceh, Medan, Pekanbaru, Padang, Batam, Jakarta, hingga Surabaya. Selain memasok pasar domestik, Kerupuk Mulieng Beureunuen juga menembus pasar ekspor regional ke Malaysia, Singapura, Brunei Darussalam, hingga menjadi komoditas diaspora yang dikirim ke Australia dan negara-negara Timur Tengah.</p>
 
 <p>Sentra Kerupuk Mulieng Beureunuen adalah bukti keteladanan etos kerja, ketangguhan ekonomi rakyat, dan kejelian bisnis masyarakat Kabupaten Pidie. Dari sebiji melinjo bersahaja di pekarangan rumah, para perempuan Pidie berhasil memintal pundi-pundi kemakmuran keluarga dan mengharumkan nama daerah di kancah perdagangan nasional dan internasional.</p>
 `,

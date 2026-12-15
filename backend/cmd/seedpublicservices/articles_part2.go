@@ -1,4 +1,4 @@
-package main
+﻿package main
 
 func getArticles7to12() []ContentSeed {
 	return []ContentSeed{
@@ -25,8 +25,8 @@ func getArticles7to12() []ContentSeed {
 
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
 <h3 style="color:#0369a1;margin-top:0;">2. Perguruan Tinggi Kesehatan & Keagamaan Lainnya</h3>
-<p>• <strong>STIKes Medika Seramoe Barat:</strong> Jl. Prof. A. Majid Ibrahim, Sigli — Program Studi Ilmu Keperawatan, Kebidanan, dan Farmasi.<br>
-• <strong>Akademi Keperawatan (Akper) Pemkab Pidie:</strong> Jl. T. Umar, Sigli — Menghasilkan tenaga medis paramedis berdedikasi.<br>
+<p>• <strong>STIKes Medika Seramoe Barat:</strong> Jl. Prof. A. Majid Ibrahim, Sigli. Program Studi Ilmu Keperawatan, Kebidanan, dan Farmasi.<br>
+• <strong>Akademi Keperawatan (Akper) Pemkab Pidie:</strong> Jl. T. Umar, Sigli. Menghasilkan tenaga medis paramedis berdedikasi.<br>
 • <strong>STAI Tgk. Chik Pante Kulu & IAI Al-Amir Aziziyah:</strong> Mencetak akademisi syariah, tarbiyah, dan ekonomi Islam.</p>
 </div>
 
@@ -45,7 +45,7 @@ func getArticles7to12() []ContentSeed {
 
 <h2>3. Sekolah Menengah Unggulan & Madrasah Aliyah</h2>
 <ul>
-<li><strong>SMA Negeri 1 Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Sigli — Sekolah tertua di Pidie yang melahirkan banyak birokrat, dokter, dan akademisi nasional.</li>
+<li><strong>SMA Negeri 1 Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Sigli. Sekolah tertua di Pidie yang melahirkan banyak birokrat, dokter, dan akademisi nasional.</li>
 <li><strong>SMA Negeri 1 Mutiara (Beureunuen):</strong> Salah satu SMA favorit dengan prestasi sains dan olimpiade di wilayah timur.</li>
 <li><strong>MAN 1 Pidie (Model Sigli):</strong> Madrasah Aliyah Negeri rujukan dengan penguatan riset ilmiah dan nilai keislaman.</li>
 <li><strong>SMK Negeri 1 Sigli:</strong> Pusat pendidikan vokasi teknik konstruksi, otomotif, jaringan komputer, dan rekayasa perangkat lunak.</li>
@@ -134,9 +134,9 @@ func getArticles7to12() []ContentSeed {
 </ul>
 
 <h2>3. Peran Budaya Meunasah Gampong di Pidie</h2>
-<p>Di setiap gampong di Kabupaten Pidie terdapat <strong>Meunasah</strong> (berasal dari kata <em>Madrasah</em>). Meunasah bukan sekadar surau atau mushalla kecil, melainkan balai komunal masyarakat adat Aceh:</p>
+<p>Di setiap gampong di Kabupaten Pidie terdapat <strong>Meunasah</strong> (berasal dari kata <em>Madrasah</em>) yang berfungsi sebagai balai komunal masyarakat adat Aceh:</p>
 <ul>
-<li>Tempat pelaksanaan shalat lima waktu berjamaah dan tadarus Al-Quran malam hari.</li>
+<li>Tempat pelaksanaan salat lima waktu berjamaah dan tadarus Al-Quran malam hari.</li>
 <li>Ruang musyawarah gampong (Rukon Gampong) yang dipimpin oleh Keuchik dan Tuha Peut.</li>
 <li>Penyelenggaraan perayaan Maulid Nabi Muhammad SAW (Kenduri Maulod) yang berlangsung meriah selama 3 bulan penuh di Pidie.</li>
 <li>Pemberhentian istirahat gratis dan aman bagi musafir dengan ketersediaan air bersih dan toilet gampong.</li>
@@ -354,7 +354,7 @@ func getArticles7to12() []ContentSeed {
 			IDSlug:    "informasi-layanan-air-bersih-listrik-utilitas-publik-pidie",
 			IDSummary: "Informasi penyedia sarana utilitas dasar di Kabupaten Pidie: Perumda Air Minum Tirta Mon Krueng Baro (layanan sambungan air bersih dan gangguan), PT PLN UP3 Sigli (kelistrikan dan darurat 123), armada pengelolaan sampah DLH, dan telekomunikasi internet.",
 			IDBodyHTML: `<div class="article-content">
-<p class="lead-text">Ketersediaan utilitas publik yang andal—mencakup pasokan air bersih perpipaan, stabilitas pasokan tenaga listrik, pengelolaan kebersihan dan persampahan, serta jaringan telekomunikasi internet—merupakan fondasi penting penunjang aktivitas ekonomi, pariwisata, dan kehidupan sehari-hari masyarakat di Kabupaten Pidie. Berikut adalah panduan resmi akses layanan, nomor kontak gangguan, dan prosedur administrasi utilitas publik di Pidie.</p>
+<p class="lead-text">Ketersediaan utilitas publik yang andal (mencakup pasokan air bersih perpipaan, stabilitas pasokan tenaga listrik, pengelolaan kebersihan dan persampahan, serta jaringan telekomunikasi internet) menunjang aktivitas ekonomi, pariwisata, dan kehidupan sehari-hari masyarakat di Kabupaten Pidie. Panduan akses layanan, nomor kontak gangguan, dan prosedur administrasi utilitas publik di Pidie tercantum di bawah ini.</p>
 
 <h2>1. Layanan Air Bersih Perpipaan (Perumda Tirta Mon Krueng Baro)</h2>
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
@@ -389,7 +389,7 @@ func getArticles7to12() []ContentSeed {
 
 <h2>4. Jaringan Telekomunikasi & Internet Pita Lebar</h2>
 <ul>
-<li><strong>Plasa Telkom Sigli:</strong> Jl. Merdeka No. 3, Kota Sigli — Pelayanan pasang baru internet serat optik IndiHome, gangguan internet rumahan, dan layanan korporasi.</li>
+<li><strong>Plasa Telkom Sigli:</strong> Jl. Merdeka No. 3, Kota Sigli. Pelayanan pasang baru internet serat optik IndiHome, gangguan internet rumahan, dan layanan korporasi.</li>
 <li><strong>Cakupan Seluler:</strong> Jaringan 4G/LTE dan 5G telah menjangkau seluruh pusat kecamatan di Pidie (Telkomsel, Indosat Ooredoo Hutchison, XL Axiata, Smartfren), termasuk jalur lintas nasional dan destinasi wisata populer.</li>
 </ul>
 </div>`,
@@ -397,7 +397,7 @@ func getArticles7to12() []ContentSeed {
 			ENSlug:    "public-utilities-guide-water-electricity-sanitation-pidie",
 			ENSummary: "Essential directory of basic public infrastructure providers in Pidie Regency: Tirta Mon Krueng Baro Municipal Water Company, PLN Electricity Authority UP3 Sigli, municipal sanitation, and telecommunications.",
 			ENBodyHTML: `<div class="article-content">
-<p class="lead-text">Reliable public utilities—including municipal treated water distribution, electrical grid resilience, environmental waste management, and high-speed digital communications—form the bedrock of sustainable living, enterprise, and hospitality in Pidie Regency. Below is the authorized directory of service providers, reporting hotlines, and utility guidelines.</p>
+<p class="lead-text">Reliable public utilities(including municipal treated water distribution, electrical grid resilience, environmental waste management, and high-speed digital communications) form the bedrock of sustainable living, enterprise, and hospitality in Pidie Regency. Below is the authorized directory of service providers, reporting hotlines, and utility guidelines.</p>
 
 <h2>1. Piped Potable Water Supply (Perumda Tirta Mon Krueng Baro)</h2>
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">

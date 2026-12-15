@@ -128,12 +128,12 @@ func publishGuhaTujohStory(ctx context.Context, dbPool *pgxpool.Pool, adminID in
 	idHTML := fmt.Sprintf(`
 <figure class="editorial-hero-banner">
     <img src="%s" alt="Keagungan Formasi Karst Guha Tujoh di Perbukitan Laweung, Muara Tiga, Pidie" loading="eager" />
-    <figcaption>Dinding kalsit berkilau dan stalaktit megah di dalam Guha Tujoh, Gampong Laweung, Kecamatan Muara Tiga, Kabupaten Pidie: saksi bisu fenomena speleologi purba dan pertafakuran spiritual berabad-abad di pesisir Selat Malaka. (Foto Dok. Editorial pidiekab.web.id)</figcaption>
+    <figcaption>Dinding kalsit berkilau dan stalaktit di dalam Guha Tujoh, Gampong Laweung, Kecamatan Muara Tiga, Kabupaten Pidie, tempat wisata geologi dan peninggalan sejarah pesisir Selat Malaka. (Foto Dok. Editorial pidiekab.web.id)</figcaption>
 </figure>
 
-<p class="editorial-lead">Di tepian barat laut Kabupaten Pidie, tempat embusan angin asin Selat Malaka beradu dengan tebing-tebing kapur yang menjulang kokoh, tersembunyi sebuah mahakarya alam bawah tanah yang memesona: <strong>Guha Tujoh Laweung</strong>. Terletak di kawasan perbukitan karst Gampong Laweung, Kecamatan Muara Tiga, situs geologi purba ini bukan sekadar rongga batu kapur biasa. Ia adalah perpaduan magis antara keagungan fenomena speleologi jutaan tahun, lorong-lorong labirin alami yang sarat misteri, serta jejak sejarah peradaban Islam dan pertahanan gerilya rakyat Aceh yang terpatri abadi di antara stalaktit dan stalagmitnya.</p>
+<p class="editorial-lead">Di tepian barat laut Kabupaten Pidie, tebing-tebing kapur di perbukitan karst Gampong Laweung, Kecamatan Muara Tiga, menyimpan rongga bawah tanah bernama <strong>Guha Tujoh Laweung</strong>. Situs geologi ini memadukan fenomena speleologi berusia jutaan tahun, lorong-lorong labirin alami, serta jejak sejarah peradaban Islam dan pertahanan gerilya rakyat Aceh di antara stalaktit dan stalagmitnya.</p>
 
-<p>Kawasan Muara Tiga menyuguhkan bentang alam yang dramatis dan kontras. Hanya berjarak beberapa ratus meter dari deburan ombak pesisir laut, bukit-bukit kars tandus menyimpan kesejukan abadi di perut buminya. Begitu melangkah melewati bibir gua, hawa panas pesisir seketika berganti dengan kelembapan sejuk yang menenangkan. Suara tetesan air mineral dari langit-langit batu bergema ritmis, menciptakan simfoni hening yang telah berlangsung melintasi pergantian zaman.</p>
+<p>Kawasan Muara Tiga menyuguhkan bentang alam yang kontras. Hanya berjarak beberapa ratus meter dari deburan ombak pesisir laut, bukit-bukit kapur tandus menyimpan kesejukan di perut buminya. Begitu melangkah melewati bibir gua, hawa panas pesisir berganti dengan kelembapan sejuk, diiringi suara tetesan air mineral yang bergema ritmis dari langit-langit batu.</p>
 
 <h2 id="i-morfologi-tujuh-pintu" class="editorial-chapter-title">I. Morfologi Karst dan Misteri Tujuh Pintu Alami</h2>
 <p>Nama <em>Guha Tujoh</em> berakar dari bahasa Aceh yang secara harfiah bermakna <strong>Gua Tujuh</strong>. Penamaan ini merujuk pada keberadaan tujuh mulut atau lorong utama yang saling terhubung di dalam kompleks perbukitan kapur Laweung. Secara speleologis, gua ini terbentuk melalui proses pelarutan batuan karbonat (karsifikasi) oleh air hujan asam yang berlangsung selama ratusan ribu hingga jutaan tahun, mengukir rongga-rongga megah beratap kubah raksasa.</p>
@@ -141,7 +141,7 @@ func publishGuhaTujohStory(ctx context.Context, dbPool *pgxpool.Pool, adminID in
 <p>Masing-masing lorong memiliki dimensi, kontur, dan karakteristik geologi yang berlainan:</p>
 <ul>
     <li><strong>Lorong Gerbang Utama:</strong> Memiliki kubah langit-langit yang tinggi dengan lubang ventilasi alami (*sinkhole / dolina*) di bagian atasnya, memungkinkan seberkas sinar matahari (*crepuscular rays*) menembus kegelapan dan menerangi lantai gua layaknya lampu sorot katedral alami.</li>
-    <li><strong>Ruang Pelaminan (Batee Pelaminan):</strong> Salah satu daya tarik paling legendaris di mana tumpukan stalagmit dan tirai kalsit (*flowstone*) membentuk undakan bertingkat yang menyerupai pelaminan pengantin tradisional Aceh (*pelaminan dareut*). Permukaan kalsit putih yang memantulkan kerlip kristal menciptakan ilusi dekorasi mewah buatan manusia.</li>
+    <li><strong>Ruang Pelaminan (Batee Pelaminan):</strong> Tumpukan stalagmit dan tirai kalsit (*flowstone*) di ruang ini membentuk undakan bertingkat yang menyerupai pelaminan pengantin tradisional Aceh (*pelaminan dareut*), dengan permukaan kalsit putih yang memantulkan kerlip kristal.</li>
     <li><strong>Kubah Meunasah Alami:</strong> Rongga luas berkubah tinggi dengan akustik ruangan yang sangat jernih dan hening, yang di masa lampau kerap dimanfaatkan sebagai ruang salat berjamaah dan zikir.</li>
     <li><strong>Lorong-lorong Bawah Tanah yang Berkelok:</strong> Lorong-lorong sempit yang menembus lebih dalam ke perut bukit, dihiasi formasi pilar (*columns*) tempat bertemunya stalaktit yang tumbuh dari atap dan stalagmit yang menjulang dari dasar gua.</li>
 </ul>
@@ -151,7 +151,7 @@ func publishGuhaTujohStory(ctx context.Context, dbPool *pgxpool.Pool, adminID in
 </blockquote>
 
 <h2 id="ii-jejak-spiritual-dan-benteng-pertahanan" class="editorial-chapter-title">II. Jejak Spiritual Para Sufi dan Benteng Gerilya Perang Aceh</h2>
-<p>Bagi masyarakat Pidie dan para sejarawan lokal, Guha Tujoh menyimpan memori kolektif yang mendalam. Jauh sebelum era pariwisata modern berkembang, gua ini dikenal sebagai tempat <em>khalwat</em> atau <em>suluk</em>—sebuah laku spiritual bertafakur mengasingkan diri dari hiruk-pikuk keduniawian yang dijalankan oleh para aulia, syekh tarekat, dan ulama penyebar Islam di pesisir Selat Malaka. Keheningan mutlak dan hawa sejuk di dalam rongga gua menjadikannya ruang kontemplasi yang sempurna untuk mendekatkan jiwa kepada Sang Khalik.</p>
+<p>Bagi masyarakat Pidie dan sejarawan lokal, Guha Tujoh menyimpan memori kolektif yang panjang. Jauh sebelum pariwisata berkembang, gua ini dikenal sebagai tempat <em>khalwat</em> atau <em>suluk</em>, yakni laku spiritual bertafakur mengasingkan diri dari keramaian duniawi yang dijalankan oleh para aulia, syekh tarekat, dan ulama penyebar Islam di pesisir Selat Malaka. Keheningan mutlak dan hawa sejuk di dalam rongga gua menjadikannya ruang kontemplasi yang tenang.</p>
 
 <p>Dari tradisi tirakat ini pula berkembang berbagai cerita tutur lisan (*folklore*) yang diwariskan turun-temurun oleh para tetua Gampong Laweung. Salah satu kisah tutur yang paling masyhur mengisahkan adanya salah satu lorong rahasia di dalam gua yang pada zaman dahulu diyakini dapat menembus secara gaib hingga ke Tanah Suci Makkah al-Mukarramah atau ke pesisir Samudra Hindia di selatan. Kendati secara ilmiah lorong-lorong tersebut merupakan sistem gua karst bercabang yang berujung pada celah retakan tektonik, kisah lisan ini mencerminkan betapa eratnya pertalian batin masyarakat Aceh dengan dimensi religiusitas Islam.</p>
 
@@ -160,30 +160,30 @@ func publishGuhaTujohStory(ctx context.Context, dbPool *pgxpool.Pool, adminID in
 <h2 id="iii-ekosistem-dan-peran-hidrologis" class="editorial-chapter-title">III. Ekosistem Karst dan Peran Hidrologis bagi Gampong Pesisir</h2>
 <p>Di balik pesona estetika dan sejarahnya, bentang alam karst Laweung memegang fungsi ekologis yang tak ternilai bagi kelangsungan hidup lingkungan sekitarnya. Perbukitan kapur ini bertindak sebagai kawasan resapan air (*karst aquifer*) raksasa. Struktur batu gamping yang berpori menyerap air hujan selama musim basah, menyaringnya secara alami melalui rekahan batuan, dan mengalirkannya perlahan menjadi mata air tawar abadi yang menghidupi pertanian dan kebutuhan harian masyarakat gampong di kawasan pesisir Muara Tiga yang beriklim kering.</p>
 
-<p>Di dalam kegelapan abadi lorong-lorongnya, Guha Tujoh menjadi rumah bagi keanekaragaman hayati gua (*speleofauna*). Koloni kelelawar pemakan serangga (*Microchiroptera*) dan burung walet gua (*Aerodramus fuciphagus*) bersarang di langit-langit gua. Setiap petang menjelang magrib, ribuan kelelawar terbang keluar secara serentak membentuk formasi spiral hitam di langit senja—sebuah atraksi alamiah yang menakjubkan. Keberadaan koloni kelelawar ini merupakan pengendali hama biologis alami bagi lahan pertanian padi dan kebun masyarakat di seantero wilayah Laweung.</p>
+<p>Di dalam kegelapan lorong-lorongnya, Guha Tujoh menjadi rumah bagi keanekaragaman hayati gua (*speleofauna*). Koloni kelelawar pemakan serangga (*Microchiroptera*) dan burung walet gua (*Aerodramus fuciphagus*) bersarang di langit-langit gua. Setiap petang menjelang magrib, ribuan kelelawar terbang keluar secara serentak membentuk formasi spiral hitam di langit senja. Koloni kelelawar ini menjadi pengendali hama biologis alami bagi lahan pertanian padi dan kebun masyarakat di seantero wilayah Laweung.</p>
 
 <h2 id="iv-panduan-perjalanan-dan-etika-wisata" class="editorial-chapter-title">IV. Panduan Perjalanan dan Etika Wisata Bertanggung Jawab</h2>
 <p>Mengunjungi Guha Tujoh Laweung menawarkan petualangan yang memadukan rekreasi alam, edukasi geologi, dan perenungan sejarah. Agar kunjungan Anda berlangsung aman, berkesan, dan tetap menjaga kelestarian situs cagar alam ini, berikut panduan penting yang perlu diperhatikan:</p>
 
 <ul>
     <li><strong>Aksesibilitas dan Rute:</strong> Guha Tujoh berjarak sekitar 28 kilometer dari pusat Kota Sigli (ibukota Kabupaten Pidie) ke arah barat laut, atau sekitar 90 kilometer dari Kota Banda Aceh melalui jalur lintas pesisir Banda Aceh–Medan via Simpang Krueng Raya / Laweung. Jalan akses menuju lokasi telah beraspal dan dapat dilalui kendaraan roda dua maupun roda empat hingga ke pelataran parkir gampong.</li>
-    <li><strong>Wajib Didampingi Pemandu Lokal:</strong> Mengingat kompleksitas lorong gua yang bercabang, gelap gulita, dan beberapa bagian memiliki lantai berbatu licin, sangat dianjurkan untuk selalu menggunakan jasa pemandu lokal dari kalangan pemuda gampong setempat. Pemandu tidak hanya menjamin keselamatan rute, tetapi juga memperkaya wawasan Anda dengan kisah sejarah autentik.</li>
+    <li><strong>Wajib Didampingi Pemandu Lokal:</strong> Mengingat kompleksitas lorong gua yang bercabang, gelap gulita, dan sebagian lantainya berbatu licin, pengunjung sangat dianjurkan memakai jasa pemandu lokal dari kalangan pemuda gampong setempat. Pemandu menjamin keselamatan rute sekaligus menceritakan kisah sejarah autentik.</li>
     <li><strong>Peralatan Mandiri:</strong> Bawalah alat penerangan yang memadai seperti senter kepala (*headlamp*) atau senter tangan berdaya tahan lama dengan baterai cadangan. Gunakan sepatu atau sandal gunung dengan sol antilicin (*grip* kuat) serta pakaian yang nyaman dan tidak mudah tersangkut bebatuan.</li>
     <li><strong>Kaidah Etika &amp; Konservasi (Leave No Trace):</strong> 
         Dilarang keras menyentuh ujung stalaktit atau stalagmit muda yang masih aktif meneteskan air, karena minyak alami dan keringat dari tangan manusia dapat menghentikan proses kalsifikasi mineral batuan. Jangan pernah melakukan aksi vandalisme, mematahkan bebatuan gua, atau meninggalkan sampah plastik sekecil apa pun di dalam gua.</li>
     <li><strong>Menghormati Adab Lokal:</strong> Berpakaian sopan dan menjaga tutur kata serta tingkah laku yang santun, selaras dengan penerapan syariat Islam dan norma kearifan lokal masyarakat Kabupaten Pidie.</li>
 </ul>
 
-<h2 id="epilog-keheningan-di-pesisir-pidie" class="editorial-chapter-title">Epilog: Menemukan Keheningan Sejati di Ujung Pesisir Pidie</h2>
-<p>Ketika melangkah keluar dari mulut Guha Tujoh, hembusan semilir angin laut dan hangatnya mentari tropis kembali menyambut raga. Menatap birunya perairan Selat Malaka dari lereng perbukitan karst Laweung menghadirkan rasa takjub yang mendalam: betapa alam raya telah merajut keindahan di atas dan di bawah permukaan bumi dengan begitu sempurna.</p>
+<h2 id="epilog-keheningan-di-pesisir-pidie" class="editorial-chapter-title">Epilog: Keheningan di Ujung Pesisir Pidie</h2>
+<p>Ketika melangkah keluar dari mulut Guha Tujoh, embusan angin laut dan hangatnya mentari tropis kembali terasa. Dari lereng perbukitan karst Laweung, perairan biru Selat Malaka membentang luas di hadapan mata, melengkapi keindahan formasi batu di bawah permukaan bumi.</p>
 
-<p>Guha Tujoh Laweung adalah permata pariwisata Kabupaten Pidie yang mengajarkan kerendahan hati. Di balik kekokohan tebing kapur dan keheningan lorong-lorong purbanya, tersimpan pesan abadi bahwa manusia hanyalah peziarah singkat di muka bumi, sementara alam dan sejarah akan terus menjaga ceritanya melintasi waktu.</p>
+<p>Guha Tujoh Laweung menjadi pengingat bahwa kekokohan tebing kapur dan lorong-lorong purbanya menyimpan cerita alam dan sejarah yang perlu dijaga bersama agar tetap lestari bagi generasi mendatang.</p>
 
 <div class="editorial-sources-box">
-    <h4>📚 Rujukan Pustaka, Riset Geologi, &amp; Sumber Informasi:</h4>
+    <h4>Rujukan Pustaka, Riset Geologi, &amp; Sumber Informasi:</h4>
     <ol>
         <li><strong>Balai Pelestarian Kebudayaan (BPK) Wilayah I Aceh</strong>. <em>Katalog Inventarisasi Objek Diduga Cagar Budaya dan Warisan Geologi Kabupaten Pidie</em>. Banda Aceh: Kemendikbudristek RI.</li>
-        <li><strong>Pusat Survei Geologi — Badan Geologi Kementerian ESDM RI</strong>. <em>Peta Geologi Lembar Banda Aceh dan Sigli, Sumatra: Karakteristik Formasi Karst Pesisir</em>. Bandung.</li>
+        <li><strong>Pusat Survei Geologi, Badan Geologi Kementerian ESDM RI</strong>. <em>Peta Geologi Lembar Banda Aceh dan Sigli, Sumatra: Karakteristik Formasi Karst Pesisir</em>. Bandung.</li>
         <li><strong>Dinas Kebudayaan dan Pariwisata Kabupaten Pidie</strong>. <em>Rencana Induk Pembangunan Kepariwisataan Daerah (Ripparda) Kabupaten Pidie 2023–2037</em>. Sigli: Pemerintah Kabupaten Pidie.</li>
         <li><strong>Said, H. Mohammad (1981)</strong>. <em>Aceh Sepanjang Abad</em>. Jilid I &amp; II. Medan: Percetakan Waspada.</li>
         <li><strong>Dokumentasi Lisan &amp; Pemetaan Adat Kemukiman Laweung</strong>, dihimpun melalui wawancara mendalam para tetua adat, pemangku gampong, dan pemandu lokal kawasan wisata Guha Tujoh, Kecamatan Muara Tiga, Kabupaten Pidie.</li>

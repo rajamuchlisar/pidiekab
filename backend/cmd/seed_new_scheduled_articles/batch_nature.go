@@ -11,19 +11,19 @@ func getNatureArticles() []NewArticle {
 			IDTitle:      "Teuraceu Sikureung dan Teuraceu Angen Tangse: Pesona Air Terjun Tersembunyi di Hutan Bengga",
 			IDSlug:       "teuraceu-sikureung-teuraceu-angen-tangse-hutan-bengga",
 			IDSummary:    "Menjelajahi keindahan alami air terjun bertingkat Teuraceu Sikureung dan Teuraceu Angen di pedalaman hutan Kemukiman Bengga, Kecamatan Tangse, Kabupaten Pidie.",
-			IDSEOTitle:   "Teuraceu Sikureung & Teuraceu Angen Tangse — Wisata Alam Pidie",
+			IDSEOTitle:   "Teuraceu Sikureung & Teuraceu Angen Tangse: Wisata Alam Pidie",
 			IDSEODesc:    "Panduan wisata alam Teuraceu Sikureung dan Teuraceu Angen di Kemukiman Bengga, Tangse, Kabupaten Pidie: rute trekking, pesona air terjun hutan hujan, dan tips kunjungan.",
 			IDBodyHTML: `<h2>Permata Tersembunyi di Pedalaman Hutan Kemukiman Bengga</h2>
 <p>Kecamatan Tangse di Kabupaten Pidie telah lama dikenal sebagai kawasan dataran tinggi yang menyejukkan, namun pesonanya tidak berhenti pada hamparan lembah dan perkebunan kopi semata. Jauh di dalam rimbunnya hutan tropis Kemukiman Bengga, tersembunyi dua air terjun alami yang memikat para pencinta petualangan alam bebas, yaitu <strong>Teuraceu Sikureung</strong> dan <strong>Teuraceu Angen</strong>. Dalam bahasa Aceh, kata <em>teuraceu</em> merujuk pada air terjun atau jeram air yang jatuh dari tebing bebatuan, sementara <em>sikureung</em> berarti sembilan yang menggambarkan tingkatan aliran airnya.</p>
-<p>Keberadaan kedua air terjun ini menawarkan pengalaman wisata alam yang sangat berbeda dibandingkan destinasi pantai di pesisir Selat Malaka. Udara pegunungan Bukit Barisan yang sejuk berpadu dengan suara gemuruh air yang jernih menciptakan suasana damai dan jauh dari hiruk-pikuk perkotaan. Karena letaknya yang berada di kawasan hutan pedalaman, keasrian ekosistem di sekitar Teuraceu Sikureung dan Teuraceu Angen masih terjaga dengan sangat baik tanpa sentuhan bangunan beton komersial.</p>
+<p>Kedua air terjun ini menawarkan wisata alam yang berbeda dibandingkan destinasi pantai di pesisir Selat Malaka. Udara pegunungan Bukit Barisan yang sejuk berpadu dengan suara gemuruh air yang jernih, jauh dari keramaian kota. Karena berada di kawasan hutan pedalaman, ekosistem di sekitar Teuraceu Sikureung dan Teuraceu Angen masih terjaga tanpa bangunan beton komersial.</p>
 
-<h2>Karakteristik Unik Aliran Air dan Lanskap Bebatuan</h2>
+<h2>Karakteristik Aliran Air dan Formasi Bebatuan</h2>
 <p>Daya tarik utama Teuraceu Sikureung terletak pada formasi tebing batuan alam yang membentuk sembilan undakan alami. Air pegunungan yang dingin mengalir deras dari satu tingkat ke tingkat berikutnya sebelum bermuara ke kolam-kolam jernih di bagian bawah. Kejernihan airnya memungkinkan pengunjung melihat langsung dasar kolam yang dipenuhi bebatuan sungai berwarna gelap dan lumut hijau segar.</p>
 <p>Tidak jauh dari kawasan tersebut, Teuraceu Angen menghadirkan karakter yang sedikit berbeda. Hembusan angin lembah yang kuat sering kali memecah percikan air terjun menjadi kabut tipis yang menyegarkan wajah para pengunjung dari jarak puluhan meter. Pepohonan hutan hujan tropis yang menjulang tinggi, pakis raksasa, rotan liar, serta suara burung hutan yang bersahutan menjadikan kawasan ini sebagai ruang kontemplasi alam yang autentik di jantung Kabupaten Pidie.</p>
 
 <h2>Pengalaman Trekking dan Persiapan Menuju Lokasi</h2>
-<p>Perjalanan menuju Teuraceu Sikureung dan Teuraceu Angen bukan sekadar wisata santai, melainkan sebuah petualangan <em>trekking</em> yang menuntut kesiapan fisik. Pengunjung harus menempuh perjalanan darat menuju Kemukiman Bengga di Kecamatan Tangse, kemudian melanjutkan perjalanan dengan berjalan kaki menyusuri jalan setapak hutan, melintasi anak sungai berbatu, dan melewati kontur tanah yang menanjak serta lembap.</p>
-<p>Karena jalur setapak berada di kawasan hutan alami, sangat disarankan untuk menggunakan jasa pemandu lokal dari gampong sekitar di Kemukiman Bengga. Pemandu lokal tidak hanya memahami rute teraman dan tercepat, tetapi juga mengetahui kondisi cuaca hulu sungai yang dapat memengaruhi debit air secara tiba-tiba. Berikut beberapa perlengkapan penting yang perlu disiapkan:</p>
+<p>Perjalanan menuju Teuraceu Sikureung dan Teuraceu Angen merupakan wisata <em>trekking</em> yang menuntut kesiapan fisik. Pengunjung harus menempuh perjalanan darat menuju Kemukiman Bengga di Kecamatan Tangse, kemudian melanjutkan berjalan kaki menyusuri jalan setapak hutan, melintasi anak sungai berbatu, dan melewati kontur tanah yang menanjak serta lembap.</p>
+<p>Karena jalur setapak berada di kawasan hutan alami, pengunjung disarankan menggunakan jasa pemandu lokal dari gampong sekitar di Kemukiman Bengga. Pemandu lokal memahami rute teraman dan tercepat sekaligus mengetahui kondisi cuaca hulu sungai yang dapat memengaruhi debit air secara tiba-tiba. Perlengkapan penting yang perlu disiapkan:</p>
 <ul>
 <li><strong>Sepatu trekking antiselip:</strong> Jalur hutan dan bebatuan di sekitar air terjun cenderung licin akibat lumut dan kelembapan tinggi.</li>
 <li><strong>Jas hujan dan kantong kedap air:</strong> Cuaca pegunungan Tangse dapat berubah cepat, sehingga barang elektronik perlu perlindungan ekstra.</li>
@@ -73,11 +73,11 @@ func getNatureArticles() []NewArticle {
 			IDTitle:      "Goa Sarang Batee: Menelusuri Kompleks Karst Goa Tengku dan Goa Rimueng di Pidie",
 			IDSlug:       "goa-sarang-batee-kompleks-karst-gampong-kule-pidie",
 			IDSummary:    "Mengenal geowisata Goa Sarang di Gampong Kule, Kecamatan Batee, Kabupaten Pidie yang menyimpan kompleks lorong karst seperti Goa Tengku dan Goa Rimueng.",
-			IDSEOTitle:   "Goa Sarang Batee Gampong Kule — Geowisata Alam Pidie",
+			IDSEOTitle:   "Goa Sarang Batee Gampong Kule: Geowisata Alam Pidie",
 			IDSEODesc:    "Jelajahi Goa Sarang di Gampong Kule, Kecamatan Batee, Kabupaten Pidie: kompleks karst eksotis Goa Tengku dan Goa Rimueng untuk wisata minat khusus.",
 			IDBodyHTML: `<h2>Kompleks Perbukitan Karst di Kecamatan Batee</h2>
 <p>Selain pesona Guha Tujoh di Laweung, wilayah pesisir barat laut Kabupaten Pidie juga menyimpan kawasan geowisata karst lain yang menarik untuk ditelusuri, yaitu <strong>Goa Sarang</strong>. Terletak di wilayah Gampong Kule, Kecamatan Batee, kawasan perbukitan kapur ini menghadirkan panorama alam yang eksotis sekaligus misterius. Goa Sarang bukanlah sebuah gua tunggal yang berdiri sendiri, melainkan sebuah kompleks perbukitan karst yang di dalamnya terdapat beberapa mulut gua dengan karakteristik berbeda.</p>
-<p>Di kalangan masyarakat setempat dan para penggiat wisata minat khusus, beberapa bagian di kompleks Goa Sarang dikenal dengan nama tersendiri, seperti <strong>Goa Tengku</strong> dan <strong>Goa Rimueng</strong>. Penamaan tersebut berakar dari cerita tutur masyarakat serta kondisi fisik lingkungan sekitar perbukitan yang sejak lama menjadi bagian dari lanskap alam Kecamatan Batee dan berbatasan langsung dengan perbukitan hijau Aceh bagian utara.</p>
+<p>Di kalangan masyarakat setempat dan penggiat wisata minat khusus, beberapa bagian di kompleks Goa Sarang dikenal dengan nama tersendiri, seperti <strong>Goa Tengku</strong> dan <strong>Goa Rimueng</strong>. Penamaan tersebut berakar dari cerita tutur masyarakat serta kondisi fisik lingkungan sekitar perbukitan yang menjadi bagian dari bentang alam Kecamatan Batee dan berbatasan langsung dengan perbukitan hijau Aceh bagian utara.</p>
 
 <h2>Pesona Ornamen Batu Kapur dan Keanekaragaman Hayati</h2>
 <p>Memasuki kawasan perbukitan Goa Sarang, pengunjung akan disambut oleh dinding-dinding batu kapur yang terbentuk melalui proses pelarutan alami selama ribuan hingga jutaan tahun. Di dalam lorong-lorongnya terdapat ornamen stalaktit dan stalagmit dengan tekstur khas batuan karst pesisir Aceh. Celah-celah tebing yang rimbun ditumbuhi pepohonan liar memberikan keteduhan alami sebelum memasuki ruang gua yang lebih gelap dan lembap.</p>
@@ -137,8 +137,8 @@ func getNatureArticles() []NewArticle {
 			ScheduleDate: time.Date(2026, 12, 18, 1, 0, 0, 0, time.UTC), // 2026-12-18 08:00 WIB
 			IDTitle:      "Gunung Peut Sagoe Geumpang: Menaklukkan Puncak Vulkanik 2.424 Mdpl di Kabupaten Pidie",
 			IDSlug:       "gunung-peut-sagoe-geumpang-puncak-vulkanik-pidie",
-			IDSummary:    "Panduan lengkap mengenal Gunung Peut Sagoe setinggi 2.424 mdpl di Kecamatan Geumpang, Kabupaten Pidie—ikon pendakian ekstrem dan hutan lindung Aceh.",
-			IDSEOTitle:   "Gunung Peut Sagoe Geumpang (2.424 Mdpl) — Wisata Pendakian Pidie",
+			IDSummary:    "Panduan mengenal Gunung Peut Sagoe setinggi 2.424 mdpl di Kecamatan Geumpang, Kabupaten Pidie, ikon pendakian ekstrem dan hutan lindung Aceh.",
+			IDSEOTitle:   "Gunung Peut Sagoe Geumpang (2.424 Mdpl): Wisata Pendakian Pidie",
 			IDSEODesc:    "Informasi pendakian Gunung Peut Sagoe setinggi 2.424 mdpl di Kecamatan Geumpang, Kabupaten Pidie: karakteristik puncak vulkanik, hutan hujan, dan persiapan ekspedisi.",
 			IDBodyHTML: `<h2>Ikon Pendakian Tertinggi di Tanah Pidie</h2>
 <p>Bagi para pendaki gunung dan pencinta ekspedisi rimba raya di Aceh, nama <strong>Gunung Peut Sagoe</strong> sudah tidak asing lagi. Berdiri megah di kawasan Kecamatan Geumpang, Kabupaten Pidie, gunung berapi kerucut (<em>stratovolcano</em>) ini memiliki ketinggian sekitar <strong>2.424 meter di atas permukaan laut (mdpl)</strong>. Nama <em>Peut Sagoe</em> sendiri berasal dari bahasa Aceh yang berarti "empat segi" atau "empat puncak", merujuk pada bentuk gugusan puncaknya yang tampak memiliki empat sisi menonjol dari kejauhan.</p>
@@ -148,7 +148,7 @@ func getNatureArticles() []NewArticle {
 <p>Pendakian Gunung Peut Sagoe biasanya memakan waktu beberapa hari pulang-pergi, tergantung pada kondisi cuaca dan kecepatan tim. Sejak awal pendakian dari kawasan permukiman di Geumpang, para pendaki langsung disambut oleh hutan hujan tropis dataran rendah hingga hutan lumut pegunungan yang sangat rapat. Pohon-pohon besar berakar banir, rotan, anggrek hutan, serta kantong semar dapat dijumpai di sepanjang jalur.</p>
 <p>Karena merupakan kawasan hutan lindung yang terjaga, jalur menuju Peut Sagoe juga menjadi habitat alami berbagai satwa liar Sumatra. Oleh sebab itu, pendakian selalu dilakukan secara berkelompok dengan mematuhi aturan konservasi hutan, tanpa membuat jalur baru yang merusak vegetasi atau meninggalkan jejak sampah di sepanjang lintasan.</p>
 
-<h2>Puncak Vulkanik dan Lanskap Geumpang dari Ketinggian</h2>
+<h2>Puncak Vulkanik dan Pemandangan Geumpang dari Ketinggian</h2>
 <p>Mendekati area puncak di ketinggian di atas 2.000 mdpl, vegetasi mulai berubah menjadi semak belukar dataran tinggi yang lebih terbuka dan berangin kencang. Dari titik puncak maupun punggungan terbuka, pendaki dapat menyaksikan hamparan lautan awan yang menyelimuti lembah Geumpang serta gugusan pegunungan Bukit Barisan yang membentang sejauh mata memandang.</p>
 <p>Keberadaan kawah vulkanik di kompleks Peut Sagoe juga menjadi daya tarik geologis tersendiri, mengingatkan bahwa puncak ini terbentuk dari aktivitas tektonik dan vulkanisme purba di Pulau Sumatra. Momen matahari terbit di atas gugusan puncak menjadi hadiah tak ternilai setelah perjuangan menembus rimba Geumpang.</p>
 
@@ -203,7 +203,7 @@ func getNatureArticles() []NewArticle {
 			IDTitle:      "Pantai Mantak Tari Simpang Tiga: Harmoni Pasir Pesisir dan Jejak Bunker Sejarah di Pidie",
 			IDSlug:       "pantai-mantak-tari-simpang-tiga-bunker-sejarah-pidie",
 			IDSummary:    "Menikmati ketenangan Pantai Mantak Tari di Kecamatan Simpang Tiga, Kabupaten Pidie yang memadukan hamparan pasir Selat Malaka dengan peninggalan sejarah Perang Dunia II.",
-			IDSEOTitle:   "Pantai Mantak Tari Simpang Tiga — Wisata Bahari & Sejarah Pidie",
+			IDSEOTitle:   "Pantai Mantak Tari Simpang Tiga: Wisata Bahari & Sejarah Pidie",
 			IDSEODesc:    "Kunjungi Pantai Mantak Tari di Kecamatan Simpang Tiga, Kabupaten Pidie: panorama pantai Selat Malaka, suasana santai keluarga, dan situs bunker pertahanan Jepang.",
 			IDBodyHTML: `<h2>Pesona Pesisir Timur Kabupaten Pidie</h2>
 <p>Garis pantai Kabupaten Pidie yang membentang di tepi Selat Malaka menyimpan beragam destinasi bahari dengan keunikannya masing-masing. Selain Pantai Pelangi di Kota Sigli yang ramai dikunjungi warga kota, terdapat sebuah pantai tenang yang memadukan keindahan alam pesisir dengan jejak sejarah masa lampau, yakni <strong>Pantai Mantak Tari</strong> di Kecamatan Simpang Tiga. Pantai ini menjadi pilihan favorit masyarakat lokal maupun pelancong yang menginginkan suasana laut yang lebih sepi, lapang, dan alami.</p>
@@ -211,11 +211,11 @@ func getNatureArticles() []NewArticle {
 
 <h2>Jejak Bunker Pertahanan Jepang di Tepi Pantai</h2>
 <p>Salah satu hal yang membedakan Pantai Mantak Tari dari pantai-pantai lain di Pidie adalah keberadaan situs sejarah berupa <strong>bunker pertahanan peninggalan masa pendudukan Jepang</strong> pada era Perang Dunia II. Struktur beton tebal yang masih berdiri kokoh di sekitar area pesisir tersebut dahulu dibangun untuk mengawasi pergerakan kapal dan potensi pendaratan pasukan di jalur strategis Selat Malaka.</p>
-<p>Kehadiran bunker bersejarah ini memberikan nilai tambah edukatif bagi wisatawan yang berkunjung. Pengunjung tidak hanya dapat menikmati deburan ombak, tetapi juga menyaksikan langsung saksi bisu sejarah militer abad ke-20 yang menyatu dengan lanskap pantai Kecamatan Simpang Tiga—menjadikannya objek menarik bagi pelajar maupun fotografer sejarah.</p>
+<p>Kehadiran bunker bersejarah ini memberikan nilai tambah edukatif bagi wisatawan yang berkunjung. Pengunjung dapat menikmati deburan ombak sekaligus melihat langsung peninggalan sejarah militer abad ke-20 yang menyatu dengan pesisir Kecamatan Simpang Tiga, sehingga menjadi objek menarik bagi pelajar maupun fotografer sejarah.</p>
 
 <h2>Aktivitas Santai dan Panorama Matahari Terbit</h2>
 <p>Pantai Mantak Tari sangat cocok bagi wisatawan yang gemar memancing di tepian pantai, berjalan santai menyusuri garis ombak, atau sekadar duduk menikmati bekal kuliner bersama keluarga di bawah rindangnya pepohonan. Karena menghadap ke perairan Selat Malaka di sisi timur laut, pantai ini juga menawarkan pemandangan matahari terbit (<em>sunrise</em>) yang memukau ketika cuaca cerah.</p>
-<p>Di sekitar kawasan Simpang Tiga, pengunjung juga dapat dengan mudah menemukan warung kopi dan jajanan tradisional khas Pidie—seperti kue basah dan minuman segar—setelah puas menikmati udara pantai, menjadikan kunjungan terasa lengkap tanpa harus menempuh jarak jauh dari pusat Kota Sigli. Akses jalannya pun relatif mudah dijangkau dengan kendaraan roda dua maupun roda empat.</p>
+<p>Di sekitar kawasan Simpang Tiga, pengunjung dapat dengan mudah menemukan warung kopi dan jajanan tradisional khas Pidie (seperti kue basah dan minuman segar) setelah menikmati udara pantai, tanpa harus menempuh jarak jauh dari pusat Kota Sigli. Akses jalannya pun relatif mudah dijangkau dengan kendaraan roda dua maupun roda empat.</p>
 
 <h2>Menjaga Keindahan Pantai dan Situs Bersejarah</h2>
 <p>Agar pesona Pantai Mantak Tari tetap terjaga, kesadaran pengunjung dalam menjaga kebersihan pesisir sangat diperlukan. Membuang sampah pada tempatnya, tidak mencoret-coret bangunan bunker peninggalan sejarah, serta menjaga kelestarian vegetasi pantai seperti cemara laut dan pandan pantai akan membantu kawasan ini terus menjadi ruang publik bahari yang bersih dan membanggakan Kabupaten Pidie.</p>
@@ -255,11 +255,11 @@ func getNatureArticles() []NewArticle {
 			ScheduleDate: time.Date(2026, 12, 24, 1, 0, 0, 0, time.UTC), // 2026-12-24 08:00 WIB
 			IDTitle:      "Pemandian Alam Krueng Rhop dan Tui Jeuringie: Kesegaran Sungai Bebatuan di Pidie",
 			IDSlug:       "pemandian-alam-krueng-rhop-tui-jeuringie-padang-tiji-pidie",
-			IDSummary:    "Menikmati kesegaran aliran sungai berbatu Krueng Rhop dan lanskap tebing karst mini Tui Jeuringie di Kecamatan Padang Tiji, Kabupaten Pidie.",
-			IDSEOTitle:   "Pemandian Alam Krueng Rhop & Tui Jeuringie — Wisata Air Pidie",
+			IDSummary:    "Menikmati kesegaran aliran sungai berbatu Krueng Rhop dan tebing karst mini Tui Jeuringie di Kecamatan Padang Tiji, Kabupaten Pidie.",
+			IDSEOTitle:   "Pemandian Alam Krueng Rhop & Tui Jeuringie: Wisata Air Pidie",
 			IDSEODesc:    "Panduan wisata pemandian alam Krueng Rhop dan Tui Jeuringie di Padang Tiji, Kabupaten Pidie: air sungai pegunungan jernih, tebing batu unik, dan wisata keluarga.",
 			IDBodyHTML: `<h2>Oase Kesegaran di Aliran Sungai Pegunungan Pidie</h2>
-<p>Saat cuaca terik melanda kawasan pesisir Aceh, wilayah perbukitan dan lembah di pedalaman Kabupaten Pidie selalu menjadi tujuan pelarian terbaik untuk mencari kesegaran alami. Di antara banyak aliran sungai jernih di Pidie, nama <strong>Krueng Rhop</strong> serta kawasan aliran karst <strong>Tui Jeuringie</strong> di Kecamatan Padang Tiji menempati posisi istimewa di hati warga dan wisatawan. Kedua lokasi ini menyuguhkan pemandian alam dengan air pegunungan yang sejuk, jernih, serta dikelilingi lanskap bebatuan alami yang memanjakan mata.</p>
+<p>Saat cuaca terik melanda kawasan pesisir Aceh, wilayah perbukitan dan lembah di pedalaman Kabupaten Pidie menjadi tujuan untuk mencari kesegaran alami. Di antara banyak aliran sungai jernih di Pidie, nama <strong>Krueng Rhop</strong> serta kawasan aliran karst <strong>Tui Jeuringie</strong> di Kecamatan Padang Tiji menempati posisi istimewa di hati warga dan wisatawan. Kedua lokasi ini menyuguhkan pemandian alam dengan air pegunungan yang sejuk, jernih, serta dikelilingi tebing bebatuan alami.</p>
 <p>Berbeda dengan kolam renang buatan, pemandian alam Krueng Rhop menawarkan sensasi berenang di tengah aliran sungai yang mengalir tenang di sela-sela batu kali berukuran besar. Suara gemericik air yang berpadu dengan rimbunnya pepohonan di tepi tebing menciptakan suasana relaksasi alami yang sulit ditandingi oleh tempat rekreasi modern.</p>
 
 <h2>Keunikan Tebing Karst Mini di Tui Jeuringie</h2>
@@ -267,7 +267,7 @@ func getNatureArticles() []NewArticle {
 <p>Di beberapa titik, aliran sungai membentuk lubuk atau cekungan dalam (<em>tui</em> dalam bahasa Aceh) yang aman digunakan untuk berenang maupun sekadar merendam kaki sambil menikmati semilir angin lembah Padang Tiji. Formasi batu bertingkat di tepiannya juga menjadi tempat duduk alami bagi pengunjung.</p>
 
 <h2>Destinasi Ramah Keluarga dan Pecinta Fotografi Alam</h2>
-<p>Salah satu keunggulan Krueng Rhop dan Tui Jeuringie adalah suasananya yang ramah untuk kunjungan keluarga maupun rombongan anak muda pada akhir pekan. Pengunjung kerap membawa tikar dan bekal makanan rumahan—seperti nasi bungkus khas Aceh dan buah-buahan segar—untuk piknik bersama di atas hamparan batu sungai yang datar dan kering.</p>
+<p>Salah satu keunggulan Krueng Rhop dan Tui Jeuringie adalah suasananya yang ramah untuk kunjungan keluarga maupun rombongan anak muda pada akhir pekan. Pengunjung kerap membawa tikar dan bekal makanan rumahan (seperti nasi bungkus khas Aceh dan buah-buahan segar) untuk piknik bersama di atas hamparan batu sungai yang datar dan kering.</p>
 <p>Sementara itu, para pencinta fotografi alam dapat memanfaatkan pantulan cahaya matahari di antara celah tebing karst dan permukaan air yang sebening kaca. Waktu terbaik untuk berkunjung adalah pada musim kemarau atau saat cuaca cerah di pagi hingga siang hari, ketika debit air stabil dan warna air tampak paling jernih.</p>
 
 <h2>Kewaspadaan Cuaca dan Kebersihan Aliran Sungai</h2>

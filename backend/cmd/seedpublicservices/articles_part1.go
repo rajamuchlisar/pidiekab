@@ -1,4 +1,4 @@
-package main
+﻿package main
 
 func getArticles1to6() []ContentSeed {
 	return []ContentSeed{
@@ -12,7 +12,7 @@ func getArticles1to6() []ContentSeed {
 			IDSlug:    "nomor-telepon-penting-kontak-darurat-kabupaten-pidie",
 			IDSummary: "Direktori resmi nomor telepon darurat dan kontak penting di Kabupaten Pidie: Kepolisian, Rumah Sakit & Ambulans PSC 119, Pemadam Kebakaran, BPBD, SAR, PMI, serta gangguan utilitas listrik PLN dan air bersih PDAM 24 jam.",
 			IDBodyHTML: `<div class="article-content">
-<p class="lead-text">Keberadaan kontak darurat yang cepat dan terverifikasi merupakan instrumen krusial bagi keselamatan masyarakat dan kenyamanan wisatawan yang berkunjung ke Kabupaten Pidie. Berikut adalah kompilasi resmi nomor telepon darurat, call center 24 jam, dan alamat pos komando penanganan kegawatdaruratan di wilayah Kabupaten Pidie, Aceh.</p>
+<p class="lead-text">Kontak darurat yang cepat dan terverifikasi menjadi rujukan penting bagi keselamatan masyarakat dan kenyamanan wisatawan yang berkunjung ke Kabupaten Pidie. Daftar nomor telepon darurat, call center 24 jam, dan alamat pos komando penanganan kegawatdaruratan di wilayah Kabupaten Pidie, Aceh, tersedia di bawah ini.</p>
 
 <div class="emergency-box" style="background:#fef2f2;border:2px solid #ef4444;border-radius:10px;padding:1.5rem;margin:1.5rem 0;">
 <h3 style="color:#b91c1c;margin-top:0;">🚨 Kontak Darurat Utama (Bebas Pulsa / Saluran Cepat)</h3>
@@ -30,12 +30,12 @@ func getArticles1to6() []ContentSeed {
 <h2>1. Layanan Keamanan & Kepolisian</h2>
 <p>Untuk penanganan tindak kejahatan, kecelakaan lalu lintas, laporan gangguan kamtibmas, atau kebutuhan pengawalan, pos kepolisian dapat dihubungi melalui kontak berikut:</p>
 <ul>
-<li><strong>Mapolres Pidie (SPKT 24 Jam):</strong> Jl. Tgk. Chik Ditiro No. 1, Kota Sigli — Telp: <a href="tel:065321110">(0653) 21110</a> / Call Center: 110</li>
-<li><strong>Satuan Lalu Lintas (Satlantas) Polres Pidie:</strong> Jl. T. Umar No. 12, Sigli (Pelayanan Laka Lantas & Derek) — Telp: <a href="tel:065321450">(0653) 21450</a></li>
-<li><strong>Polsek Urban Kota Sigli:</strong> Jl. Merdeka, Sigli — Telp: <a href="tel:065321210">(0653) 21210</a></li>
-<li><strong>Polsek Mutiara (Pusat Beureunuen):</strong> Jl. Banda Aceh - Medan, Beureunuen — Telp: <a href="tel:06537827110">(0653) 7827-110</a></li>
-<li><strong>Polsek Padang Tiji:</strong> Jl. Banda Aceh - Medan Km. 98, Padang Tiji — Telp: <a href="tel:065323110">(0653) 23110</a></li>
-<li><strong>Polsek Tangse (Wilayah Pegunungan):</strong> Keude Tangse — Telp: <a href="tel:065371110">(0653) 71110</a></li>
+<li><strong>Mapolres Pidie (SPKT 24 Jam):</strong> Jl. Tgk. Chik Ditiro No. 1, Kota Sigli. Telp: <a href="tel:065321110">(0653) 21110</a> / Call Center: 110</li>
+<li><strong>Satuan Lalu Lintas (Satlantas) Polres Pidie:</strong> Jl. T. Umar No. 12, Sigli (Pelayanan Laka Lantas & Derek). Telp: <a href="tel:065321450">(0653) 21450</a></li>
+<li><strong>Polsek Urban Kota Sigli:</strong> Jl. Merdeka, Sigli. Telp: <a href="tel:065321210">(0653) 21210</a></li>
+<li><strong>Polsek Mutiara (Pusat Beureunuen):</strong> Jl. Banda Aceh - Medan, Beureunuen. Telp: <a href="tel:06537827110">(0653) 7827-110</a></li>
+<li><strong>Polsek Padang Tiji:</strong> Jl. Banda Aceh - Medan Km. 98, Padang Tiji. Telp: <a href="tel:065323110">(0653) 23110</a></li>
+<li><strong>Polsek Tangse (Wilayah Pegunungan):</strong> Keude Tangse. Telp: <a href="tel:065371110">(0653) 71110</a></li>
 </ul>
 
 <h2>2. Rumah Sakit & Ambulans Gawat Darurat (24 Jam)</h2>
@@ -49,25 +49,25 @@ func getArticles1to6() []ContentSeed {
 <br>Alamat: Jl. Banda Aceh - Medan Km. 125, Beureunuen, Mutiara Timur
 <br>IGD 24 Jam: <a href="tel:06537827118">(0653) 7827-118</a>
 <br>Fasilitas: Siaga trauma center dan penanganan darurat wilayah Pidie bagian timur dan selatan.</li>
-<li><strong>RS Citra Husada Sigli:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli — Telp: <a href="tel:065321789">(0653) 21789</a></li>
-<li><strong>RS Mufid Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Kec. Pidie — Telp: <a href="tel:065322888">(0653) 22888</a></li>
-<li><strong>Palang Merah Indonesia (PMI) Kabupaten Pidie:</strong> Jl. Lingkar Keuniree, Sigli — Telp / Bank Darah: <a href="tel:065321118">(0653) 21118</a></li>
+<li><strong>RS Citra Husada Sigli:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli. Telp: <a href="tel:065321789">(0653) 21789</a></li>
+<li><strong>RS Mufid Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Kec. Pidie. Telp: <a href="tel:065322888">(0653) 22888</a></li>
+<li><strong>Palang Merah Indonesia (PMI) Kabupaten Pidie:</strong> Jl. Lingkar Keuniree, Sigli. Telp / Bank Darah: <a href="tel:065321118">(0653) 21118</a></li>
 </ul>
 
 <h2>3. Penanggulangan Bencana & Pemadam Kebakaran</h2>
 <p>Kesiapsiagaan bencana banjir bandang, tanah longsor jalur Tangse-Geumpang, serta kebakaran permukiman:</p>
 <ul>
-<li><strong>Badan Penanggulangan Bencana Daerah (BPBD) Pidie:</strong> Jl. Teuku Umar No. 5, Kota Sigli — Hotline Pusdalops: <a href="tel:065321500">(0653) 21500</a> / WhatsApp Darurat: <a href="tel:081269001123">0812-6900-1123</a></li>
-<li><strong>Pos Induk Damkar Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Sigli — Hotline: <a href="tel:065321113">(0653) 21113</a></li>
-<li><strong>Pos Damkar Sektor Beureunuen:</strong> Jl. Banda Aceh - Medan, Mutiara — Hotline: <a href="tel:06537827113">(0653) 7827-113</a></li>
-<li><strong>Pos Damkar Sektor Tangse:</strong> Kompleks Kantor Camat Tangse — Melayani wilayah Tangse, Mane, dan Geumpang.</li>
+<li><strong>Badan Penanggulangan Bencana Daerah (BPBD) Pidie:</strong> Jl. Teuku Umar No. 5, Kota Sigli. Hotline Pusdalops: <a href="tel:065321500">(0653) 21500</a> / WhatsApp Darurat: <a href="tel:081269001123">0812-6900-1123</a></li>
+<li><strong>Pos Induk Damkar Sigli:</strong> Jl. Prof. A. Majid Ibrahim, Sigli. Hotline: <a href="tel:065321113">(0653) 21113</a></li>
+<li><strong>Pos Damkar Sektor Beureunuen:</strong> Jl. Banda Aceh - Medan, Mutiara. Hotline: <a href="tel:06537827113">(0653) 7827-113</a></li>
+<li><strong>Pos Damkar Sektor Tangse:</strong> Kompleks Kantor Camat Tangse. Melayani wilayah Tangse, Mane, dan Geumpang.</li>
 <li><strong>Pos Damkar Sektor Padang Tiji:</strong> Melayani gerbang barat Pidie dan lintas Seulawah.</li>
 </ul>
 
 <h2>4. Utilitas Dasar & Gangguan Pelayanan Publik</h2>
 <ul>
-<li><strong>PLN UP3 Sigli (Kelistrikan & Kabel Putus):</strong> Jl. Prof. A. Majid Ibrahim No. 8, Sigli — Call Center: 123 | Gangguan Cepat: <a href="tel:065321123">(0653) 21123</a></li>
-<li><strong>PDAM Tirta Mon Krueng Baro (Pipa Bocor & Pasokan Air):</strong> Jl. Tgk. Chik Ditiro No. 18, Sigli — Layanan Pengaduan: <a href="tel:065321345">(0653) 21345</a></li>
+<li><strong>PLN UP3 Sigli (Kelistrikan & Kabel Putus):</strong> Jl. Prof. A. Majid Ibrahim No. 8, Sigli. Call Center: 123 | Gangguan Cepat: <a href="tel:065321123">(0653) 21123</a></li>
+<li><strong>PDAM Tirta Mon Krueng Baro (Pipa Bocor & Pasokan Air):</strong> Jl. Tgk. Chik Ditiro No. 18, Sigli. Layanan Pengaduan: <a href="tel:065321345">(0653) 21345</a></li>
 <li><strong>Pengaduan Pelayanan Publik Nasional (SP4N-LAPOR!):</strong> SMS ke <strong>1708</strong> dengan format: <code>PIDIEKAB [isi laporan]</code> atau via portal <a href="https://www.lapor.go.id" target="_blank" rel="noopener">lapor.go.id</a>.</li>
 </ul>
 
@@ -97,12 +97,12 @@ func getArticles1to6() []ContentSeed {
 
 <h2>1. Law Enforcement & Police Commands</h2>
 <ul>
-<li><strong>Pidie Regency Police Headquarters (Polres Pidie):</strong> Jl. Tgk. Chik Ditiro No. 1, Sigli — 24/7 Desk: <a href="tel:065321110">(0653) 21110</a> / National Call Center: 110</li>
-<li><strong>Traffic Police Unit (Satlantas Polres Pidie):</strong> Jl. T. Umar No. 12, Sigli (Highway assistance & accident reporting) — Phone: <a href="tel:065321450">(0653) 21450</a></li>
-<li><strong>Kota Sigli Sector Police (Polsek Kota Sigli):</strong> Jl. Merdeka, Sigli — Phone: <a href="tel:065321210">(0653) 21210</a></li>
-<li><strong>Mutiara Sector Police (Beureunuen Commercial Hub):</strong> Jl. Banda Aceh - Medan, Beureunuen — Phone: <a href="tel:06537827110">(0653) 7827-110</a></li>
-<li><strong>Padang Tiji Sector Police (Western Corridor):</strong> Jl. Banda Aceh - Medan Km. 98, Padang Tiji — Phone: <a href="tel:065323110">(0653) 23110</a></li>
-<li><strong>Tangse Sector Police (Highland Corridor):</strong> Keude Tangse — Phone: <a href="tel:065371110">(0653) 71110</a></li>
+<li><strong>Pidie Regency Police Headquarters (Polres Pidie):</strong> Jl. Tgk. Chik Ditiro No. 1, Sigli. 24/7 Desk: <a href="tel:065321110">(0653) 21110</a> / National Call Center: 110</li>
+<li><strong>Traffic Police Unit (Satlantas Polres Pidie):</strong> Jl. T. Umar No. 12, Sigli (Highway assistance & accident reporting). Phone: <a href="tel:065321450">(0653) 21450</a></li>
+<li><strong>Kota Sigli Sector Police (Polsek Kota Sigli):</strong> Jl. Merdeka, Sigli. Phone: <a href="tel:065321210">(0653) 21210</a></li>
+<li><strong>Mutiara Sector Police (Beureunuen Commercial Hub):</strong> Jl. Banda Aceh - Medan, Beureunuen. Phone: <a href="tel:06537827110">(0653) 7827-110</a></li>
+<li><strong>Padang Tiji Sector Police (Western Corridor):</strong> Jl. Banda Aceh - Medan Km. 98, Padang Tiji. Phone: <a href="tel:065323110">(0653) 23110</a></li>
+<li><strong>Tangse Sector Police (Highland Corridor):</strong> Keude Tangse. Phone: <a href="tel:065371110">(0653) 71110</a></li>
 </ul>
 
 <h2>2. 24/7 Hospitals & Medical Emergency Centers</h2>
@@ -115,24 +115,24 @@ func getArticles1to6() []ContentSeed {
 <br>Address: Jl. Banda Aceh - Medan Km. 125, Beureunuen, Mutiara Timur
 <br>24/7 ER: <a href="tel:06537827118">(0653) 7827-118</a>
 <br>Capabilities: Emergency surgical care, inpatient pediatric and internal medicine for southern/eastern Pidie.</li>
-<li><strong>Citra Husada General Hospital:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli — Phone: <a href="tel:065321789">(0653) 21789</a></li>
-<li><strong>Mufid General Hospital:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Pidie — Phone: <a href="tel:065322888">(0653) 22888</a></li>
-<li><strong>Indonesian Red Cross (PMI Pidie):</strong> Jl. Lingkar Keuniree, Sigli — Blood Center: <a href="tel:065321118">(0653) 21118</a></li>
+<li><strong>Citra Husada General Hospital:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli. Phone: <a href="tel:065321789">(0653) 21789</a></li>
+<li><strong>Mufid General Hospital:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Pidie. Phone: <a href="tel:065322888">(0653) 22888</a></li>
+<li><strong>Indonesian Red Cross (PMI Pidie):</strong> Jl. Lingkar Keuniree, Sigli. Blood Center: <a href="tel:065321118">(0653) 21118</a></li>
 </ul>
 
 <h2>3. Disaster Response & Fire Rescue</h2>
 <ul>
-<li><strong>Regional Disaster Management Agency (BPBD Pidie):</strong> Jl. Teuku Umar No. 5, Sigli — Emergency Operations Center: <a href="tel:065321500">(0653) 21500</a> / WhatsApp Hotline: <a href="tel:081269001123">0812-6900-1123</a></li>
-<li><strong>Central Fire Station (Damkar Sigli):</strong> Jl. Prof. A. Majid Ibrahim, Sigli — Hotline: <a href="tel:065321113">(0653) 21113</a></li>
-<li><strong>Beureunuen Regional Fire Post:</strong> Commercial center of Mutiara — Hotline: <a href="tel:06537827113">(0653) 7827-113</a></li>
+<li><strong>Regional Disaster Management Agency (BPBD Pidie):</strong> Jl. Teuku Umar No. 5, Sigli. Emergency Operations Center: <a href="tel:065321500">(0653) 21500</a> / WhatsApp Hotline: <a href="tel:081269001123">0812-6900-1123</a></li>
+<li><strong>Central Fire Station (Damkar Sigli):</strong> Jl. Prof. A. Majid Ibrahim, Sigli. Hotline: <a href="tel:065321113">(0653) 21113</a></li>
+<li><strong>Beureunuen Regional Fire Post:</strong> Commercial center of Mutiara. Hotline: <a href="tel:06537827113">(0653) 7827-113</a></li>
 <li><strong>Tangse Regional Fire Post:</strong> Dedicated to Tangse, Mane, and Geumpang mountain valleys.</li>
 <li><strong>Padang Tiji Regional Fire Post:</strong> Covering western entry corridor and Seulawah mountain passes.</li>
 </ul>
 
 <h2>4. Public Utilities & Citizen Complaints</h2>
 <ul>
-<li><strong>State Electricity Corporation (PLN UP3 Sigli):</strong> Jl. Prof. A. Majid Ibrahim No. 8, Sigli — Call Center: 123 | Local Dispatch: <a href="tel:065321123">(0653) 21123</a></li>
-<li><strong>Tirta Mon Krueng Baro Water Authority:</strong> Jl. Tgk. Chik Ditiro No. 18, Sigli — Repairs Desk: <a href="tel:065321345">(0653) 21345</a></li>
+<li><strong>State Electricity Corporation (PLN UP3 Sigli):</strong> Jl. Prof. A. Majid Ibrahim No. 8, Sigli. Call Center: 123 | Local Dispatch: <a href="tel:065321123">(0653) 21123</a></li>
+<li><strong>Tirta Mon Krueng Baro Water Authority:</strong> Jl. Tgk. Chik Ditiro No. 18, Sigli. Repairs Desk: <a href="tel:065321345">(0653) 21345</a></li>
 <li><strong>National Public Complaint System (SP4N-LAPOR!):</strong> SMS to <strong>1708</strong> formatted as: <code>PIDIEKAB [complaint text]</code> or online at <a href="https://www.lapor.go.id" target="_blank" rel="noopener">lapor.go.id</a>.</li>
 </ul>
 </div>`,
@@ -307,25 +307,25 @@ func getArticles1to6() []ContentSeed {
 
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
 <h3 style="color:#0f766e;margin-top:0;">3. RSU Citra Husada Sigli (Swasta)</h3>
-<p><strong>Alamat:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli — Telepon: <a href="tel:065321789">(0653) 21789</a><br>
+<p><strong>Alamat:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli. Telepon: <a href="tel:065321789">(0653) 21789</a><br>
 <strong>Layanan:</strong> Rawat Inap, IGD 24 Jam, Bedah Umum, Poliklinik Spesialis, Laboratorium Medik.</p>
 </div>
 
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
 <h3 style="color:#0f766e;margin-top:0;">4. RSU Mufid Sigli (Swasta)</h3>
-<p><strong>Alamat:</strong> Jl. Prof. A. Majid Ibrahim, Gampong Tijue, Kec. Pidie — Telepon: <a href="tel:065322888">(0653) 22888</a><br>
+<p><strong>Alamat:</strong> Jl. Prof. A. Majid Ibrahim, Gampong Tijue, Kec. Pidie. Telepon: <a href="tel:065322888">(0653) 22888</a><br>
 <strong>Layanan:</strong> IGD 24 Jam, Dokter Spesialis Kebidanan & Kandungan, Dokter Anak, Bedah, Layanan Farmasi & Laboratorium Terpadu.</p>
 </div>
 
 <h2>2. Jaringan Puskesmas Rawat Inap 24 Jam di 23 Kecamatan</h2>
 <p>Untuk pertolongan pertama dan perawatan tingkat pertama (FKTP), masyarakat dapat mengakses Puskesmas di masing-masing kecamatan:</p>
 <ul>
-<li><strong>Puskesmas Kota Sigli:</strong> Jl. Iskandar Muda, Sigli — Siaga persalinan & rawat jalan.</li>
-<li><strong>Puskesmas Pidie:</strong> Gampong Tijue, Kec. Pidie — Rawat inap & IGD 24 jam.</li>
+<li><strong>Puskesmas Kota Sigli:</strong> Jl. Iskandar Muda, Sigli. Siaga persalinan & rawat jalan.</li>
+<li><strong>Puskesmas Pidie:</strong> Gampong Tijue, Kec. Pidie. Rawat inap & IGD 24 jam.</li>
 <li><strong>Puskesmas Mutiara Barat & Timur (Beureunuen):</strong> Sentra layanan kesehatan primer wilayah pasar sentral.</li>
-<li><strong>Puskesmas Padang Tiji:</strong> Jl. Lintas Banda Aceh - Medan Km. 96 — Layanan rawat inap & siaga kecelakaan lalu lintas Seulawah.</li>
+<li><strong>Puskesmas Padang Tiji:</strong> Jl. Lintas Banda Aceh - Medan Km. 96. Layanan rawat inap & siaga kecelakaan lalu lintas Seulawah.</li>
 <li><strong>Puskesmas Muara Tiga (Laweung):</strong> Siaga pertolongan pertama wilayah pesisir barat laut dan destinasi Guha Tujoh.</li>
-<li><strong>Puskesmas Tangse:</strong> Keude Tangse — Puskesmas rawat inap siaga trauma & posko kesehatan bencana dataran tinggi.</li>
+<li><strong>Puskesmas Tangse:</strong> Keude Tangse. Puskesmas rawat inap siaga trauma & posko kesehatan bencana dataran tinggi.</li>
 <li><strong>Puskesmas Geumpang:</strong> Melayani masyarakat pedalaman Geumpang dan perbatasan Aceh Barat.</li>
 <li><strong>Puskesmas Batee, Simpang Tiga, Kembang Tanjong:</strong> Melayani koridor pesisir laut Selat Malaka.</li>
 <li><strong>Puskesmas Sakti, Mila, Tiro, Keumala, Delima, Indrajaya, Glumpang Tiga:</strong> Siaga melayani wilayah lumbung pangan dan pedesaan Pidie.</li>
@@ -358,12 +358,12 @@ func getArticles1to6() []ContentSeed {
 
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
 <h3 style="color:#0f766e;margin-top:0;">3. Citra Husada Hospital Sigli</h3>
-<p><strong>Address:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli — Phone: <a href="tel:065321789">(0653) 21789</a></p>
+<p><strong>Address:</strong> Jl. Prof. A. Majid Ibrahim No. 112, Sigli. Phone: <a href="tel:065321789">(0653) 21789</a></p>
 </div>
 
 <div class="facility-card" style="border:1px solid #e2e8f0;border-radius:8px;padding:1.25rem;margin-bottom:1rem;background:#ffffff;">
 <h3 style="color:#0f766e;margin-top:0;">4. Mufid Hospital Sigli</h3>
-<p><strong>Address:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Pidie — Phone: <a href="tel:065322888">(0653) 22888</a></p>
+<p><strong>Address:</strong> Jl. Prof. A. Majid Ibrahim, Tijue, Pidie. Phone: <a href="tel:065322888">(0653) 22888</a></p>
 </div>
 
 <h2>2. Community Health Centers (Puskesmas Network)</h2>
@@ -408,8 +408,8 @@ func getArticles1to6() []ContentSeed {
 
 <h2>2. Satuan Khusus Kepolisian di Pidie</h2>
 <ul>
-<li><strong>Satuan Lalu Lintas (Satlantas) Polres Pidie:</strong> Jl. T. Umar No. 12, Sigli — Menangani patroli jalan raya lintas provinsi, pengawalan, olah TKP laka lantas, dan pelayanan tilang.</li>
-<li><strong>Satpolairud Polres Pidie (Polisi Perairan & Udara):</strong> Pos Pesisir Kuala Sigli — Mengawasi keamanan perairan pesisir Selat Malaka sepanjang garis pantai Muara Tiga hingga Kembang Tanjong, serta bantuan SAR perairan laut.</li>
+<li><strong>Satuan Lalu Lintas (Satlantas) Polres Pidie:</strong> Jl. T. Umar No. 12, Sigli. Menangani patroli jalan raya lintas provinsi, pengawalan, olah TKP laka lantas, dan pelayanan tilang.</li>
+<li><strong>Satpolairud Polres Pidie (Polisi Perairan & Udara):</strong> Pos Pesisir Kuala Sigli. Mengawasi keamanan perairan pesisir Selat Malaka sepanjang garis pantai Muara Tiga hingga Kembang Tanjong, serta bantuan SAR perairan laut.</li>
 </ul>
 
 <h2>3. Daftar 23 Kepolisian Sektor (Polsek) di Kabupaten Pidie</h2>
@@ -475,8 +475,8 @@ func getArticles1to6() []ContentSeed {
 
 <h2>2. Specialized Police Divisions</h2>
 <ul>
-<li><strong>Highway Patrol & Traffic Unit (Satlantas):</strong> Jl. T. Umar No. 12, Sigli — Overseeing Trans-Sumatran arterial road safety, traffic accidents, towing support, and escort services.</li>
-<li><strong>Coastal Maritime Police Unit (Satpolairud):</strong> Kuala Sigli Naval Base — Patrolling Malacca Strait coastal fisheries, maritime border security, and aquatic search and rescue.</li>
+<li><strong>Highway Patrol & Traffic Unit (Satlantas):</strong> Jl. T. Umar No. 12, Sigli. Overseeing Trans-Sumatran arterial road safety, traffic accidents, towing support, and escort services.</li>
+<li><strong>Coastal Maritime Police Unit (Satpolairud):</strong> Kuala Sigli Naval Base. Patrolling Malacca Strait coastal fisheries, maritime border security, and aquatic search and rescue.</li>
 </ul>
 
 <h2>3. Sub-District Police Precincts (Polsek)</h2>
@@ -574,9 +574,9 @@ Beureunuen Regional Sector: <a href="tel:06537827113" style="color:#b91c1c;">(06
 
 <h2>1. Fire Stations & Coverage Zones</h2>
 <ul>
-<li><strong>Sigli Central Fire Station:</strong> Jl. Prof. A. Majid Ibrahim, Kota Sigli — 4 Water Tender engines, supply tankers, and heavy rescue vehicles serving Sigli, Pidie, Simpang Tiga, Batee, and Grong-Grong.</li>
-<li><strong>Beureunuen Sector Fire Post:</strong> Located at the commercial transportation terminal — Covering Mutiara, Mutiara Timur, Glumpang Tiga, Sakti, Mila, and Tiro.</li>
-<li><strong>Tangse Highland Fire Post:</strong> Mountain sub-district headquarters — Specially configured 4WD vehicle for winding alpine roads in Tangse, Mane, and Geumpang.</li>
+<li><strong>Sigli Central Fire Station:</strong> Jl. Prof. A. Majid Ibrahim, Kota Sigli. 4 Water Tender engines, supply tankers, and heavy rescue vehicles serving Sigli, Pidie, Simpang Tiga, Batee, and Grong-Grong.</li>
+<li><strong>Beureunuen Sector Fire Post:</strong> Located at the commercial transportation terminal. Covering Mutiara, Mutiara Timur, Glumpang Tiga, Sakti, Mila, and Tiro.</li>
+<li><strong>Tangse Highland Fire Post:</strong> Mountain sub-district headquarters. Specially configured 4WD vehicle for winding alpine roads in Tangse, Mane, and Geumpang.</li>
 <li><strong>Padang Tiji Sector Fire Post:</strong> Protecting northern entry corridors, Muara Tiga coastal areas, and Seulawah mountain highway.</li>
 <li><strong>Kembang Tanjong Sector Fire Post:</strong> Dedicated to southeastern coastal settlements and border communities.</li>
 </ul>
@@ -635,11 +635,11 @@ Beureunuen Regional Sector: <a href="tel:06537827113" style="color:#b91c1c;">(06
 
 <h2>4. Instansi Vertikal & Layanan Publik Pendukung</h2>
 <ul>
-<li><strong>Kantor Pertanahan / ATR-BPN Kabupaten Pidie:</strong> Jl. Teuku Umar No. 10, Kota Sigli — Pelayanan Sertipikat Hak Milik (SHM), Hak Guna Bangunan, pengukuran bidang tanah, dan program PTSL.</li>
-<li><strong>Kantor Bersama SAMSAT Kota Sigli:</strong> Jl. T. Iskandar, Sigli — Pembayaran Pajak Kendaraan Bermotor (PKB), Bea Balik Nama Kendaraan Bermotor (BBNKB), Sumbangan Wajib Dana Kecelakaan Lalu Lintas Jalan (SWDKLLJ), dan pengesahan STNK tahunan serta 5 tahunan.</li>
-<li><strong>Kantor Kementerian Agama (Kemenag) Pidie:</strong> Jl. Tgk. Chik Ditiro, Sigli — Layanan Bimbingan Haji & Umrah, pendaftaran nikah dan pembinaan KUA kecamatan, serta sertifikasi halal produk pangan daerah.</li>
-<li><strong>Kejaksaan Negeri Pidie:</strong> Jl. Teuku Umar, Kota Sigli — Layanan konsultasi hukum perdata dan tata usaha negara gratis di Pos Pelayanan Hukum Kejari.</li>
-<li><strong>Pengadilan Negeri Sigli & Mahkamah Syar'iyah Sigli:</strong> Jl. Tgk. Chik Ditiro — Pengurusan perkara perdata umum, jinayat (hukum syariat), waris, dan pernikahan.</li>
+<li><strong>Kantor Pertanahan / ATR-BPN Kabupaten Pidie:</strong> Jl. Teuku Umar No. 10, Kota Sigli. Pelayanan Sertipikat Hak Milik (SHM), Hak Guna Bangunan, pengukuran bidang tanah, dan program PTSL.</li>
+<li><strong>Kantor Bersama SAMSAT Kota Sigli:</strong> Jl. T. Iskandar, Sigli. Pembayaran Pajak Kendaraan Bermotor (PKB), Bea Balik Nama Kendaraan Bermotor (BBNKB), Sumbangan Wajib Dana Kecelakaan Lalu Lintas Jalan (SWDKLLJ), dan pengesahan STNK tahunan serta 5 tahunan.</li>
+<li><strong>Kantor Kementerian Agama (Kemenag) Pidie:</strong> Jl. Tgk. Chik Ditiro, Sigli. Layanan Bimbingan Haji & Umrah, pendaftaran nikah dan pembinaan KUA kecamatan, serta sertifikasi halal produk pangan daerah.</li>
+<li><strong>Kejaksaan Negeri Pidie:</strong> Jl. Teuku Umar, Kota Sigli. Layanan konsultasi hukum perdata dan tata usaha negara gratis di Pos Pelayanan Hukum Kejari.</li>
+<li><strong>Pengadilan Negeri Sigli & Mahkamah Syar'iyah Sigli:</strong> Jl. Tgk. Chik Ditiro. Pengurusan perkara perdata umum, jinayat (hukum syariat), waris, dan pernikahan.</li>
 <li><strong>Unit Kerja Keimigrasian (UKK) / Layanan Paspor:</strong> Beroperasi secara berkala melayani pembuatan paspor ibadah haji/umrah dan perjalanan internasional di Sigli.</li>
 </ul>
 </div>`,
@@ -651,8 +651,8 @@ Beureunuen Regional Sector: <a href="tel:06537827113" style="color:#b91c1c;">(06
 
 <h2>1. Executive & Legislative Government Centers</h2>
 <ul>
-<li><strong>Regent's Office & Regional Secretariat (Setdakab Pidie):</strong> Jl. Prof. A. Majid Ibrahim No. 2, Kota Sigli — Phone: <a href="tel:065321222">(0653) 21222</a></li>
-<li><strong>Regional People's Representative Council (DPRK Pidie):</strong> Jl. Teuku Umar No. 1, Kota Sigli — Phone: <a href="tel:065321015">(0653) 21015</a></li>
+<li><strong>Regent's Office & Regional Secretariat (Setdakab Pidie):</strong> Jl. Prof. A. Majid Ibrahim No. 2, Kota Sigli. Phone: <a href="tel:065321222">(0653) 21222</a></li>
+<li><strong>Regional People's Representative Council (DPRK Pidie):</strong> Jl. Teuku Umar No. 1, Kota Sigli. Phone: <a href="tel:065321015">(0653) 21015</a></li>
 </ul>
 
 <h2>2. Civil Registration & Vital Statistics (Disdukcapil Pidie)</h2>
@@ -673,9 +673,9 @@ Beureunuen Regional Sector: <a href="tel:06537827113" style="color:#b91c1c;">(06
 
 <h2>4. National Ministries & Regional Vertical Agencies</h2>
 <ul>
-<li><strong>National Land Agency (ATR/BPN Pidie):</strong> Jl. Teuku Umar No. 10, Sigli — Land cadastral surveys, land title deeds, and national systematic land registration (PTSL).</li>
-<li><strong>SAMSAT Joint Licensing Office Sigli:</strong> Jl. T. Iskandar, Sigli — Annual motor vehicle taxation (PKB), vehicle ownership registration renewal (STNK), and road safety insurance fund.</li>
-<li><strong>Ministry of Religious Affairs (Kemenag Pidie):</strong> Jl. Tgk. Chik Ditiro, Sigli — Islamic pilgrimage (Hajj & Umrah) administration, sub-district marriage registry oversight (KUA), and MSME Halal product certification.</li>
+<li><strong>National Land Agency (ATR/BPN Pidie):</strong> Jl. Teuku Umar No. 10, Sigli. Land cadastral surveys, land title deeds, and national systematic land registration (PTSL).</li>
+<li><strong>SAMSAT Joint Licensing Office Sigli:</strong> Jl. T. Iskandar, Sigli. Annual motor vehicle taxation (PKB), vehicle ownership registration renewal (STNK), and road safety insurance fund.</li>
+<li><strong>Ministry of Religious Affairs (Kemenag Pidie):</strong> Jl. Tgk. Chik Ditiro, Sigli. Islamic pilgrimage (Hajj & Umrah) administration, sub-district marriage registry oversight (KUA), and MSME Halal product certification.</li>
 </ul>
 </div>`,
 		},

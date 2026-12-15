@@ -131,14 +131,14 @@ func publishKerupukMuliengStory(ctx context.Context, dbPool *pgxpool.Pool, admin
     <figcaption class="editorial-caption">Ilustrasi: Kerupuk Mulieng khas Beureunuen, Pidie. Olahan emping melinjo tradisional berkualitas super dengan teknik sangrai pasir panas dan penempaan manual di atas landasan batu.</figcaption>
 </figure>
 
-<p class="editorial-lead">Di seantero Aceh, bahkan hingga ke kedai-kedai kuliner Nusantara di Jakarta dan Semenanjung Malaya, aroma semangkuk Mie Aceh atau sepiring Kuah Beulangong tak pernah benar-benar lengkap tanpa kehadiran taburan kerupuk keemasan yang renyah dengan semburat rasa pahit-gurih yang anggun. Kudapan legendaris itu adalah <strong>Kerupuk Mulieng</strong>—emping melinjo murni kebanggaan masyarakat Kabupaten Pidie, yang berpusat di jantung niaga <strong>Keude Beureunuen</strong>.</p>
+<p class="editorial-lead">Di seantero Aceh hingga ke kedai-kedai kuliner Nusantara di Jakarta dan Semenanjung Malaya, aroma semangkuk Mie Aceh atau sepiring Kuah Beulangong selalu dilengkapi taburan kerupuk keemasan yang renyah dengan rasa pahit-gurih khas. Kudapan legendaris itu adalah <strong>Kerupuk Mulieng</strong>, emping melinjo murni kebanggaan masyarakat Kabupaten Pidie yang berpusat di jantung niaga <strong>Keude Beureunuen</strong>.</p>
 
-<p>Bagi orang Pidie, pohon melinjo bukan sekadar tanaman kebun, melainkan bagian tak terpisahkan dari denyut kebudayaan, ketahanan ekonomi rumah tangga, dan identitas daerah. Melalui keahlian tangan perempuan-perempuan tangguh di pedesaan Pidie yang menempa biji-biji panas membara di atas landasan batu, lahirlah lembaran emping tertipis, terbening, dan paling renyah yang pernah diciptakan dalam khazanah gastronomi Nusantara.</p>
+<p>Bagi orang Pidie, pohon melinjo merupakan bagian penting dari kebudayaan, ketahanan ekonomi rumah tangga, dan identitas daerah. Melalui keahlian tangan perempuan di pedesaan Pidie yang menempa biji panas di atas landasan batu, lahirlah lembaran emping tipis, bening, dan renyah yang dikenal luas dalam khazanah gastronomi Nusantara.</p>
 
 <h2 class="editorial-chapter-title">I. Denyut Pagi di Keude Beureunuen: Ibu Kota Kerupuk Mulieng Sumatra</h2>
 <p>Kawasan <strong>Keude Beureunuen</strong> di Kecamatan Mutiara telah lama ditahbiskan sebagai "Ibu Kota Kerupuk Melinjo" di Pulau Sumatra. Terletak strategis di jalur arteri lintas timur Banda Aceh–Medan, kawasan pasar ini menyajikan pemandangan khas yang memikat setiap pengendara yang melintas: deretan etalase pertokoan yang dipenuhi ratusan karung putih dan toples kaca raksasa berisi tumpukan kepingan emping melinjo aneka mutu.</p>
 
-<p>Sejak fajar menyingsing, aktivitas bongkar muat kerupuk mulieng telah menggeliat. Para pengepul dari gampong-gampong sekitar—mulai dari Yaman, Mutiara Timur, Glumpang Tiga, Sakti, hingga Delima—membawa keranjang-keranjang emping yang baru saja selesai dijemur kering di bawah terik matahari kemarin sore. Di pasar inilah transaksi bernilai miliaran rupiah bergulir setiap bulannya. Beureunuen tidak hanya melayani pembeli eceran yang hendak membawa buah tangan untuk sanak famili, melainkan menjadi pusat pasokan utama bagi jaringan restoran Aceh, hotel, serta eksportir yang mendistribusikannya hingga ke Malaysia, Singapura, dan Timur Tengah.</p>
+<p>Sejak fajar menyingsing, aktivitas bongkar muat kerupuk mulieng telah menggeliat. Para pengepul dari gampong sekitar, mulai dari Yaman, Mutiara Timur, Glumpang Tiga, Sakti, hingga Delima, membawa keranjang emping yang baru selesai dijemur kering di bawah matahari kemarin sore. Di pasar inilah transaksi bernilai miliaran rupiah bergulir setiap bulannya. Beureunuen melayani pembeli eceran yang hendak membawa buah tangan sekaligus menjadi pusat pasokan utama bagi jaringan restoran Aceh, hotel, serta eksportir yang mendistribusikannya ke Malaysia, Singapura, dan Timur Tengah.</p>
 
 <h2 class="editorial-chapter-title">II. Pohon Melinjo (*Bak Mulieng*) dan Berkah Tanah Vulkanis Pidie</h2>
 <p>Pertanyaan yang kerap mengemuka adalah: mengapa emping melinjo asal Pidie memiliki tekstur yang jauh lebih renyah dan cita rasa gurih yang tidak tertandingi oleh daerah lain? Jawabannya berakar pada kombinasi agroklimat dan kecintaan masyarakat terhadap tanaman ini.</p>
@@ -152,7 +152,7 @@ func publishKerupukMuliengStory(ctx context.Context, dbPool *pgxpool.Pool, admin
 
 <ol class="editorial-process-steps">
     <li><strong>Seleksi Biji Melinjo (*Pilah Boh Mulieng*)</strong>: Biji melinjo yang dipilih harus benar-benar matang pohon, bercirikan kulit luar yang sudah berwarna merah tua atau kuning cerah. Kulit luar berdaging ini dikupas terlebih dahulu untuk memisahkan biji bercangkang keras (kulit tanduk).</li>
-    <li><strong>Sangrai Pasir Panas (*Teu-oet lam Pasie*)</strong>: Ini adalah tahapan paling krusial. Biji melinjo tidak digoreng dengan minyak, melainkan disangrai dalam wajan tanah liat tradisional (<em>beuleungoe</em>) atau kuali besi besar yang diisi pasir sungai yang telah dicuci bersih dan diayak halus. Pasir panas bertindak sebagai media konduksi termal alami yang mematangkan bagian dalam biji secara merata hingga ke inti sel tanpa membakar permukaannya.</li>
+    <li><strong>Sangrai Pasir Panas (*Teu-oet lam Pasie*)</strong>: Tahapan ini menentukan kematangan inti biji. Biji melinjo disangrai dalam wajan tanah liat tradisional (<em>beuleungoe</em>) atau kuali besi besar yang diisi pasir sungai yang telah dicuci bersih dan diayak halus. Pasir panas bertindak sebagai media konduksi termal alami yang mematangkan bagian dalam biji secara merata hingga ke inti sel tanpa membakar permukaannya.</li>
     <li><strong>Pengupasan Panas Cepat (*Tupang*)</strong>: Dalam hitungan detik setelah diangkat dari pasir membara, biji melinjo yang masih mengepul panas langsung dipukul dengan palu kecil untuk memecahkan cangkang kerasnya. Bagian dalam biji yang berwarna putih kekuningan harus segera dikeluarkan selagi masih elastis dan hangat.</li>
     <li><strong>Penempaan Ritmis (*Teupoh Mulieng*)</strong>: Biji melinjo panas diletakkan di atas landasan batu kali pipih (<em>aneuk batee</em>). Dengan menggunakan palu besi bulat beralas datar, pengrajin wanita mengayunkan pukulan ritmis yang mantap: <em>tuk, tak, tuk, tak</em>. Hanya butuh tiga hingga empat ketukan presisi, butiran biji melinjo telah bertransformasi menjadi kepingan pipih bulat bertekstur transparan.</li>
     <li><strong>Pelepasan & Penjemuran Alami (*Phoe*)</strong>: Menggunakan bilah pisau tipis khusus, lembaran emping basah dilepaskan secara hati-hati dari permukaan batu agar tidak sobek. Kepingan-kepingan tersebut kemudian ditata rapi di atas tampah anyaman bambu (<em>bleut</em> atau <em>nyiru</em>) dan dijemur di bawah terik matahari selama satu hingga dua hari penuh hingga kadar airnya menyusut total.</li>
@@ -168,7 +168,7 @@ func publishKerupukMuliengStory(ctx context.Context, dbPool *pgxpool.Pool, admin
 </ul>
 
 <h2 class="editorial-chapter-title">V. Gastronomi Tanah Rencong: Jodoh Abadi Mie Aceh dan Kuah Beulangong</h2>
-<p>Kerupuk Mulieng memiliki tempat istimewa dalam struktur rasa kuliner Aceh. Masakan Aceh yang terkenal berani dalam penggunaan rempah-rempah kuat—seperti kapulaga, kayu manis, pekak, dan cabai merah—memerlukan penyeimbang tekstur dan rasa penutup yang tepat.</p>
+<p>Kerupuk Mulieng memiliki tempat istimewa dalam struktur rasa kuliner Aceh. Masakan Aceh yang berani dalam penggunaan rempah kuat, seperti kapulaga, kayu manis, pekak, dan cabai merah, memerlukan penyeimbang tekstur dan rasa penutup yang tepat.</p>
 
 <p>Kerenyahan emping melinjo dengan semburat rasa pahit-manis alami (<em>bittersweet note</em>) berfungsi sebagai pembersih langit-langit mulut (<em>palate cleanser</em>) yang memecah kepekatan lemak gulai pada <strong>Kuah Beulangong</strong> atau saus kental pada <strong>Mie Aceh Tumis</strong>. Menikmati kuah gulai kambing yang panas mengepul bersama nasi putih, didampingi renyahnya kerupuk mulieng Beureunuen yang dicelupkan sesaat ke dalam kuah, adalah puncak kenikmatan bersantap yang tak tergantikan bagi siapa pun penikmat rasa sejati.</p>
 
@@ -188,7 +188,7 @@ func publishKerupukMuliengStory(ctx context.Context, dbPool *pgxpool.Pool, admin
 </ul>
 
 <div class="editorial-quote-box">
-    <blockquote>"Kerupuk Mulieng Beureunuen bukan sekadar emping pelengkap hidangan; ia adalah kristalisasi ketabahan inong Pidie, tempaan api kesabaran, dan warisan rasa yang mengikat ingatan para perantau pada tanah kelahirannya."</blockquote>
+    <blockquote>"Kerupuk Mulieng Beureunuen menjadi wujud ketekunan inong Pidie, tempaan kesabaran, dan warisan rasa yang mengikat ingatan para perantau pada tanah kelahirannya."</blockquote>
 </div>
 `, imageURL)
 

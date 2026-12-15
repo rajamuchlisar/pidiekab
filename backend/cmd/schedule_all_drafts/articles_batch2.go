@@ -20,12 +20,12 @@ func getBatch2() []EditorialArticle {
 			IDSEODesc:    "Makna filosofis tradisi Kenduri Apam dan ritual Toet Apam di Pidie, Aceh. Sejarah, teknik pembuatan wajan tanah liat, dan kelezatan Kuah Tuhe.",
 			IDBodyHTML: `
 <h2>Ritual Suci Membakar Apam di Bulan Rajab</h2>
-<p>Dalam kalender penanggalan tradisional masyarakat Aceh, bulan Rajab tidak hanya dipandang sebagai salah satu dari empat bulan haram yang dimuliakan dalam ajaran Islam, melainkan juga dikenal dengan sebutan kultural yang khas: <em>Buleuen Apam</em> (Bulan Apam). Di Kabupaten Pidie—daerah yang diakui secara luas sebagai jantung episentrum kelahiran tradisi ini—masyarakat di gampong-gampong pedesaan menggelar ritual akbar tahunan bernama <strong>Kenduri Apam</strong> atau ritual <em>Toet Apam</em> (membakar kue apam).</p>
+<p>Dalam kalender penanggalan tradisional masyarakat Aceh, bulan Rajab dipandang sebagai salah satu dari empat bulan haram yang dimuliakan dalam ajaran Islam sekaligus dikenal dengan sebutan kultural yang khas: <em>Buleuen Apam</em> (Bulan Apam). Di Kabupaten Pidie, daerah yang diakui sebagai jantung lahirnya tradisi ini, masyarakat di gampong-gampong pedesaan menggelar ritual tahunan bernama <strong>Kenduri Apam</strong> atau <em>Toet Apam</em> (membakar kue apam).</p>
 
-<p>Tradisi adiluhung ini telah resmi diakui dan ditetapkan oleh Pemerintah Republik Indonesia melalui Kementerian Pendidikan dan Kebudayaan sebagai <strong>Warisan Budaya Takbenda (WBTB) Nasional</strong>. Kenduri Apam bukan sekadar perayaan kuliner biasa untuk memanjakan lidah, melainkan sebuah manifestasi doa, sedekah sosial kemasyarakatan, serta sarana pengikat tali persaudaraan antarwarga gampong yang telah berlangsung melintasi berabad-abad sejak era kegemilangan Kesultanan Aceh Darussalam.</p>
+<p>Tradisi ini telah resmi diakui dan ditetapkan oleh Pemerintah Republik Indonesia melalui Kementerian Pendidikan dan Kebudayaan sebagai <strong>Warisan Budaya Takbenda (WBTB) Nasional</strong>. Kenduri Apam memadukan sajian kuliner tradisional dengan doa bersama, sedekah sosial kemasyarakatan, serta pengikat tali persaudaraan antarwarga gampong yang telah berlangsung berabad-abad sejak masa Kesultanan Aceh Darussalam.</p>
 
 <h2>Legenda Sufistik Syekh Abdullah Kan'an</h2>
-<p>Asal-usul ritual Kenduri Apam berakar kuat pada riwayat sufistik seorang ulama terkemuka pada masa lampau bernama Syekh Abdullah Kan'an. Berdasarkan penuturan lisan para tetua adat Pidie, Syekh Abdullah Kan'an wafat dalam keadaan papa dan bersahaja di perantauannya. Sebelum menghembuskan nafas terakhir, beliau berwasiat kepada keluarganya agar tidak bersedih atas kepergiannya dan jika hendak mendoakannya, cukup bersedekah dengan membakar kue apam sederhana dari tepung beras untuk dibagikan kepada fakir miskin dan anak yatim.</p>
+<p>Asal-usul ritual Kenduri Apam berakar kuat pada riwayat sufistik seorang ulama terkemuka pada masa lampau bernama Syekh Abdullah Kan'an. Berdasarkan penuturan lisan para tetua adat Pidie, Syekh Abdullah Kan'an wafat dalam keadaan bersahaja di perantauannya. Sebelum mengembuskan napas terakhir, beliau berwasiat kepada keluarganya agar tidak larut dalam kesedihan dan jika hendak mendoakannya, cukup bersedekah dengan membakar kue apam sederhana dari tepung beras untuk dibagikan kepada fakir miskin dan anak yatim.</p>
 
 <p>Kue apam yang berbentuk bundar putih bersih melambangkan kesucian hati, ketulusan niat, dan keikhlasan berderma tanpa pamrih. Peristiwa tersebut kemudian dilembagakan secara turun-temurun oleh para ulama dan pemimpin adat Pidie menjadi tradisi komunal tahunan setiap memasuki bulan Rajab, mengingatkan umat manusia akan kefanaan dunia serta pentingnya memperbanyak amal kebaikan menjelang bulan suci Ramadhan.</p>
 
@@ -45,7 +45,7 @@ func getBatch2() []EditorialArticle {
 <h2>Kelezatan Pendamping Kuah Tuhe yang Legendaris</h2>
 <p>Kue apam bakar yang tawar dan beraroma sangit wajan tanah liat tidak disantap secara mandiri, melainkan disiram dengan saus manis gurih legendaris yang disebut <strong>Kuah Tuhe</strong>. Kuah ini dimasak dari santan kelapa kental, gula aren murni, daun pandan wangi, serta diperkaya dengan potongan buah nangka masak yang harum atau irisan pisang raja (<em>pisang wak</em>).</p>
 
-<p>Perpaduan antara apam beras yang lembut dan kenyal dengan kuah tuhe yang manis legit nan gurih menghasilkan harmoni rasa yang luar biasa memanjakan lidah. Menikmati semangkuk apam kuah tuhe di beranda meunasah gampong bersama para tetangga sembari berbincang akrab menghadirkan kehangatan sosial yang mempertegas jati diri masyarakat Pidie yang ramah dan dermawan.</p>
+<p>Perpaduan apam beras yang lembut dan kenyal dengan kuah tuhe yang manis legit menghasilkan rasa yang khas. Menikmati semangkuk apam kuah tuhe di beranda meunasah gampong bersama para tetangga menghadirkan kehangatan sosial yang mempertegas jati diri masyarakat Pidie.</p>
 `,
 			ENTitle:    "The Cultural Philosophy of Kenduri Apam Pidie: Intangible Cultural Heritage",
 			ENSlug:     "cultural-philosophy-kenduri-apam-pidie-heritage",
@@ -101,7 +101,7 @@ func getBatch2() []EditorialArticle {
 			IDSEODesc:    "Nikmati kelezatan legendaris Mie Caluek Grong-Grong di jalur lintas Banda Aceh–Medan. Komposisi bumbu kacang pedas, mi lidi kenyal, dan kerupuk merah.",
 			IDBodyHTML: `
 <h2>Ikon Kuliner Kaki Lima Jalur Lintas Sumatra</h2>
-<p>Bagi siapa pun yang menempuh perjalanan darat menyusuri jalan raya nasional Banda Aceh–Medan yang membelah pesisir utara Aceh, melintasi kawasan Kecamatan Grong-Grong di Kabupaten Pidie selalu menjadi momen yang dinanti-nantikan oleh para pecinta kuliner rakyat. Di sepanjang pinggir jalan pasar Grong-Grong, berjejer deretan warung dan gerobak tradisional yang mengepulkan aroma harum saus kacang dan kuah cabai merah pedas yang menggugah selera—inilah sentra asal dari penganan legendaris <strong>Mie Caluek Grong-Grong</strong>.</p>
+<p>Bagi pelintas perjalanan darat yang menyusuri jalan raya nasional Banda Aceh–Medan di pesisir utara Aceh, kawasan Kecamatan Grong-Grong di Kabupaten Pidie menjadi titik persinggahan favorit pencinta kuliner rakyat. Di sepanjang pinggir jalan pasar Grong-Grong, berjejer warung dan gerobak tradisional yang mengepulkan aroma saus kacang dan kuah cabai merah pedas, sentra asal dari penganan legendaris <strong>Mie Caluek Grong-Grong</strong>.</p>
 
 <p>Nama "Caluek" dalam bahasa Aceh berasal dari kata kerja yang merujuk pada gerakan mengambil, menjumput, atau mencedok makanan menggunakan tangan yang dibungkus sarung plastik atau centong kecil. Ciri khas penyajian yang cepat, praktis, dan merakyat ini telah menjadi bagian tak terpisahkan dari identitas kuliner jalanan (<em>street food</em>) masyarakat Pidie selama puluhan tahun, memikat hati para pengemudi antarkota, musafir jarak jauh, pelajar, hingga pejabat daerah yang sengaja singgah untuk bernostalgia.</p>
 
@@ -113,7 +113,7 @@ func getBatch2() []EditorialArticle {
   <li><strong>Saus Kacang Kental Berempah:</strong> Siraman saus utama yang terbuat dari kacang tanah goreng yang ditumbuk halus, dimasak bersama santan, cabai merah, bawang merah, bawang putih, dan sedikit asam sunti untuk memberikan sensasi gurih pekat dengan sentuhan asam segar yang menyeimbangkan rasa lemak.</li>
   <li><strong>Kuah Tumis Cabai Merah Pedas:</strong> Untuk para penikmat sensasi pedas menyengat, penjual akan menambahkan siraman kuah cabai merah pekat yang ditumis bersama rempah kari, menghadirkan tendangan rasa pedas membakar yang khas di lidah.</li>
   <li><strong>Sayuran Segar Pendamping:</strong> Ditambahkan rebusan daun singkong, kangkung hijau, atau tauge segar yang memberikan tekstur renyah dan kesegaran nabati alami di sela-sela kekentalan saus.</li>
-  <li><strong>Kerupuk Merah Gurih:</strong> Sentuhan pamungkas berupa taburan kerupuk tapioka merah muda yang renyah. Kerupuk ini tidak hanya berfungsi sebagai pelengkap visual, tetapi juga menjadi sendok alami untuk meraup mi dan kuah kacang ke dalam mulut.</li>
+  <li><strong>Kerupuk Merah Gurih:</strong> Sentuhan akhir berupa taburan kerupuk tapioka merah muda yang renyah. Kerupuk ini menjadi pelengkap visual sekaligus sendok alami untuk meraup mi dan kuah kacang.</li>
 </ul>
 
 <h2>Kecepatan dan Keramahan Penyajian di Gerobak Tradisional</h2>
@@ -178,7 +178,7 @@ func getBatch2() []EditorialArticle {
 			IDSEODesc:    "Nikmati kelezatan Mie Sure khas pesisir Laweung, Muara Tiga, Pidie. Perpaduan potongan ikan tongkol segar dari laut dan racikan rempah kari Aceh.",
 			IDBodyHTML: `
 <h2>Permata Kuliner Bahari dari Pesisir Barat Pidie</h2>
-<p>Bagi penikmat kuliner di seluruh pelosok tanah air, kelezatan Mie Aceh umumnya diasosiasikan dengan olahan daging sapi empuk, kepiting bakau berdaging tebal, atau udang laut berukuran besar. Namun, jika Anda menjelajahi kawasan pesisir Gampong Laweung di Kecamatan Muara Tiga—gerbang maritim barat Kabupaten Pidie yang menghadap langsung ke Selat Malaka—Anda akan menjumpai varian lokal yang sangat unik, eksotis, dan menjadi kebanggaan warga setempat: <strong>Mie Sure Laweung</strong>.</p>
+<p>Bagi penikmat kuliner di Indonesia, kelezatan Mie Aceh umumnya dikenal lewat olahan daging sapi, kepiting bakau, atau udang laut. Di kawasan pesisir Gampong Laweung, Kecamatan Muara Tiga, gerbang maritim barat Kabupaten Pidie yang menghadap ke Selat Malaka, terdapat varian lokal yang menjadi kebanggaan warga setempat: <strong>Mie Sure Laweung</strong>.</p>
 
 <p>Kata "Sure" dalam kosakata bahasa Aceh merujuk pada ikan tongkol atau cakalang (<em>skipjack tuna</em>), spesies ikan pelagis yang menjadi hasil tangkapan utama armada perahu nelayan tradisional Laweung. Mie Sure lahir dari kearifan lokal masyarakat nelayan pesisir yang memanfaatkan melimpahnya pasokan ikan tongkol segar berkualitas prima langsung dari dermaga pendaratan ikan, menghasilkan sajian mi kuah kental beraroma rempah kari yang memiliki kedalaman rasa gurih manis alami tanpa tanding.</p>
 
@@ -249,7 +249,7 @@ func getBatch2() []EditorialArticle {
 <h2>Kekayaan Agraria dalam Semangkuk Rujak Tradisional</h2>
 <p>Di kawasan Kemukiman Busu yang subur dan rindang di Kecamatan Mutiara, Kabupaten Pidie, hidup sebuah warisan kuliner buah-buahan tradisional yang telah memikat selera masyarakat Aceh selama ratusan tahun: <strong>Lincah Busu</strong>. Kata "Lincah" dalam bahasa Aceh merupakan padanan kata untuk rujak, sedangkan "Busu" merujuk pada nama kemukiman bersejarah tempat resep pusaka penganan segar ini pertama kali diracik dan dilestarikan secara turun-temurun oleh para perajin rujak gampong.</p>
 
-<p>Berbeda secara mencolok dari rujak buah manis pada umumnya di Pulau Jawa atau rujak serut perkotaan modern, Lincah Busu menawarkan spektrum rasa yang jauh lebih kompleks dan berani. Cita rasa rujak ini tidak hanya bermain di wilayah manis pedas semata, melainkan merangkul spektrum rasa <em>kelat</em> (sepat alami buah hutan), asam segar, gurih asin, dan tendangan pedas cabai rawit yang berpadu dalam keharmonisan rasa yang menyegarkan dahaga.</p>
+<p>Berbeda dari rujak buah manis pada umumnya di Pulau Jawa atau rujak serut perkotaan, Lincah Busu menawarkan spektrum rasa yang lebih kompleks. Cita rasanya memadukan rasa <em>kelat</em> (sepat alami buah hutan), asam segar, gurih asin, dan pedas cabai rawit.</p>
 
 <h2>Eksotisme Buah-Buahan Botani Khas Tanah Aceh</h2>
 <p>Rahasia keotentikan Lincah Busu terletak pada penggunaan buah-buahan lokal langka yang tumbuh liar di pekarangan rumah panggung dan kebun-kebun tradisional masyarakat pedalaman Pidie. Komposisi buah yang digunakan meliputi:</p>
@@ -269,9 +269,9 @@ func getBatch2() []EditorialArticle {
 <p>Seluruh buah cincang kemudian dicampurkan ke dalam cobek batu, diaduk dan ditekan perlahan (<em>di-lincah</em>) bersama saus sambal gula aren hingga air buah keluar bercampur dengan bumbu kental. Hasilnya adalah saus rujak berwarna cokelat pekat kemerahan yang melumuri setiap keping buah dengan sempurna.</p>
 
 <h2>Khasiat Alami dan Filosofi Kesehatan Tradisional</h2>
-<p>Bagi masyarakat Pidie, mengonsumsi Lincah Busu bukan sekadar kenikmatan menyegarkan tenggorokan di tengah teriknya siang hari tropis. Berdasarkan kearifan pengobatan tradisional Aceh, kandungan tanin tinggi dari buah rumbia muda dan pisang batu dipercaya secara empiris berkhasiat menjaga kesehatan pencernaan, meredakan gejala sakit perut, serta memulihkan stamina tubuh yang lesu akibat dehidrasi.</p>
+<p>Bagi masyarakat Pidie, mengonsumsi Lincah Busu memberi kesegaran di tengah teriknya siang hari tropis sekaligus manfaat kesehatan. Berdasarkan kearifan pengobatan tradisional Aceh, kandungan tanin tinggi dari buah rumbia muda dan pisang batu dipercaya membantu menjaga kesehatan pencernaan, meredakan sakit perut, serta memulihkan stamina tubuh.</p>
 
-<p>Lincah Busu adalah cerminan dari kekayaan botani dan ketajaman rasa para leluhur Pidie—sebuah sajian rakyat bersahaja yang membuktikan bahwa alam pedesaan Aceh menyimpan keajaiban rasa yang tiada duanya di dunia kuliner Nusantara.</p>
+<p>Lincah Busu mencerminkan kekayaan botani dan ketajaman rasa para leluhur Pidie dalam sajian rakyat yang bersahaja.</p>
 `,
 			ENTitle:    "Lincah Busu: The Authentic Traditional Fruit Salad of Busu Settlement",
 			ENSlug:     "lincah-busu-authentic-fruit-salad-busu-settlement",
@@ -347,9 +347,9 @@ func getBatch2() []EditorialArticle {
 <p>Dalam proses pasca-panen, para perajin kopi lokal memilah buah kopi yang telah matang merah sempurna (<em>petik merah</em>). Biji kopi dijemur secara bertahap di bawah terik matahari pegunungan di atas para-para bambu berventilasi. Sebagian petani mempertahankan metode olah kering (<em>natural process</em>) untuk menonjolkan kepekatan rasa buah manis, sementara sebagian lainnya menerapkan metode olah basah (<em>washed process</em>) untuk menghasilkan kebersihan rasa (<em>clean cup</em>) yang elegan.</p>
 
 <h2>Jantung Budaya Warkop dan Masa Depan Kopi Nusantara</h2>
-<p>Di Kabupaten Pidie, kopi bukan sekadar komoditas perkebunan, melainkan bahasa pergaulan sosial dan urat nadi demokrasi masyarakat. Di warung-warung kopi tradisional (<em>warkop</em>), masyarakat dari berbagai lapisan sosial berkumpul setiap pagi dan malam hari untuk berdiskusi, merajut kesepakatan bisnis, hingga membedah isu-isu kebangsaan sembari menyeruput cangkir demi cangkir Kopi Robusta Tangse yang diseduh dengan saringan kain panjang.</p>
+<p>Di Kabupaten Pidie, kopi menjadi komoditas perkebunan penting sekaligus bahasa pergaulan sosial masyarakat. Di warung-warung kopi tradisional (<em>warkop</em>), warga dari berbagai lapisan sosial berkumpul setiap pagi dan malam hari untuk berdiskusi, membahas kesepakatan bisnis, hingga bertukar kabar sembari menyeruput Kopi Robusta Tangse yang diseduh dengan saringan kain panjang.</p>
 
-<p>Kini, seiring dengan berkembangnya gelombang apresiasi kopi specialty nusantara (<em>third wave coffee</em>), Kopi Robusta Tangse mulai dilirik oleh para roastery modern dan kafe-kafe perkotaan di Banda Aceh, Medan, hingga Jakarta. Keunggulan bodi dan aroma rempahnya membuktikan bahwa Robusta Pidie memiliki martabat rasa kelas dunia yang siap bersaing di panggung industri kopi global.</p>
+<p>Sejak gelombang apresiasi kopi specialty nusantara (<em>third wave coffee</em>) tumbuh di berbagai kota, Kopi Robusta Tangse mulai dilirik oleh roastery dan kafe di Banda Aceh, Medan, hingga Jakarta. Kekuatan bodi dan aroma rempahnya menempatkan Robusta Pidie di jajaran kopi daerah yang diminati penikmat kopi.</p>
 `,
 			ENTitle:    "Tangse Robusta Coffee: Natural Herbal Notes from Highland Mountains of Pidie",
 			ENSlug:     "tangse-robusta-coffee-natural-herbal-notes-highlands",

@@ -27,7 +27,7 @@ func getBatch1() []EditorialArticle {
 <h2>Harmoni Air Pegunungan dan Kolam Alami Zamrud</h2>
 <p>Di dasar ngarai yang diapit tebing setinggi sepuluh hingga lima belas meter, mengalir aliran sungai yang sangat jernih dan berhawa sejuk. Air yang bersumber langsung dari mata air pegunungan Seulawah ini melintasi formasi bebatuan licin tanpa endapan lumpur, menghasilkan gradasi warna hijau toska hingga zamrud pekat yang menyejukkan pandangan. Pada beberapa titik aliran, pusaran air telah mengikis bebatuan dasar menjadi ceruk-ceruk kolam alami (<em>rock pools</em>) dengan kedalaman bervariasi.</p>
 
-<p>Kolam-kolam alami ini menjadi oasis peristirahatan sempurna bagi para pelancong. Berendam di dalam airnya yang dingin sembari memandang langit biru yang terbingkai oleh siluet tebing batu berundak menghadirkan ketenangan meditatif yang sulit ditemukan di destinasi wisata komersial. Suara gemercik air yang berpadu dengan sahut-menyahut kicauan burung hutan liar menciptakan simfoni alam yang menenteramkan jiwa.</p>
+<p>Kolam-kolam alami ini menjadi tempat beristirahat bagi para pelancong. Berendam di dalam airnya yang dingin sembari memandang langit biru di antara tebing batu berundak menghadirkan suasana tenang, jauh dari destinasi wisata komersial, ditemani suara gemercik air dan kicauan burung hutan.</p>
 
 <h2>Ekspedisi Petualangan Menembus Rimba Seulawah</h2>
 <p>Pesona Lingkok Kuwieng tetap terjaga dalam keaslian alaminya justru karena keterpencilannya. Untuk mencapai lokasi eksotis ini, para penjelajah harus menempuh perjalanan petualangan lintas alam yang menantang. Dari jalan raya lintas Banda Aceh–Medan di pusat Kecamatan Padang Tiji, perjalanan diawali dengan melintasi perkampungan asri Gampong Pulo Hagu sebelum memasuki jalur perkebunan kemiri, kakao, dan pinang milik masyarakat setempat.</p>
@@ -35,7 +35,7 @@ func getBatch1() []EditorialArticle {
 <p>Setelah batas perkebunan warga, perjalanan dilanjutkan dengan berjalan kaki (<em>trekking</em>) menembus jalur setapak hutan sekunder dan perbukitan selama kurang lebih satu setengah hingga dua jam. Rute ini menuntut stamina fisik yang prima karena melintasi lereng bukit berbatu, menyeberangi anak-anak sungai kecil yang jernih, dan menyusuri lembah basah. Bagi komunitas penjelajah off-road, sebagian rute dapat ditempuh menggunakan kendaraan roda dua jenis trail atau kendaraan gardan ganda (4x4) sebelum titik awal jalur susur sungai.</p>
 
 <h2>Etika Pelestarian dan Kearifan Lokal Pulo Hagu</h2>
-<p>Bagi masyarakat adat Padang Tiji, kawasan hulu sungai Lingkok Kuwieng bukan sekadar objek rekreasi visual, melainkan sumber kehidupan yang menyuplai air bersih bagi lahan pertanian padi di dataran rendah hilir. Oleh karena itu, terdapat konsensus adat tidak tertulis yang mewajibkan setiap pengunjung untuk menghormati kelestarian ekosistem rimba ini.</p>
+<p>Bagi masyarakat adat Padang Tiji, kawasan hulu sungai Lingkok Kuwieng adalah sumber kehidupan yang menyuplai air bersih bagi lahan pertanian padi di dataran rendah hilir. Karena itu, terdapat konsensus adat tidak tertulis yang mewajibkan setiap pengunjung menjaga kelestarian ekosistem rimba ini.</p>
 
 <ul>
   <li><strong>Prinsip Bebas Sampah:</strong> Pengunjung diwajibkan membawa kembali seluruh sampah plastik dan kemasan logistik tanpa meninggalkan jejak apa pun di sekitar aliran sungai.</li>
@@ -120,7 +120,7 @@ func getBatch1() []EditorialArticle {
   <li><strong>Waktu Terbaik Berkunjung:</strong> Pagi hari antara pukul 08.00 hingga 11.00 WIB menyajikan pencahayaan matahari terbaik yang kerap memunculkan pelangi tipis di atas percikan air terjun, diiringi hawa sejuk tanpa terik berlebih.</li>
 </ul>
 
-<p>Air Terjun Tangse di Gampong Meuriya merupakan representasi kehangatan keramahan alam Pidie—sebuah tempat di mana gemericik air abadi pegunungan dan harumnya seduhan kopi lokal berpadu harmonis menyapa setiap jiwa yang melintas di jantung Tanah Rencong.</p>
+<p>Air Terjun Tangse di Gampong Meuriya memadukan gemericik air pegunungan yang sejuk dengan hangatnya seduhan kopi lokal bagi setiap pelintas di dataran tinggi Pidie.</p>
 `,
 			ENTitle:    "The Splendor of Tangse Waterfall along the Highland Mountain Route",
 			ENSlug:     "splendor-tangse-waterfall-highland-mountain-route",
@@ -167,7 +167,7 @@ func getBatch1() []EditorialArticle {
 		{
 			ContentID:    9,
 			ScheduleDate: time.Date(2026, 11, 28, 9, 0, 0, 0, wib).UTC(),
-			IDTitle:      "Pantai Ujong Pi Laweung: Lanskap Karst dan Deburan Ombak Selat Malaka",
+			IDTitle:      "Pantai Ujong Pi Laweung: Tebing Karst dan Deburan Ombak Selat Malaka",
 			IDSlug:       "pantai-ujong-pi-laweung-lanskap-karst-ombak",
 			IDSummary:    "Pantai pesisir berkarang eksotis di ujung barat Pidie dengan deretan perahu nelayan tradisional dan pemandangan laut lepas.",
 			IDSEOTitle:   "Pantai Ujong Pi Laweung: Eksotisme Karst & Bahari Pesisir Pidie",
@@ -176,12 +176,12 @@ func getBatch1() []EditorialArticle {
 <h2>Pertemuan Megah Tebing Karst Purba dan Samudra Lepas</h2>
 <p>Di ujung paling barat garis pantai Kabupaten Pidie, tepatnya di kawasan pesisir Gampong Laweung, Kecamatan Muara Tiga, terhampar bentang pesisir yang menghadirkan karakter visual dramatis: <strong>Pantai Ujong Pi</strong>. Berbeda secara kontras dengan pantai-pantai landai berpasir putih di kawasan timur Sumatra, Ujong Pi mempertemukan gugusan perbukitan karst purba Laweung secara langsung dengan hempasan gelombang biru Selat Malaka yang berbatasan dengan pintu gerbang Samudra Hindia.</p>
 
-<p>Ciri khas paling memukau dari Pantai Ujong Pi adalah dinding-dinding tebing karang kapur yang berdiri kokoh mencuat ke laut lepas. Batuan karst hitam keabuan dengan tekstur berongga dan ceruk-ceruk alami menjadi benteng pemecah ombak alami yang telah bertahan menghadapi abrasi air laut selama berabad-abad. Ketika deburan ombak besar menghantam formasi batu karang, tercipta semburan buih putih menjulang tinggi yang mengundang decak kagum para pecinta fotografi lanskap laut.</p>
+<p>Ciri khas Pantai Ujong Pi adalah dinding-dinding tebing karang kapur yang berdiri kokoh mencuat ke laut lepas. Batuan karst hitam keabuan dengan tekstur berongga dan ceruk alami menjadi pemecah ombak yang bertahan menghadapi abrasi laut selama berabad-abad. Ketika ombak besar menghantam batu karang, semburan buih putih menjulang tinggi dan menjadi objek favorit fotografer pantai.</p>
 
-<h2>Denyut Kehidupan Komunitas Nelayan Tradisional Laweung</h2>
-<p>Pantai Ujong Pi bukan sekadar atraksi visual batuan karang, melainkan ruang hidup dan pusat aktivitas maritim tradisional bagi masyarakat nelayan Laweung. Di teluk-teluk kecil yang terlindung dari gelombang ganas, bersandar puluhan perahu nelayan kayu bercadik (<em>boat nelayan</em>) dengan warna-warni cerah yang mencerminkan keceriaan budaya bahari masyarakat pesisir Aceh.</p>
+<h2>Kehidupan Komunitas Nelayan Tradisional Laweung</h2>
+<p>Pantai Ujong Pi menjadi ruang hidup sekaligus pusat aktivitas maritim tradisional bagi masyarakat nelayan Laweung. Di teluk-teluk kecil yang terlindung dari gelombang besar, bersandar puluhan perahu nelayan kayu bercadik (<em>boat nelayan</em>) dengan warna-warna cerah khas budaya bahari pesisir Aceh.</p>
 
-<p>Setiap pagi menjelang terbit fajar, pantai ini dipenuhi dinamika kehidupan lokal saat para nelayan tradisional mendaratkan hasil tangkapan semalam. Aneka hasil laut segar berkualitas premium—seperti ikan tongkol (<em>sure</em>), kakap merah, kerapu karang, tenggiri, hingga cumi-cumi—dibersihkan dan dipilah langsung di atas pasir pantai. Interaksi hangat antara nelayan, pedagang ikan (<em>muge eungkot</em>), dan warga lokal yang bertransaksi dengan timbangan gantung menghadirkan denyut kebudayaan pesisir yang otentik dan penuh kearifan.</p>
+<p>Setiap pagi menjelang terbit fajar, para nelayan tradisional mendaratkan hasil tangkapan semalam. Aneka hasil laut segar, seperti ikan tongkol (<em>sure</em>), kakap merah, kerapu karang, tenggiri, hingga cumi-cumi, dibersihkan dan dipilah langsung di atas pasir pantai. Interaksi antara nelayan, pedagang ikan (<em>muge eungkot</em>), dan warga lokal yang bertransaksi dengan timbangan gantung menampilkan kehidupan pesisir yang khas.</p>
 
 <h2>Panorama Siluet Senja dan Kuliner Hasil Laut Pesisir</h2>
 <p>Kala sore tiba dan matahari mulai condong ke ufuk barat, Pantai Ujong Pi bermetamorfosis menjadi salah satu titik pengamatan matahari terbenam (<em>sunset point</em>) paling memesona di pesisir utara Aceh. Sinar keemasan senja membias di permukaan air laut, menciptakan siluet megah pada tebing-tebing karang dan perahu-perahu layar nelayan yang bersiap melaut kembali mengarungi kegelapan malam.</p>
@@ -197,7 +197,7 @@ func getBatch1() []EditorialArticle {
   <li><strong>Dukungan Terhadap Nelayan Lokal:</strong> Membeli ikan segar langsung dari perahu nelayan setempat merupakan cara terbaik untuk menikmati komoditas laut kualitas terbaik sekaligus mendukung kemandirian ekonomi keluarga pesisir.</li>
 </ul>
 
-<p>Pantai Ujong Pi di Laweung membuktikan keanekaragaman lanskap pesisir Kabupaten Pidie—sebuah simfoni alam di mana kegagahan tebing karst purba dan ketangguhan insan maritim Aceh saling melengkapi dalam keabadian laut lepas.</p>
+<p>Pantai Ujong Pi di Laweung memperlihatkan keragaman pesisir Kabupaten Pidie, tempat tebing karst dan aktivitas pelaut tradisional Aceh bertemu langsung dengan laut lepas.</p>
 `,
 			ENTitle:    "Ujong Pi Beach Laweung: Rugged Karst Coastline on the Malacca Strait",
 			ENSlug:     "ujong-pi-beach-laweung-rugged-karst-coastline",
@@ -264,8 +264,8 @@ func getBatch1() []EditorialArticle {
 <p>Rute arung jeram di Krueng Geumpang umumnya dibagi menjadi dua etape utama: etape hulu untuk pengarungan profesional dan etape hilir yang ramah untuk petualangan rekreasi keluarga bersama pemandu bersertifikasi:</p>
 
 <ul>
-  <li><strong>Jeram Pintu Rimba (Grade IV):</strong> Titik awal pengarungan di mana aliran sungai menyempit di antara dua dinding granit terjal, menghasilkan saluran air berkecepatan tinggi dengan gelombang lidah air yang menguji kekompakan kayuhan tim.</li>
-  <li><strong>Jeram Batu Gajah (Grade III+):</strong> Formasi batu granit raksasa menyerupai kawanan gajah di tengah sungai yang menuntut manuver manuver manuver zig-zag yang presisi dari pemandu dayung (<em>river guide</em>).</li>
+  <li><strong>Jeram Pintu Rimba (Grade IV):</strong> Titik awal pengarungan saat aliran sungai menyempit di antara dua dinding granit terjal, menghasilkan saluran air berkecepatan tinggi dengan gelombang yang menguji kekompakan kayuhan tim.</li>
+  <li><strong>Jeram Batu Gajah (Grade III+):</strong> Formasi batu granit raksasa menyerupai kawanan gajah di tengah sungai yang menuntut manuver zig-zag presisi dari pemandu dayung (<em>river guide</em>).</li>
   <li><strong>Resting Pool Alue Meureubo:</strong> Kolam aliran tenang berdinding pasir putih di pertengahan rute, tempat peserta dapat beristirahat, menikmati hidangan kudapan tradisional, atau melompat dari tebing batu (<em>cliff jumping</em>) ke dalam air sungai yang sejuk.</li>
 </ul>
 
@@ -278,7 +278,7 @@ func getBatch1() []EditorialArticle {
   <li><strong>Komitmen Konservasi Sungai:</strong> Kegiatan arung jeram di Geumpang diintegrasikan dengan kampanye patroli kelestarian sungai bebas sampah dan penolakan aktivitas perburuan liar di sepanjang koridor hutan.</li>
 </ul>
 
-<p>Arung Jeram Krueng Geumpang membuktikan bahwa Kabupaten Pidie memiliki potensi pariwisata petualangan ekologis berkelas dunia—sebuah panggilan abadi bagi jiwa-jiwa penjelajah untuk menaklukkan derasnya arus sungai sembari menjaga kemurnian alam rimba Sumatra.</p>
+<p>Arung Jeram Krueng Geumpang menunjukkan bahwa Kabupaten Pidie memiliki wisata petualangan sungai yang dikelola bersama upaya menjaga kelestarian rimba Sumatra.</p>
 `,
 			ENTitle:    "Geumpang River Whitewater Rafting Adventure: Traversing Tropical Wilderness",
 			ENSlug:     "geumpang-river-whitewater-rafting-tropical-wilderness",
@@ -336,7 +336,7 @@ func getBatch1() []EditorialArticle {
 			IDSEODesc:    "Mengenal rahasia kelezatan Kue Adee Kembang Tanjong, penganan legendaris Pidie bertabur bawang goreng renyah. Sejarah, varian, dan filosofi rasa.",
 			IDBodyHTML: `
 <h2>Mahakarya Penganan Tradisional dari Pesisir Kembang Tanjong</h2>
-<p>Dalam lanskap khazanah gastronomi tradisional Provinsi Aceh, hanya sedikit penganan basah panggang yang memiliki reputasi selegendaris <strong>Kue Adee Kembang Tanjong</strong>. Lahir dan berakar kuat dari kebudayaan kuliner masyarakat pesisir timur Kabupaten Pidie di Kecamatan Kembang Tanjong, kue dengan tekstur padat lembut ini telah melintasi rentang generasi sebagai hidangan prestisius yang selalu hadir dalam perayaan adat, hari raya keagamaan, jamuan tamu kehormatan, hingga menjadi buah tangan paling dicari oleh para pelancong nusantara.</p>
+<p>Dalam khazanah kuliner tradisional Provinsi Aceh, sedikit penganan basah panggang yang seterkenal <strong>Kue Adee Kembang Tanjong</strong>. Berakar dari kebudayaan kuliner masyarakat pesisir timur Kabupaten Pidie di Kecamatan Kembang Tanjong, kue bertekstur padat lembut ini hadir lintas generasi dalam perayaan adat, hari raya keagamaan, jamuan tamu kehormatan, hingga menjadi buah tangan yang dicari pelancong.</p>
 
 <p>Nama "Adee" dalam kosakata bahasa Aceh merujuk pada penganan panggang berbahan dasar pati singkong atau tepung gandum yang diolah bersama santan kelapa murni dan gula tebu. Yang membedakan Kue Adee Kembang Tanjong dengan kue bingka atau kue basah dari daerah lain di Nusantara adalah keberanian perpaduan rasa yang diusungnya: sebuah harmoni cita rasa manis legit yang secara mengejutkan dipadukan dengan aksen gurih dari taburan bawang merah goreng renyah dan sentuhan aromatik biji adas manis di bagian permukaannya.</p>
 
@@ -351,17 +351,17 @@ func getBatch1() []EditorialArticle {
 <h2>Seni Pemanggangan Tradisional dengan Arang Kayu</h2>
 <p>Keunikan rasa dan aroma Kue Adee Kembang Tanjong tidak lepas dari metode pemanggangan tradisional yang masih dipertahankan oleh para perajin senior. Adonan adee tidak dipanggang menggunakan oven listrik modern, melainkan dimasak dalam cetakan loyang tembaga bundar di atas tungku berbahan bakar arang kayu keras.</p>
 
-<p>Teknik pemanggangan dilakukan dengan prinsip pemanasan ganda (<em>dual-heat baking</em>): loyang diletakkan di atas bara arang bawah dengan api kecil yang stabil, sementara bagian atas loyang ditutup dengan lempengan seng tebal yang ditimbuni bara arang panas menyala. Teknik ini memastikan bagian dalam kue matang secara merata dan tetap mempertahankan kelembapan alaminya (<em>moist</em>), sementara bagian permukaan atas kue mengalami karamelisasi sempurna—menghasilkan lapisan kerak tipis berwarna kuning keemasan yang harum.</p>
+<p>Teknik pemanggangan dilakukan dengan prinsip pemanasan ganda (<em>dual-heat baking</em>): loyang diletakkan di atas bara arang bawah dengan api kecil yang stabil, sementara bagian atas loyang ditutup lempengan seng tebal yang ditimbuni bara arang panas menyala. Teknik ini memastikan bagian dalam kue matang merata dan tetap lembap (<em>moist</em>), sementara permukaan atas kue mengalami karamelisasi sempurna sehingga membentuk kerak tipis kuning keemasan yang harum.</p>
 
 <p>Beberapa saat sebelum kue diangkat dari tungku pembakaran, perajin akan menaburkan irisan bawang merah lokal Pidie yang telah digoreng garing keemasan bersama sejumput biji adas manis. Panas sisa pemanggangan mengikat aroma bawang goreng dan adas ke dalam lapisan kerak manis kue, menghasilkan aroma khas yang semerbak dan langsung membangkitkan selera makan siapa pun yang berada di dekat dapur pembakaran.</p>
 
 <h2>Filosofi Kuliner dan Simbol Kehangatan Adat</h2>
-<p>Bagi masyarakat Pidie, Kue Adee bukan sekadar camilan pelepas lapar, melainkan simbol keramahan dan penghormatan sosial. Dalam tradisi perkawinan adat Aceh (<em>antar dara baro</em> dan <em>tueng linto baro</em>), kue adee berukuran besar dengan hiasan ornamen khas kerap dijadikan salah satu hantaran utama yang dibawa oleh pihak keluarga pengantin.</p>
+<p>Bagi masyarakat Pidie, Kue Adee adalah simbol keramahan dan penghormatan sosial. Dalam tradisi perkawinan adat Aceh (<em>antar dara baro</em> dan <em>tueng linto baro</em>), kue adee berukuran besar dengan hiasan ornamen khas kerap dijadikan salah satu hantaran utama yang dibawa oleh pihak keluarga pengantin.</p>
 
-<p>Keseimbangan antara rasa manis gula dan gurihnya bawang goreng melambangkan filosofi kehidupan masyarakat Pidie: bahwa manisnya kegembiraan dan gurihnya perjuangan hidup harus dijalani dengan keselarasan, ketulusan hati, dan rasa syukur yang mendalam kepada Sang Pencipta.</p>
+<p>Keseimbangan antara rasa manis gula dan gurihnya bawang goreng melambangkan filosofi kehidupan masyarakat Pidie: bahwa manisnya kegembiraan dan gurihnya perjuangan hidup harus dijalani dengan keselarasan, ketulusan hati, dan rasa syukur kepada Sang Pencipta.</p>
 
 <h2>Sentra Produksi dan Panduan Menikmati</h2>
-<p>Kini, deretan gerai dan dapur produksi Kue Adee dapat dengan mudah dijumpai di sepanjang jalur jalan Kembang Tanjong serta etalase oleh-oleh di kawasan Lueng Putu dan Kota Sigli. Kue Adee paling nikmat disantap dalam kondisi hangat yang baru keluar dari tungku panggangan, ditemani segelas teh tawar panas atau kopi hitam khas Pidie tanpa gula, di mana kepahitan kopi akan menyeimbangkan kelegitan rasa kue adee secara sempurna.</p>
+<p>Kini, deretan gerai dan dapur produksi Kue Adee dapat dijumpai di sepanjang jalan Kembang Tanjong serta etalase oleh-oleh di kawasan Lueng Putu dan Kota Sigli. Kue Adee paling nikmat disantap hangat saat baru keluar dari tungku panggangan, ditemani teh tawar panas atau kopi hitam khas Pidie tanpa gula yang menyeimbangkan rasa manis kue.</p>
 `,
 			ENTitle:    "Adee Cake of Kembang Tanjong: Sweet Spiced Heritage Confection of Pidie",
 			ENSlug:     "adee-cake-kembang-tanjong-sweet-spiced-confection",

@@ -11,7 +11,7 @@ func getCultureArticles() []NewArticle {
 			IDTitle:      "Tari Laweut Khas Pidie: Harmoni Shalawat, Syair Adat, dan Keanggunan Gerak Perempuan Aceh",
 			IDSlug:       "tari-laweut-khas-pidie-harmoni-shalawat-gerak-aceh",
 			IDSummary:    "Mengenal Tari Laweut sebagai seni pertunjukan tradisional khas Kabupaten Pidie yang memadukan lantunan shalawat, tepukan paha, dan gerak anggun tanpa iringan alat musik.",
-			IDSEOTitle:   "Tari Laweut Khas Pidie — Warisan Seni & Budaya Aceh",
+			IDSEOTitle:   "Tari Laweut Khas Pidie: Warisan Seni & Budaya Aceh",
 			IDSEODesc:    "Pelajari sejarah, makna filosofis, dan keunikan Tari Laweut dari Kabupaten Pidie, Aceh: tarian akapela shalawat penari perempuan yang memukau.",
 			IDBodyHTML: `<h2>Akar Sejarah dan Makna Kata Seulaweut</h2>
 <p>Kabupaten Pidie merupakan salah satu pusat peradaban seni pertunjukan tradisional di Provinsi Aceh yang menggabungkan nilai spiritualitas Islam dengan keluwesan gerak budaya. Salah satu warisan seni tari paling berharga yang berasal dari daerah ini adalah <strong>Tari Laweut</strong>. Kata <em>Laweut</em> berasal dari istilah bahasa Aceh <em>Seulaweut</em> atau shalawat kepada Nabi Muhammad SAW, yang menjadi napas utama dari keseluruhan syair dalam pertunjukan tari ini.</p>
@@ -30,10 +30,10 @@ func getCultureArticles() []NewArticle {
 <p>Dalam setiap pementasannya, para penari Tari Laweut tampil mengenakan busana tradisional Aceh yang sopan dan anggun, biasanya terdiri dari baju kurung lengan panjang, celana panjang khas Aceh (<em>siluweu</em>), kain songket yang dililitkan di pinggang, serta sanggul berhias bunga atau mahkota tradisional. Pemilihan warna cerah seperti kuning keemasan, merah marun, atau hijau melambangkan kemuliaan, keberanian, dan kesuburan Tanah Pidie.</p>
 <p>Setiap gerakan kepala, bahu, dan tangan dalam Tari Laweut memiliki aturan estetika yang ketat. Gerakan patah-patah yang tegas namun tetap luwes mencerminkan karakter perempuan Aceh yang lembut dalam tutur kata, namun teguh pendirian dalam menjaga kehormatan diri dan adat istiadat.</p>
 
-<h2>Pelestarian Tari Laweut di Era Modern</h2>
-<p>Hingga kini, Tari Laweut masih aktif dipelajari dan dipentaskan oleh sanggar-sanggar seni di Kabupaten Pidie maupun dalam berbagai festival budaya tingkat provinsi dan nasional. Kehadirannya dalam acara penyambutan tamu kehormatan, peringatan hari besar Islam, serta perhelatan seni budaya membuktikan bahwa tradisi shalawat berbalut gerak tari ini tetap relevan dan dicintai oleh generasi muda Pidie.</p>
+<h2>Pelestarian Tari Laweut Masa Kini</h2>
+<p>Hingga kini, Tari Laweut masih aktif dipelajari dan dipentaskan oleh sanggar-sanggar seni di Kabupaten Pidie maupun dalam berbagai festival budaya tingkat provinsi dan nasional. Kehadirannya dalam acara penyambutan tamu kehormatan, peringatan hari besar Islam, serta perhelatan seni budaya menunjukkan bahwa tradisi shalawat berbalut gerak tari ini tetap dicintai oleh generasi muda Pidie.</p>
 
-<h2>Di Mana Wisatawan Dapat Menyaksikan Tari Laweut?</h2>
+<h2>Lokasi Menyaksikan Tari Laweut</h2>
 <p>Wisatawan yang berkunjung ke Kabupaten Pidie dapat menyaksikan pementasan Tari Laweut pada perayaan Pekan Kebudayaan Aceh, festival seni daerah di Kota Sigli, maupun acara adat penyambutan resmi. Sanggar-sanggar tari di berbagai kecamatan juga terus membina penari remaja sehingga regenerasi seniman tradisional tetap terjaga dengan baik.</p>`,
 			ENTitle:    "Tari Laweut of Pidie: Harmony of Salawat, Poetic Chant, and Acehnese Grace",
 			ENSlug:     "tari-laweut-pidie-salawat-traditional-dance-aceh",
@@ -73,10 +73,10 @@ func getCultureArticles() []NewArticle {
 			IDTitle:      "Tari Meugroeb Warisan Kerajaan Pedir: Tarian Perang yang Menjadi Simbol Silaturahmi",
 			IDSlug:       "tari-meugroeb-warisan-kerajaan-pedir-simbol-silaturahmi",
 			IDSummary:    "Menelusuri sejarah Tari Meugroeb yang lahir pada era Kerajaan Pedir sebagai tarian penyemangat perjuangan dan kini lestari sebagai tradisi silaturahmi Idul Fitri di Pidie.",
-			IDSEOTitle:   "Tari Meugroeb Kerajaan Pedir — Sejarah & Budaya Pidie",
+			IDSEOTitle:   "Tari Meugroeb Kerajaan Pedir: Sejarah & Budaya Pidie",
 			IDSEODesc:    "Kisah Tari Meugroeb warisan Kerajaan Pedir di Kabupaten Pidie: hentakan kaki enerjik, peran dua syeikh pemandu syair, dan tradisi hari raya.",
 			IDBodyHTML: `<h2>Warisan Sejarah dari Kejayaan Kerajaan Pedir</h2>
-<p>Jauh sebelum berdirinya era modern, wilayah Kabupaten Pidie pernah menjadi pusat pemerintahan maritim yang disegani di pesisir utara Sumatra dengan nama <strong>Kerajaan Pedir</strong>. Dari rahim peradaban masa lampau itulah lahir berbagai bentuk kesenian rakyat yang mencerminkan ketangguhan jiwa masyarakatnya, salah satunya adalah <strong>Tari Meugroeb</strong>. Tarian tradisional ini menjadi bukti hidup bagaimana seni gerak digunakan untuk membangun solidaritas dan semangat kolektif masyarakat Pidie.</p>
+<p>Jauh sebelum masa kini, wilayah Kabupaten Pidie pernah menjadi pusat pemerintahan maritim yang disegani di pesisir utara Sumatra dengan nama <strong>Kerajaan Pedir</strong>. Dari peradaban masa lampau itulah lahir berbagai bentuk kesenian rakyat yang mencerminkan ketangguhan jiwa masyarakatnya, salah satunya <strong>Tari Meugroeb</strong>. Tarian tradisional ini memperlihatkan bagaimana seni gerak digunakan untuk membangun solidaritas dan semangat kolektif masyarakat Pidie.</p>
 <p>Dalam catatan tradisi lisan di Pidie, Tari Meugroeb pada awalnya berfungsi sebagai tarian penyemangat atau tarian perang sebelum pasukan maupun masyarakat menghadapi ancaman kolonialisme. Nama <em>Meugroeb</em> sendiri merujuk pada suara hentakan kaki dan gerakan serempak yang menggetarkan tanah, menggambarkan kekompakan barisan dan kesiapsiagaan mental para pemuda Tanah Pedir dalam menjaga kedaulatan negeri.</p>
 
 <h2>Struktur Pertunjukan dan Peran Dua Orang Syeikh</h2>
@@ -84,14 +84,14 @@ func getCultureArticles() []NewArticle {
 <p>Kedua syeikh bertugas melantunkan syair-syair berbahasa Aceh secara bergantian dengan intonasi tinggi yang membangkitkan semangat. Bait syair tersebut berisi kisah kepahlawanan, ajakan mempererat persatuan gampong, serta pesan keagamaan. Para penari merespons syair sang syeikh dengan tepukan tangan, tepukan dada, dan hentakan kaki yang bertenaga sehingga menciptakan suasana panggung yang sangat hidup, gagah, dan penuh wibawa.</p>
 
 <h2>Transformasi Menjadi Media Silaturahmi Antargampong</h2>
-<p>Seiring berjalannya waktu dan berakhirnya masa peperangan, fungsi Tari Meugroeb mengalami pergeseran makna yang sangat indah. Dari tarian penyemangat di medan juang, kesenian ini bertransformasi menjadi media perayaan hari besar Islam, terutama saat menyambut dan merayakan Hari Raya Idul Fitri maupun Idul Adha di gampong-gampong Kabupaten Pidie.</p>
-<p>Dalam tradisi perayaan tersebut, kelompok penari dari satu gampong kerap diundang atau saling bertandang ke gampong tetangga untuk menampilkan Tari Meugroeb di halaman meunasah. Pertunjukan ini bukan untuk memicu persaingan, melainkan sebagai wujud kegembiraan bersama dan penguat tali silaturahmi antarwarga setelah sebulan penuh menjalankan ibadah puasa Ramadan.</p>
+<p>Setelah masa peperangan berakhir, fungsi Tari Meugroeb mengalami pergeseran makna. Dari tarian penyemangat di medan juang, kesenian ini berkembang menjadi media perayaan hari besar Islam, terutama saat menyambut Hari Raya Idul Fitri maupun Idul Adha di gampong-gampong Kabupaten Pidie.</p>
+<p>Dalam tradisi perayaan tersebut, kelompok penari dari satu gampong kerap diundang atau saling bertandang ke gampong tetangga untuk menampilkan Tari Meugroeb di halaman meunasah. Pertunjukan ini digelar sebagai wujud kegembiraan bersama dan penguat tali silaturahmi antarwarga setelah sebulan penuh menjalankan ibadah puasa Ramadan.</p>
 
 <h2>Menjaga Eksistensi Seni Klasik Tanah Pedir</h2>
-<p>Meskipun gempuran hiburan digital semakin kuat, Tari Meugroeb tetap memiliki tempat khusus di hati masyarakat adat Pidie. Upaya dokumentasi, pelatihan bagi generasi muda di meunasah, serta pementasan pada acara kebudayaan daerah menjadi langkah penting agar warisan heroik dari Kerajaan Pedir ini tidak pernah padam ditelan zaman dan terus menginspirasi rasa persaudaraan warga Aceh.</p>
+<p>Meskipun hiburan digital semakin marak, Tari Meugroeb tetap memiliki tempat khusus di hati masyarakat adat Pidie. Upaya dokumentasi, pelatihan bagi generasi muda di meunasah, serta pementasan pada acara kebudayaan daerah menjadi langkah penting agar warisan dari Kerajaan Pedir ini terus menginspirasi rasa persaudaraan warga Aceh.</p>
 
 <h2>Nilai Edukasi dan Kebersamaan bagi Generasi Muda Pidie</h2>
-<p>Lebih dari sekadar tontonan, latihan Tari Meugroeb di gampong mengajarkan disiplin, kekompakan tim, dan kecintaan terhadap bahasa serta sastra Aceh kepada para pemuda. Setiap syair yang dihafalkan menjadi sarana pewarisan sejarah Kerajaan Pedir secara lisan agar anak-anak muda Pidie mengenal jati diri leluhurnya dengan penuh kebanggaan. Kehadiran tarian ini di berbagai perayaan masyarakat juga memperlihatkan bagaimana seni klasik Aceh mampu menjembatani generasi tua dan muda dalam suasana penuh kehangatan dan kebersamaan sosial. Melalui pementasan rutin pada festival budaya maupun hari besar Islam, Tari Meugroeb terus memancarkan semangat ketangguhan dan persaudaraan masyarakat Kabupaten Pidie kepada wisatawan yang datang berkunjung dari berbagai daerah.</p>`,
+<p>Latihan Tari Meugroeb di gampong mengajarkan disiplin, kekompakan tim, dan kecintaan terhadap bahasa serta sastra Aceh kepada para pemuda. Setiap syair yang dihafalkan menjadi sarana pewarisan sejarah Kerajaan Pedir secara lisan agar anak-anak muda Pidie mengenal jati diri leluhurnya. Kehadiran tarian ini di berbagai perayaan masyarakat juga menjembatani generasi tua dan muda dalam suasana penuh kebersamaan sosial.</p>`,
 			ENTitle:    "Tari Meugroeb of the Pedir Kingdom: From Wartime Spirit to Festive Brotherhood",
 			ENSlug:     "tari-meugroeb-pedir-kingdom-heritage-dance-pidie",
 			ENSummary:  "Uncover the story of Tari Meugroeb, an energetic traditional male dance born in the ancient Pedir Kingdom that evolved into an Eid al-Fitr fellowship tradition in Pidie.",
@@ -126,11 +126,11 @@ func getCultureArticles() []NewArticle {
 			IDTitle:      "Tradisi Meugoe Masyarakat Pidie: Kearifan Lokal Turun Sawah dan Penamaan Lahan Bersejarah",
 			IDSlug:       "tradisi-meugoe-masyarakat-pidie-kearifan-turun-sawah",
 			IDSummary:    "Mengulas tradisi Meugoe (turun sawah) di Kabupaten Pidie: mulai dari tahapan turun langai, reundam bijeh, seumula, hingga keunikan penamaan petak sawah bernuansa sejarah.",
-			IDSEOTitle:   "Tradisi Meugoe Masyarakat Pidie — Adat Agraris Tanah Pedir",
+			IDSEOTitle:   "Tradisi Meugoe Masyarakat Pidie: Adat Agraris Tanah Pedir",
 			IDSEODesc:    "Mengenal tradisi Meugoe atau turun sawah di Kabupaten Pidie, Aceh: tahapan bertani tradisional, peran Keujruen Blang, dan filosofi gotong royong.",
 			IDBodyHTML: `<h2>Pidie sebagai Lumbung Padi dan Peradaban Agraris Aceh</h2>
-<p>Selain terkenal dengan tradisi merantau dan perniagaannya, Kabupaten Pidie sejak berabad-abad lalu merupakan salah satu lumbung pangan terpenting di Aceh. Hamparan sawah luas yang membentang dari kaki Pegunungan Bukit Barisan hingga mendekati kawasan pesisir tidak hanya menjadi penopang ekonomi, tetapi juga melahirkan sistem sosial dan budaya yang sangat teratur. Aktivitas bercocok tanam padi tersebut dikenal dengan istilah <strong>Meugoe</strong> atau tradisi turun ke sawah.</p>
-<p>Bagi masyarakat Pidie, <em>Meugoe</em> bukanlah sekadar pekerjaan teknis pertanian biasa. Ia adalah sebuah institusi kultural yang mengatur hubungan antara manusia, alam, air irigasi, serta kearifan adat yang dipandu oleh lembaga adat persawahan tradisional bernama <em>Keujruen Blang</em>.</p>
+<p>Selain terkenal dengan tradisi merantau dan perniagaannya, Kabupaten Pidie sejak berabad-abad lalu merupakan salah satu lumbung pangan terpenting di Aceh. Hamparan sawah luas yang membentang dari kaki Pegunungan Bukit Barisan hingga mendekati kawasan pesisir menopang ekonomi sekaligus melahirkan sistem sosial dan budaya yang teratur. Aktivitas bercocok tanam padi tersebut dikenal dengan istilah <strong>Meugoe</strong> atau tradisi turun ke sawah.</p>
+<p>Bagi masyarakat Pidie, <em>Meugoe</em> adalah institusi kultural yang mengatur hubungan antara manusia, alam, air irigasi, serta kearifan adat yang dipandu oleh lembaga adat persawahan tradisional bernama <em>Keujruen Blang</em>.</p>
 
 <h2>Tahapan Sakral dalam Rangkaian Tradisi Meugoe</h2>
 <p>Pelaksanaan <em>Meugoe</em> di Kabupaten Pidie mengikuti siklus musim dan musyawarah gampong agar seluruh petani turun ke sawah secara serentak. Keserempakan ini sangat penting untuk mengendalikan hama secara alami serta mengatur pembagian air irigasi secara adil. Rangkaian tahapannya diawali dengan musyawarah penetapan jadwal dan kenduri doa keselamatan di area persawahan (<em>khanduri blang</em>).</p>
@@ -143,13 +143,13 @@ func getCultureArticles() []NewArticle {
 
 <h2>Keunikan Penamaan Petak Sawah Berunsur Sejarah</h2>
 <p>Salah satu kekhasan budaya agraris di Kabupaten Pidie yang jarang diketahui masyarakat luar adalah kebiasaan memberi nama unik pada setiap hamparan atau petak persawahan (<em>blang</em>). Nama-nama seperti <em>Blang Rapai</em> atau <em>Blang Lhok Mata Ie</em> sering kali berkaitan erat dengan peristiwa sejarah gampong, ciri geografis sumber air, maupun cerita leluhur di kawasan tersebut.</p>
-<p>Penamaan ini berfungsi bukan hanya sebagai penanda batas wilayah adat dan navigasi antarpetani, tetapi juga sebagai arsip ingatan kolektif warga Pidie mengenai asal-usul tanah yang mereka garap secara turun-temurun.</p>
+<p>Penamaan ini berfungsi sebagai penanda batas wilayah adat dan navigasi antarpetani, sekaligus menjadi arsip ingatan kolektif warga Pidie mengenai asal-usul tanah yang mereka garap secara turun-temurun.</p>
 
 <h2>Harmoni Nilai Islam, Adat, dan Ketahanan Pangan</h2>
-<p>Tradisi <em>Meugoe</em> mencerminkan pepatah luhur Aceh, <em>"Adat bak Puta Poe Teureupat, Hukum bak Syara'"</em>, di mana kerja keras mencari rezeki selalu dibingkai oleh doa, keadilan sosial, dan kepedulian terhadap lingkungan. Meskipun alat pertanian modern seperti traktor kini banyak digunakan, semangat gotong royong, musyawarah air bersama <em>Keujruen Blang</em>, serta syukuran panen tetap menjadi jiwa utama pertanian di Kabupaten Pidie.</p>
+<p>Tradisi <em>Meugoe</em> mencerminkan pepatah luhur Aceh, <em>"Adat bak Puta Poe Teureupat, Hukum bak Syara'"</em>, yang membingkai kerja keras mencari rezeki dengan doa, keadilan sosial, dan kepedulian terhadap lingkungan. Meskipun alat pertanian modern seperti traktor kini banyak digunakan, semangat gotong royong, musyawarah air bersama <em>Keujruen Blang</em>, serta syukuran panen tetap menjadi jiwa utama pertanian di Kabupaten Pidie.</p>
 
-<h2>Pesona Lanskap Sawah Meugoe bagi Wisatawan Budaya</h2>
-<p>Bagi wisatawan yang melintasi pedesaan Pidie seperti kawasan Mila, Sakti, hingga Tangse pada musim tanam dan menjelang panen, pemandangan hamparan sawah hijau dan aktivitas petani yang guyub menyajikan panorama budaya agraris yang memikat sekaligus menenangkan. Interaksi hangat bersama petani lokal serta kunjungan ke pasar tradisional hasil bumi di sekitar persawahan juga memberikan pemahaman langsung mengenai betapa eratnya hubungan masyarakat Pidie dengan tanah kelahirannya. Tak jarang, setelah musim panen tiba, gampong-gampong menyelenggarakan kenduri syukuran bersama sebagai wujud rasa terima kasih atas berkah alam dan kerja keras seluruh warga, mempererat silaturahmi antartetangga sekaligus melestarikan kearifan agraris Tanah Pedir agar terus hidup sepanjang masa bagi seluruh generasi penerus di Kabupaten Pidie.</p>`,
+<h2>Pemandangan Sawah Meugoe bagi Wisatawan Budaya</h2>
+<p>Bagi wisatawan yang melintasi pedesaan Pidie seperti kawasan Mila, Sakti, hingga Tangse pada musim tanam dan menjelang panen, hamparan sawah hijau dan aktivitas petani yang guyub menyajikan panorama budaya agraris yang menenangkan. Setelah musim panen tiba, gampong-gampong menyelenggarakan kenduri syukuran bersama sebagai wujud terima kasih atas hasil bumi sekaligus mempererat silaturahmi antartetangga di Tanah Pedir.</p>`,
 			ENTitle:    "Meugoe Tradition in Pidie: Ancestral Rice-Farming Wisdom and Historic Field Names",
 			ENSlug:     "meugoe-tradition-pidie-ancestral-rice-farming-wisdom",
 			ENSummary:  "Explore Pidie Regency's Meugoe rice-farming tradition—covering Turun Langai, Reundam Bijeh, Seumula, the role of Keujruen Blang, and historically named paddy fields.",
@@ -188,7 +188,7 @@ func getCultureArticles() []NewArticle {
 			IDTitle:      "Adat Peusijuek dan Peutron Aneuk di Pidie: Wujud Syukur dan Doa Keselamatan dalam Budaya Aceh",
 			IDSlug:       "adat-peusijuek-peutron-aneuk-pidie-budaya-aceh",
 			IDSummary:    "Memahami makna mendalam upacara adat Peusijuek (tepung tawar) dan Peutron Aneuk (turun tanah bayi) yang dijaga turun-temurun oleh masyarakat Kabupaten Pidie.",
-			IDSEOTitle:   "Adat Peusijuek & Peutron Aneuk di Pidie — Budaya Aceh",
+			IDSEOTitle:   "Adat Peusijuek & Peutron Aneuk di Pidie: Budaya Aceh",
 			IDSEODesc:    "Panduan memahami tradisi Peusijuek dan Peutron Aneuk di Kabupaten Pidie, Aceh: simbolisme dedaunan, tata cara islami, dan nilai kebersamaan keluarga.",
 			IDBodyHTML: `<h2>Simbol Keharmonisan Adat dan Syariat di Tanah Pidie</h2>
 <p>Dalam kehidupan masyarakat Kabupaten Pidie, setiap fase penting perjalanan hidup manusia senantiasa disambut dengan rasa syukur dan doa bersama. Dua upacara adat yang paling mengakar kuat dan terus dilaksanakan lintas generasi adalah <strong>Peusijuek</strong> (tepung tawar) dan <strong>Peutron Aneuk</strong> (upacara turun tanah bagi bayi). Kedua tradisi ini mencerminkan betapa eratnya perpaduan antara nilai adat Aceh dengan ajaran Islam yang penuh kedamaian.</p>
@@ -248,26 +248,26 @@ func getCultureArticles() []NewArticle {
 			ScheduleDate: time.Date(2026, 12, 25, 1, 0, 0, 0, time.UTC), // 2026-12-25 08:00 WIB
 			IDTitle:      "Tradisi Pumeukleh di Tangse: Kearifan Adat Pidie dalam Membangun Kemandirian Keluarga Baru",
 			IDSlug:       "tradisi-pumeukleh-tangse-kemandirian-keluarga-pidie",
-			IDSummary:    "Mengenal tradisi Pumeukleh yang unik di Kecamatan Tangse, Kabupaten Pidie—proses adat pendampingan pasangan pengantin baru sebelum memulai kehidupan rumah tangga mandiri.",
-			IDSEOTitle:   "Tradisi Pumeukleh di Tangse — Kearifan Adat Kabupaten Pidie",
+			IDSummary:    "Mengenal tradisi Pumeukleh yang unik di Kecamatan Tangse, Kabupaten Pidie, proses adat pendampingan pasangan pengantin baru sebelum memulai kehidupan rumah tangga mandiri.",
+			IDSEOTitle:   "Tradisi Pumeukleh di Tangse: Kearifan Adat Kabupaten Pidie",
 			IDSEODesc:    "Pelajari keunikan tradisi Pumeukleh di Kecamatan Tangse, Kabupaten Pidie: cara adat mendidik kemandirian finansial dan sosial pasangan pengantin baru.",
 			IDBodyHTML: `<h2>Keunikan Adat Pernikahan di Dataran Tinggi Tangse</h2>
-<p>Setiap wilayah di Kabupaten Pidie memiliki kekayaan adat istiadat lokal yang tumbuh dari pengalaman sosial masyarakatnya. Di kawasan dataran tinggi Kecamatan Tangse, terdapat sebuah tradisi pasca-pernikahan yang sangat unik dan sarat nilai pendidikan keluarga, yakni <strong>Tradisi Pumeukleh</strong>. Dalam bahasa Aceh, <em>pumeukleh</em> berarti memisahkan atau memandirikan.</p>
-<p>Tradisi ini menunjukkan bahwa pernikahan dalam pandangan masyarakat adat Tangse bukan sekadar seremoni akad dan pesta walimah, melainkan proses transisi jangka panjang untuk memastikan pasangan muda benar-benar siap membangun rumah tangga yang kokoh secara emosional maupun ekonomi sebelum berdiri sendiri.</p>
+<p>Setiap wilayah di Kabupaten Pidie memiliki kekayaan adat istiadat lokal yang tumbuh dari pengalaman sosial masyarakatnya. Di kawasan dataran tinggi Kecamatan Tangse, terdapat sebuah tradisi pasca-pernikahan yang sarat nilai pendidikan keluarga, yakni <strong>Tradisi Pumeukleh</strong>. Dalam bahasa Aceh, <em>pumeukleh</em> berarti memisahkan atau memandirikan.</p>
+<p>Tradisi ini menunjukkan bahwa pernikahan dalam pandangan masyarakat adat Tangse adalah proses transisi jangka panjang untuk memastikan pasangan muda benar-benar siap membangun rumah tangga yang kokoh secara emosional maupun ekonomi sebelum berdiri sendiri.</p>
 
 <h2>Masa Pendampingan di Rumah Keluarga Istri</h2>
 <p>Dalam praktik adat <em>Pumeukleh</em> di Tangse, pasangan pengantin baru tidak langsung dilepas untuk hidup terpisah segera setelah hari pernikahan. Sang suami dan istri pada tahap awal akan tinggal bersama di lingkungan keluarga pihak istri selama kurun waktu tertentu yang disepakati bersama, umumnya sekitar satu hingga dua tahun atau sampai mereka dikaruniai anak pertama.</p>
 <p>Selama masa tinggal bersama ini, pasangan muda mendapatkan bimbingan langsung dari orang tua dan mertua mengenai tata cara mengelola keuangan rumah tangga, menggarap kebun kopi atau sawah, serta membiasakan diri beradaptasi dengan tanggung jawab sosial sebagai anggota keluarga dewasa di gampong. Dengan cara ini, pasangan muda tidak merasa canggung atau terbebani sendirian pada tahun-tahun pertama pernikahan.</p>
 
 <h2>Upacara Pumeukleh: Bekal Harta dan Kemandirian</h2>
-<p>Apabila pasangan tersebut dinilai telah matang, memiliki penghasilan atau keterampilan hidup yang cukup, serta siap berdiri di atas kaki sendiri, kedua belah pihak keluarga dan perangkat adat gampong akan melaksanakan upacara <strong>Pumeukleh</strong>. Pada momen ini, pihak orang tua secara resmi menyerahkan bagian harta bekal atau modal awal—seperti sebidang lahan kebun, hasil panen, peralatan dapur dan rumah tangga, maupun rumah tempat tinggal baru—agar pasangan tersebut hidup mandiri secara finansial dan terpisah dapurnya.</p>
+<p>Apabila pasangan tersebut dinilai telah matang, memiliki penghasilan atau keterampilan hidup yang cukup, serta siap berdiri di atas kaki sendiri, kedua belah pihak keluarga dan perangkat adat gampong akan melaksanakan upacara <strong>Pumeukleh</strong>. Pada momen ini, pihak orang tua secara resmi menyerahkan bagian harta bekal atau modal awal (seperti sebidang lahan kebun, hasil panen, peralatan dapur dan rumah tangga, maupun rumah tempat tinggal baru) agar pasangan tersebut hidup mandiri secara finansial dan terpisah dapurnya.</p>
 <p>Penyerahan bekal ini disaksikan oleh tokoh adat dan keluarga sebagai bentuk transparansi, keadilan antarsaudara, sekaligus doa restu agar keluarga baru tersebut mampu berkembang tanpa membebani orang tua di kemudian hari.</p>
 
 <h2>Relevansi Nilai Pumeukleh bagi Generasi Kini</h2>
-<p>Nilai filosofis di balik tradisi <em>Pumeukleh</em> di Kecamatan Tangse sangat relevan dengan tantangan keluarga modern. Pendampingan terstruktur di awal pernikahan terbukti membantu menekan risiko konflik rumah tangga muda akibat ketidaksiapan ekonomi dan mental. Tradisi ini menjadi bukti nyata tingginya kebijaksanaan sosial masyarakat pedalaman Kabupaten Pidie dalam menjaga keutuhan, keharmonisan, dan kesejahteraan keluarga lintas generasi.</p>
+<p>Nilai filosofis di balik tradisi <em>Pumeukleh</em> di Kecamatan Tangse relevan dengan tantangan keluarga masa kini. Pendampingan terstruktur di awal pernikahan terbukti membantu menekan risiko konflik rumah tangga muda akibat ketidaksiapan ekonomi dan mental. Tradisi ini memperlihatkan kearifan sosial masyarakat pedalaman Kabupaten Pidie dalam menjaga keutuhan, keharmonisan, dan kesejahteraan keluarga lintas generasi.</p>
 
 <h2>Peran Tokoh Adat Gampong dalam Prosesi Pumeukleh</h2>
-<p>Keterlibatan <em>keuchik</em> (kepala desa), <em>teungku</em>, dan sesepuh keluarga dalam menyaksikan upacara Pumeukleh memberikan legitimasi sosial yang kuat. Hal ini memastikan setiap kesepakatan berjalan adil serta mempererat hubungan kekerabatan antara dua keluarga besar di Tangse. Dengan bekal pengalaman hidup dan modal awal yang matang, pasangan muda di Tangse diharapkan mampu membangun keluarga yang mandiri, produktif, dan berkontribusi positif bagi kehidupan masyarakat gampong di sekitarnya. Bagi peneliti budaya maupun wisatawan yang tertarik mempelajari sistem kekeluargaan Aceh, tradisi Pumeukleh menjadi contoh nyata betapa matangnya kearifan lokal Kabupaten Pidie dalam menjaga ketahanan keluarga serta keharmonisan sosial masyarakat pegunungan Tangse dari generasi ke generasi secara berkelanjutan dan harmonis di tengah perubahan zaman modern saat ini serta perkembangan kehidupan masyarakat Aceh yang semakin dinamis di era modern.</p>`,
+<p>Keterlibatan <em>keuchik</em> (kepala desa), <em>teungku</em>, dan sesepuh keluarga dalam menyaksikan upacara Pumeukleh memberikan legitimasi sosial yang kuat. Hal ini memastikan setiap kesepakatan berjalan adil serta mempererat hubungan kekerabatan antara dua keluarga besar di Tangse. Dengan bekal pengalaman hidup dan modal awal yang matang, pasangan muda di Tangse diharapkan mampu membangun keluarga yang mandiri dan produktif.</p>`,
 			ENTitle:    "Pumeukleh Tradition in Tangse: Pidie's Customary Path to Newlywed Independence",
 			ENSlug:     "pumeukleh-tradition-tangse-newlywed-independence-pidie",
 			ENSummary:  "Learn about the unique Pumeukleh post-marriage custom in Tangse District, Pidie Regency—a thoughtful traditional mentorship guiding newlyweds toward financial independence.",

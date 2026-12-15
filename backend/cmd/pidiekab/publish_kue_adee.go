@@ -131,7 +131,7 @@ func publishKueAdeeStory(ctx context.Context, dbPool *pgxpool.Pool, adminID int6
     <figcaption>Kue Adee tradisional khas Kabupaten Pidie yang baru matang dari panggangan: berkulit keemasan karamel, bertekstur lembut lumer di dalam, dan beraroma harum taburan bawang merah goreng. (Foto Dok. Editorial pidiekab.web.id)</figcaption>
 </figure>
 
-<p class="editorial-lead">Bagi siapa pun yang menempuh perjalanan darat menyusuri pesisir timur Aceh, melintasi batas Kabupaten Pidie selalu ditandai oleh pemandangan yang memikat indra: deretan kedai panggangan tradisional dengan kepulan aroma manis santan kelapa, karamel gula tebu, dan wangi gurih bawang merah goreng yang menyeruak ke udara. Inilah aroma Kue Adee—kudapan basah legendaris yang menduduki takhta tertinggi dalam peta gastronomi manis Negeri Po Teumeureuhom.</p>
+<p class="editorial-lead">Bagi pelintas perjalanan darat di pesisir timur Aceh, memasuki Kabupaten Pidie sering ditandai deretan kedai panggangan tradisional dengan kepulan aroma manis santan kelapa, karamel gula tebu, dan wangi gurih bawang merah goreng. Inilah aroma Kue Adee, kudapan basah legendaris dalam khazanah kuliner manis Negeri Po Teumeureuhom.</p>
 
 <p>Kue Adee (kerap disebut pula sebagai <em>Bingka Adee</em>) adalah simbol kehangatan dan kehalusan budi pekerti masyarakat Pidie. Berbeda dengan kue bingka pada umumnya di kepulauan Nusantara, Adee memiliki identitas rasa yang sangat kontras namun bersatu dalam harmoni sempurna: rasa manis pekat yang legit, kelembutan santan murni yang lumer seketika di rongga mulut, serta sentuhan gurih renyah dari taburan bawang goreng di atas kerak panggangan keemasannya.</p>
 
@@ -158,7 +158,7 @@ Kelapa yang digunakan wajib kelapa tua yang telah matang sempurna di pohon. Kela
 Sebagian besar pembuat kue adee tradisional lebih memilih telur bebek daripada telur ayam. Kuning telur bebek yang berwarna jingga kemerahan memberikan kekayaan rasa lemak gurih, kelembutan tekstur yang tahan lama, serta rona kuning keemasan yang berkilau alami tanpa bantuan pewarna sintetis.</p>
 
 <p><strong>3. Metode Pemanggangan Bara Arang Atas-Bawah</strong><br>
-Kue adee dimasak di atas loyang bundar aluminium atau seng tebal berdiameter 20 hingga 25 sentimeter. Kunci keemasan kuenya terletak pada teknik pemanggangan tradisional: loyang diletakkan di atas tungku bara arang kayu atau batok kelapa dengan api sedang, sementara di bagian atasnya ditutup lempeng seng yang ditimbuni arang membara menyala. Pemanasan ganda dari atas dan bawah ini memastikan bagian tengah kue matang merata dan lembap, sementara permukaannya mengalami karamelisasi sempurna—menghasilkan kerak tipis kecokelatan yang harum menggiurkan.</p>
+Kue adee dimasak di atas loyang bundar aluminium atau seng tebal berdiameter 20 hingga 25 sentimeter. Kunci keemasan kuenya terletak pada teknik pemanggangan tradisional: loyang diletakkan di atas tungku bara arang kayu atau batok kelapa dengan api sedang, sementara di bagian atasnya ditutup lempeng seng yang ditimbuni arang membara. Pemanasan ganda dari atas dan bawah ini memastikan bagian tengah kue matang merata dan lembap, sementara permukaannya mengalami karamelisasi sempurna sehingga menghasilkan kerak tipis kecokelatan yang harum.</p>
 
 <h2 class="editorial-chapter-title">IV. Sentuhan Magis Bawang Goreng: Misteri Manis-Gurih yang Memikat</h2>
 <p>Salah satu ciri paling unik yang membedakan Kue Adee Pidie dengan penganan manis lainnya di Nusantara adalah taburan irisan bawang merah goreng (<em>bawang mirah teugoreng</em>) dan sedikit biji jintan manis di atas permukaannya sesaat sebelum proses pemanggangan selesai.</p>
@@ -166,7 +166,7 @@ Kue adee dimasak di atas loyang bundar aluminium atau seng tebal berdiameter 20 
 <p>Bagi penikmat kuliner dari luar daerah yang baru pertama kali melihatnya, kombinasi bawang goreng di atas kue manis mungkin terasa tak lazim. Namun begitu mencicipinya, keajaiban gastronomi Aceh langsung terbukti: gurihnya minyak bawang dan aroma wangi rempah panggang bertindak sebagai penyeimbang sempurna (<em>umami counter-balance</em>) terhadap manis pekatnya adonan santan. Bawang goreng mencegah rasa enek (<em>jelak</em>), mengundang siapa pun untuk terus memotong dan menikmatinya hingga irisan terakhir.</p>
 
 <h2 class="editorial-chapter-title">V. Nilai Adat &amp; Tradisi: Pengikat Silaturahmi dan Hantaran Pengantin</h2>
-<p>Dalam tata kehidupan masyarakat Pidie, Kue Adee tidak sekadar bernilai ekonomi, melainkan sarat makna sosial dan adat yang luhur:</p>
+<p>Dalam tata kehidupan masyarakat Pidie, Kue Adee memiliki nilai ekonomi sekaligus makna sosial dan adat yang luhur:</p>
 
 <ul>
     <li><strong>Hantaran Pengantin (<em>Dalung Ranup &amp; Hantaran Linto/Dara Baro</em>)</strong>: Dalam prosesi pernikahan adat Aceh, kue adee merupakan hidangan wajib yang disusun rapi dalam talam tembaga bertutup kain beludru sulam benang emas (<em>dalung meukasab</em>). Manis dan legitnya kue adee melambangkan doa dan harapan agar kehidupan rumah tangga pasangan baru senantiasa harmonis, manis, dan rekat tak terpisahkan.</li>
@@ -180,7 +180,7 @@ Kue adee dimasak di atas loyang bundar aluminium atau seng tebal berdiameter 20 
 <p>Pahit pekat dan aroma sangrai kopi robusta lokal membasuh manis legitnya santan karamel adee, menciptakan pengalaman sensori yang kaya rasa dan menenangkan jiwa di sore hari.</p>
 
 <div class="editorial-sources-box">
-    <h4>💡 Panduan Menikmati &amp; Menyimpan Kue Adee Asli:</h4>
+    <h4>Panduan Menikmati &amp; Menyimpan Kue Adee Asli:</h4>
     <ul>
         <li><strong>Suhu Terbaik:</strong> Paling nikmat disantap dalam kondisi hangat kuku, sekitar 30 menit setelah keluar dari loyang pemanggangan.</li>
         <li><strong>Daya Tahan Alami:</strong> Karena dimasak matang sempurna dengan kandungan minyak kelapa murni dan tanpa bahan pengawet buatan, kue adee tahan selama 2 hingga 3 hari pada suhu ruang sejuk. Jika disimpan di dalam lemari pendingin, kue adee dapat bertahan hingga 7 hari dan dapat dihangatkan kembali menggunakan oven atau pemanggang teflon tanpa minyak.</li>

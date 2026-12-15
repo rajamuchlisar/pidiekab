@@ -11,7 +11,7 @@ func getCulinaryArticles() []NewArticle {
 			IDTitle:      "Boh Manok Weng Khas Pidie: Rahasia Minuman Telur Kocok Penambah Stamina di Warung Kopi",
 			IDSlug:       "boh-manok-weng-khas-pidie-minuman-telur-kocok-kopi",
 			IDSummary:    "Mengenal Boh Manok Weng, minuman tradisional penambah stamina khas Kabupaten Pidie yang terbuat dari kocokan kuning telur, gula, jeruk nipis, dan seduhan kopi atau teh panas.",
-			IDSEOTitle:   "Boh Manok Weng Khas Pidie — Kuliner Tradisional Aceh",
+			IDSEOTitle:   "Boh Manok Weng Khas Pidie: Kuliner Tradisional Aceh",
 			IDSEODesc:    "Nikmati sensasi Boh Manok Weng khas Kabupaten Pidie: racikan kuning telur kampung kocok berbusa lembut dengan siraman kopi atau teh panas tanpa bau amis.",
 			IDBodyHTML: `<h2>Ikon Hangat di Kedai Kopi Tanah Pidie</h2>
 <p>Budaya minum kopi di warung kopi (<em>keude kupi</em>) telah menjadi bagian tak terpisahkan dari denyut kehidupan sosial masyarakat Kabupaten Pidie. Namun selain racikan kopi saring Aceh yang pekat dan kopi robusta Tangse yang harum, ada satu minuman tradisional penambah tenaga yang sangat legendaris di Pidie, yaitu <strong>Boh Manok Weng</strong>. Dalam bahasa Aceh, <em>boh manok</em> berarti telur ayam, sedangkan <em>weng</em> berarti putar atau kocok.</p>
@@ -19,7 +19,7 @@ func getCulinaryArticles() []NewArticle {
 
 <h2>Teknik Racikan yang Mengubah Telur Menjadi Krim Lembut</h2>
 <p>Sekilas terdengar sederhana, namun kelezatan Boh Manok Weng sangat bergantung pada teknik pengocokan yang presisi. Bahan utamanya adalah kuning telur ayam kampung atau telur bebek segar yang dipisahkan secara bersih dari putih telurnya. Kuning telur tersebut dimasukkan ke dalam gelas tinggi bersama dua hingga tiga sendok gula pasir sesuai selera.</p>
-<p>Dengan menggunakan alat pengocok khusus—mulai dari lidi kelapa yang diikat rapi hingga pengocok mekanis tradisional—kuning telur dan gula diputar cepat hingga mengembang, berubah warna menjadi kuning pucat keemasan, dan bertekstur lembut menyerupai krim (<em>foam</em>). Setelah mengembang sempurna, barulah seduhan air kopi hitam panas atau teh panas yang baru mendidih dituangkan perlahan ke dalam gelas sehingga membentuk lapisan busa tebal di bagian atas dan memasak kuning telur secara alami.</p>
+<p>Dengan menggunakan alat pengocok khusus, mulai dari lidi kelapa yang diikat rapi hingga pengocok mekanis tradisional, kuning telur dan gula diputar cepat hingga mengembang, berubah warna menjadi kuning pucat keemasan, dan bertekstur lembut menyerupai krim (<em>foam</em>). Setelah mengembang, seduhan air kopi hitam panas atau teh panas yang baru mendidih dituangkan perlahan ke dalam gelas sehingga membentuk lapisan busa tebal di bagian atas dan memasak kuning telur secara alami.</p>
 
 <h2>Peran Jeruk Nipis Menghilangkan Bau Amis</h2>
 <p>Kunci kenikmatan Boh Manok Weng yang membuat banyak orang langsung jatuh cinta terletak pada sentuhan akhir berupa beberapa tetes perasan air <strong>jeruk nipis</strong> segar (<em>boh kuyuen</em>) atau sedikit bubuk kayu manis dan pala di beberapa kedai. Air jeruk nipis berfungsi efektif menetralkan aroma amis telur sekaligus memberikan kesegaran rasa asam-manis yang seimbang di lidah.</p>
@@ -62,11 +62,11 @@ func getCulinaryArticles() []NewArticle {
 			ScheduleDate: time.Date(2026, 12, 17, 1, 0, 0, 0, time.UTC), // 2026-12-17 08:00 WIB
 			IDTitle:      "Kanji Caleue dan Kanji Lampoh Saka: Bubur Rempah Hangat Penuh Nostalgia di Pidie",
 			IDSlug:       "kanji-caleue-kanji-lampoh-saka-bubur-rempah-pidie",
-			IDSummary:    "Mengulas kelezatan Kanji Caleue dan Kanji Lampoh Saka khas Kabupaten Pidie—bubur beras berempah gurih yang menjadi sajian favorit penghangat tubuh dan menu berbuka puasa.",
-			IDSEOTitle:   "Kanji Caleue & Kanji Lampoh Saka — Kuliner Rempah Pidie",
+			IDSummary:    "Mengulas kelezatan Kanji Caleue dan Kanji Lampoh Saka khas Kabupaten Pidie, bubur beras berempah gurih yang menjadi sajian penghangat tubuh dan menu berbuka puasa.",
+			IDSEOTitle:   "Kanji Caleue & Kanji Lampoh Saka: Kuliner Rempah Pidie",
 			IDSEODesc:    "Cicipi kekayaan rasa Kanji Caleue dan Kanji Lampoh Saka khas Pidie, Aceh: bubur beras tradisional beraroma rempah Nusantara yang gurih dan menghangatkan.",
 			IDBodyHTML: `<h2>Kehangatan Semangkuk Bubur Rempah Tanah Pedir</h2>
-<p>Kabupaten Pidie memiliki kekayaan kuliner tradisional yang tidak hanya lezat di lidah, tetapi juga erat kaitannya dengan tradisi kebersamaan dan kesehatan tubuh. Salah satu hidangan ikonik yang selalu dirindukan masyarakat Pidie—terutama saat bulan suci Ramadan tiba maupun di musim penghujan—adalah <strong>Kanji Caleue</strong> serta varian terkenalnya dari kawasan <strong>Lampoh Saka</strong>.</p>
+<p>Kabupaten Pidie memiliki kekayaan kuliner tradisional yang lezat sekaligus lekat dengan tradisi kebersamaan warga. Salah satu hidangan yang selalu dirindukan masyarakat Pidie, terutama saat bulan suci Ramadan maupun di musim penghujan, adalah <strong>Kanji Caleue</strong> serta varian terkenalnya dari kawasan <strong>Lampoh Saka</strong>.</p>
 <p>Meskipun sekilas menyerupai bubur nasi pada umumnya, Kanji khas Pidie memiliki karakter yang jauh lebih kompleks. Hidangan ini dimasak dalam waktu lama menggunakan perpaduan rempah-rempah pilihan Aceh sehingga menghasilkan aroma wangi yang menggugah selera sejak pertama kali dihidangkan di atas meja.</p>
 
 <h2>Racikan Rempah Nusantara dalam Kaldu Gurih</h2>
@@ -86,7 +86,7 @@ func getCulinaryArticles() []NewArticle {
 <p>Kini, penikmat kuliner tidak harus menunggu bulan Ramadan untuk mencicipi kelezatan Kanji khas Pidie. Beberapa rumah makan tradisional dan pasar kuliner di kawasan Sigli dan Caleue tetap menyajikan bubur rempah ini sebagai menu sarapan maupun santapan sore yang menyehatkan, menjaga warisan rasa Tanah Pedir tetap hidup di tengah masyarakat.</p>
 
 <h2>Pelengkap Sajian yang Menambah Kenikmatan Kanji</h2>
-<p>Saat disajikan hangat dalam mangkuk, Kanji Caleue sering diberi taburan bawang goreng renyah, irisan daun seledri, serta kerupuk mulieng khas Beureunuen atau emping goreng di atasnya. Perpaduan tekstur bubur yang lembut dengan renyahnya kerupuk serta aroma rempah yang kuat membuat semangkuk Kanji menjadi hidangan lengkap yang mengenyangkan dan memanjakan lidah. Bagi wisatawan kuliner yang berkunjung ke Kabupaten Pidie, mencicipi seporsi Kanji Caleue atau Kanji Lampoh Saka di pagi hari merupakan cara terbaik merasakan kehangatan tradisi dapur masyarakat lokal. Selain mengenyangkan, racikan rempah alaminya dipercaya membantu menghangatkan badan dan menjaga kebugaran tubuh saat beraktivitas di wilayah berudara sejuk. Resep turun-temurun yang dijaga para juru masak gampong memastikan setiap sendokannya menghadirkan cita rasa autentik yang sulit dilupakan oleh siapa pun yang pernah mencicipinya saat singgah di Pidie, sekaligus memperkaya seluruh generasi penerus di Aceh dan Nusantara sebagai bagian dari kekayaan gastronomi daerah yang tak ternilai bagi masyarakat Kabupaten Pidie dan seluruh pencinta kuliner Nusantara dari berbagai daerah di Indonesia yang berkunjung ke Aceh.</p>`,
+<p>Saat disajikan hangat dalam mangkuk, Kanji Caleue sering diberi taburan bawang goreng renyah, irisan daun seledri, serta kerupuk mulieng khas Beureunuen atau emping goreng di atasnya. Perpaduan tekstur bubur yang lembut dengan renyahnya kerupuk serta aroma rempah yang kuat membuat semangkuk Kanji menjadi hidangan lengkap yang mengenyangkan. Bagi wisatawan kuliner yang berkunjung ke Kabupaten Pidie, mencicipi seporsi Kanji Caleue atau Kanji Lampoh Saka di pagi hari merupakan cara terbaik merasakan tradisi dapur masyarakat lokal, dengan racikan rempah alami yang membantu menghangatkan badan di wilayah berudara sejuk.</p>`,
 			ENTitle:    "Kanji Caleue and Kanji Lampoh Saka: Aromatic Spiced Porridge of Pidie",
 			ENSlug:     "kanji-caleue-lampoh-saka-spiced-porridge-pidie",
 			ENSummary:  "Discover Kanji Caleue and Kanji Lampoh Saka, Pidie Regency's comforting traditional rice porridge simmered with Acehnese spices and cherished during Ramadan.",
@@ -124,12 +124,12 @@ func getCulinaryArticles() []NewArticle {
 			ScheduleDate: time.Date(2026, 12, 20, 1, 0, 0, 0, time.UTC), // 2026-12-20 08:00 WIB
 			IDTitle:      "Leumang Simpang Lhee Pidie: Harum Ketan Bakar Bambu yang Pulen dan Legit",
 			IDSlug:       "leumang-simpang-lhee-pidie-ketan-bakar-bambu",
-			IDSummary:    "Menelusuri tradisi pembuatan Leumang di kawasan Simpang Lhee, Kabupaten Pidie—perpaduan beras ketan dan santan kental yang dibakar perlahan di dalam ruas bambu.",
-			IDSEOTitle:   "Leumang Simpang Lhee Pidie — Kuliner Tradisional Ketan Bambu",
+			IDSummary:    "Menelusuri tradisi pembuatan Leumang di kawasan Simpang Lhee, Kabupaten Pidie, perpaduan beras ketan dan santan kental yang dibakar perlahan di dalam ruas bambu.",
+			IDSEOTitle:   "Leumang Simpang Lhee Pidie: Kuliner Tradisional Ketan Bambu",
 			IDSEODesc:    "Nikmati kelezatan Leumang Simpang Lhee khas Kabupaten Pidie, Aceh: proses pembakaran ketan santan dalam bambu beraroma daun pisang yang legit dan gurih.",
 			IDBodyHTML: `<h2>Jejak Kuliner Klasik di Kawasan Simpang Lhee</h2>
-<p>Di antara deretan kuliner tradisional khas Aceh yang masih bertahan dengan teknik pengolahan autentik, <strong>Leumang Simpang Lhee</strong> di Kabupaten Pidie menempati posisi tersendiri di hati para pecinta jajanan tradisional. Kawasan Simpang Lhee sejak lama dikenal memiliki perajin lemang berpengalaman yang menjaga kualitas rasa, kepulenan tekstur ketan, serta aroma bakaran kayu yang khas.</p>
-<p>Bagi masyarakat Pidie, leumang bukan sekadar penganan pengganjal perut, melainkan sajian wajib pada momen-momen spesial seperti kenduri keluarga, perayaan Maulid Nabi, penyambutan bulan Ramadan, hingga buah tangan istimewa bagi kerabat yang berkunjung dari luar daerah.</p>
+<p>Di antara deretan kuliner tradisional khas Aceh yang bertahan dengan teknik pengolahan autentik, <strong>Leumang Simpang Lhee</strong> di Kabupaten Pidie menempati posisi tersendiri di hati pencinta jajanan tradisional. Kawasan Simpang Lhee sejak lama dikenal memiliki perajin lemang berpengalaman yang menjaga kualitas rasa, kepulenan tekstur ketan, serta aroma bakaran kayu yang khas.</p>
+<p>Bagi masyarakat Pidie, leumang menjadi sajian wajib pada momen spesial seperti kenduri keluarga, perayaan Maulid Nabi, penyambutan bulan Ramadan, hingga buah tangan bagi kerabat yang berkunjung dari luar daerah.</p>
 
 <h2>Proses Pembuatan Tradisional yang Penuh Kesabaran</h2>
 <p>Keistimewaan Leumang Simpang Lhee terletak pada kesabaran dan ketelitian selama proses pembuatannya. Bahan dasarnya terdiri dari beras ketan putih pilihan (atau sesekali ketan hitam) yang dicuci bersih dan direndam, lalu dicampur dengan santan kelapa segar yang kental serta sedikit garam untuk memunculkan rasa gurih alami.</p>
@@ -146,7 +146,7 @@ func getCulinaryArticles() []NewArticle {
 <p>Keberadaan para penjual leumang di kawasan Simpang Lhee menjadi pengingat bahwa teknik memasak tradisional dengan bambu dan kayu bakar tetap memiliki keajaiban rasa yang tidak bisa digantikan oleh peralatan dapur modern. Bagi siapa pun yang melintas di Kabupaten Pidie, mencicipi hangatnya Leumang Simpang Lhee adalah pengalaman kuliner yang sayang untuk dilewatkan.</p>
 
 <h2>Tips Memilih dan Menyimpan Leumang untuk Oleh-Oleh</h2>
-<p>Jika ingin membawa Leumang Simpang Lhee sebagai oleh-oleh perjalanan, pilihlah ruas bambu yang baru matang dan masih terbungkus daun pisang secara utuh agar kesegarannya terjaga. Dalam kondisi utuh terbungkus bambu, leumang dapat bertahan hingga dua hari di suhu ruang, dan bisa dikukus kembali sebentar sebelum disajikan agar tekstur ketannya kembali lembut dan harum. Sentra pembuat leumang di Simpang Lhee juga menjadi bagian penting dari ekonomi kuliner keluarga yang telah diwariskan secara turun-temurun di Kabupaten Pidie. Aroma asap kayu bakar yang menyatu dengan gurihnya santan menjadikan penganan klasik ini selalu dirindukan para perantau maupun pelancong yang melintas di jalan lintas Sumatra serta para pecinta kuliner khas Aceh dari berbagai penjuru daerah yang singgah di Pidie untuk merasakan kelezatan kuliner tradisional Aceh yang autentik dan penuh kenangan manis bersama keluarga tercinta di berbagai daerah di Provinsi Aceh maupun para perantau asal Pidie yang merindukan cita rasa kampung halaman.</p>`,
+<p>Jika ingin membawa Leumang Simpang Lhee sebagai oleh-oleh perjalanan, pilihlah ruas bambu yang baru matang dan masih terbungkus daun pisang secara utuh agar kesegarannya terjaga. Dalam kondisi utuh terbungkus bambu, leumang dapat bertahan hingga dua hari di suhu ruang, dan bisa dikukus kembali sebentar sebelum disajikan agar tekstur ketannya kembali lembut dan harum. Sentra pembuat leumang di Simpang Lhee terus menopang ekonomi kuliner keluarga secara turun-temurun di Kabupaten Pidie.</p>`,
 			ENTitle:    "Leumang Simpang Lhee Pidie: Fragrant Bamboo-Roasted Glutinous Rice",
 			ENSlug:     "leumang-simpang-lhee-pidie-bamboo-roasted-glutinous-rice",
 			ENSummary:  "Discover Leumang Simpang Lhee in Pidie Regency—creamy coconut-infused glutinous rice slow-roasted inside banana-leaf-lined bamboo tubes over wood embers.",
@@ -184,7 +184,7 @@ func getCulinaryArticles() []NewArticle {
 			IDTitle:      "Kuah Beulangong Khas Pidie: Gulai Daging Rempah Simbol Gotong Royong Masyarakat Aceh",
 			IDSlug:       "kuah-beulangong-khas-pidie-gulai-daging-gotong-royong",
 			IDSummary:    "Mengenal Kuah Beulangong sebagai hidangan kebanggaan masyarakat Kabupaten Pidie yang dimasak bersama dalam belanga besar pada acara kenduri, Maulid, dan hari besar Islam.",
-			IDSEOTitle:   "Kuah Beulangong Khas Pidie — Kuliner Kenduri & Tradisi Aceh",
+			IDSEOTitle:   "Kuah Beulangong Khas Pidie: Kuliner Kenduri & Tradisi Aceh",
 			IDSEODesc:    "Pelajari rahasia kelezatan Kuah Beulangong khas Kabupaten Pidie: racikan bumbu u neulheu, nangka muda atau pisang kepok, serta tradisi memasak gotong royong.",
 			IDBodyHTML: `<h2>Hidangan Raja di Setiap Perhelatan Adat Pidie</h2>
 <p>Tidak ada perhelatan besar di gampong-gampong Kabupaten Pidie yang terasa lengkap tanpa kehadiran kepulan asap dan aroma rempah menyengat dari <strong>Kuah Beulangong</strong>. Nama hidangan ini secara harfiah berarti "kuah belanga", merujuk pada kuali besi atau belanga berukuran raksasa yang digunakan untuk memasak puluhan kilogram daging sapi atau daging kambing sekaligus.</p>
@@ -205,7 +205,7 @@ func getCulinaryArticles() []NewArticle {
 <p>Walaupun berakar dari tradisi kenduri gampong, kini wisatawan tetap bisa mencicipi kelezatan Kuah Beulangong kapan saja di sejumlah rumah makan khas Aceh di Kota Sigli dan Beureunuen, sehingga siapa pun dapat merasakan kehangatan tradisi kuliner kebanggaan Kabupaten Pidie ini.</p>
 
 <h2>Perbedaan Kuah Beulangong Pidie dengan Gulai Daerah Lain</h2>
-<p>Dibandingkan gulai daging di wilayah lain yang mengandalkan kuah santan kental, Kuah Beulangong khas Pidie menonjolkan kekayaan rempah kering dan kelapa gongseng yang menghasilkan kuah berwarna cokelat kemerahan pekat dengan aroma sangat khas. Sensasi hangat lada, cengkeh, dan kapulaga berpadu sempurna dengan lembutnya daging serta manis alami nangka muda. Kelezatan autentik inilah yang membuat Kuah Beulangong selalu menjadi menu paling dinantikan oleh tamu undangan maupun pelancong kuliner yang datang ke Kabupaten Pidie. Hidangan ini juga mencerminkan kemahiran juru masak tradisional Pidie dalam menyeimbangkan puluhan jenis rempah Nusantara menjadi satu cita rasa harmonis yang menggugah selera dan menghangatkan suasana kebersamaan warga, sekaligus menegaskan posisi Pidie sebagai salah satu pusat kuliner tradisional terbaik di Provinsi Aceh bagi para pencinta masakan berempah khas daerah yang kaya rasa dan sarat nilai kebersamaan sosial masyarakat gampong yang terus diwariskan dari generasi ke generasi di Tanah Pedir sebagai warisan kuliner Aceh yang tak lekang oleh waktu dan selalu dirindukan oleh masyarakat Aceh dari masa ke masa.</p>`,
+<p>Dibandingkan gulai daging di wilayah lain yang mengandalkan kuah santan kental, Kuah Beulangong khas Pidie menonjolkan kekayaan rempah kering dan kelapa gongseng yang menghasilkan kuah berwarna cokelat kemerahan pekat dengan aroma khas. Sensasi hangat lada, cengkeh, dan kapulaga berpadu dengan lembutnya daging serta manis alami nangka muda. Hidangan ini mencerminkan kemahiran juru masak tradisional Pidie dalam menyeimbangkan puluhan jenis rempah Nusantara menjadi satu sajian kenduri yang terus diwariskan dari generasi ke generasi di Tanah Pedir.</p>`,
 			ENTitle:    "Kuah Beulangong of Pidie: Spiced Feast Curry Symbolizing Community Unity",
 			ENSlug:     "kuah-beulangong-pidie-spiced-feast-curry-unity",
 			ENSummary:  "Explore Kuah Beulangong, Pidie Regency's iconic communal beef or goat curry slow-cooked in giant iron cauldrons for village feasts, Maulid, and religious gatherings.",
@@ -242,10 +242,10 @@ func getCulinaryArticles() []NewArticle {
 			IDTitle:      "Sie Reuboh dan Kuah Pliek U: Duo Kuliner Warisan Leluhur yang Menggugah Selera di Pidie",
 			IDSlug:       "sie-reuboh-kuah-pliek-u-kuliner-warisan-pidie",
 			IDSummary:    "Mengenal keunikan Sie Reuboh (daging rebus cuka Aceh dalam periuk tanah) serta Kuah Pliek U (gulai sayur berbahan ampas kelapa fermentasi) sebagai kuliner klasik masyarakat Pidie.",
-			IDSEOTitle:   "Sie Reuboh & Kuah Pliek U Khas Pidie — Kuliner Klasik Aceh",
+			IDSEOTitle:   "Sie Reuboh & Kuah Pliek U Khas Pidie: Kuliner Klasik Aceh",
 			IDSEODesc:    "Jelajahi cita rasa unik Sie Reuboh dan Kuah Pliek U di Kabupaten Pidie, Aceh: teknik pengawetan daging alami dengan cuka enau serta gulai sayur kaya serat.",
 			IDBodyHTML: `<h2>Kearifan Teknologi Pangan dalam Kuliner Tradisional Aceh</h2>
-<p>Jauh sebelum lemari pendingin ditemukan, masyarakat Aceh—termasuk para perantau dan pejuang dari Kabupaten Pidie—telah mewarisi teknik pengolahan makanan yang cerdas agar tahan lama sekaligus nikmat disantap. Wujud paling terkenal dari kearifan kuliner tersebut adalah <strong>Sie Reuboh</strong>, yang sering bersanding di meja makan keluarga Pidie bersama hidangan sayur legendaris bernama <strong>Kuah Pliek U</strong>.</p>
+<p>Jauh sebelum lemari pendingin ditemukan, masyarakat Aceh, termasuk para perantau dan pejuang dari Kabupaten Pidie, telah mewarisi teknik pengolahan makanan yang cerdas agar tahan lama sekaligus nikmat disantap. Wujud paling terkenal dari tradisi kuliner tersebut adalah <strong>Sie Reuboh</strong>, yang sering bersanding di meja makan keluarga Pidie bersama hidangan sayur <strong>Kuah Pliek U</strong>.</p>
 <p>Kedua hidangan ini mencerminkan kekayaan cita rasa masakan rumahan Aceh: perpaduan rasa asam segar, pedas cabai, gurih lemak daging, serta aroma khas fermentasi kelapa yang sulit ditemukan di daerah lain di Indonesia.</p>
 
 <h2>Sie Reuboh: Daging Rebus Cuka Enau dalam Periuk Tanah</h2>
@@ -260,7 +260,7 @@ func getCulinaryArticles() []NewArticle {
 <p>Menyantap nasi putih hangat dengan sepotong Sie Reuboh yang gurih asam serta siraman Kuah Pliek U adalah pengalaman kuliner yang merangkum sejarah dan kejeniusan dapur tradisional Kabupaten Pidie. Biasanya, sajian ini dilengkapi pula dengan ikan asin goreng atau kerupuk mulieng khas Beureunuen untuk menambah tekstur renyah. Hingga kini, kedua menu klasik ini tetap menjadi primadona di rumah-rumah makan tradisional Aceh di Kota Sigli dan sekitarnya.</p>
 
 <h2>Menghidupkan Kembali Warisan Rasa Dapur Aceh</h2>
-<p>Keberadaan Sie Reuboh dan Kuah Pliek U di tengah gempuran makanan cepat saji modern membuktikan bahwa kekayaan rempah alami Nusantara selalu memiliki tempat istimewa. Bagi para perantau asal Pidie, kedua hidangan ini bahkan sering dikemas rapi untuk dibawa kembali ke perantauan sebagai pengobat rindu kampung halaman. Menyantap kedua sajian ini tidak hanya memanjakan selera, tetapi juga mengajak kita menghargai kecerdasan tradisi kuliner leluhur Aceh. Jika berkunjung ke pasar tradisional di Pidie, pengunjung juga dapat menemukan bahan baku pliek u siap masak untuk dicoba di dapur rumah bersama keluarga tercinta dengan cita rasa khas Tanah Pedir yang selalu menggugah selera makan sehari-hari bersama nasi putih hangat dan kerupuk mulieng khas Beureunuen yang renyah dan menggugah selera makan seluruh anggota keluarga.</p>`,
+<p>Keberadaan Sie Reuboh dan Kuah Pliek U di tengah maraknya makanan cepat saji membuktikan bahwa kekayaan rempah alami Nusantara selalu memiliki tempat istimewa. Bagi para perantau asal Pidie, kedua hidangan ini sering dikemas rapi untuk dibawa kembali ke perantauan sebagai pengobat rindu kampung halaman. Jika berkunjung ke pasar tradisional di Pidie, pengunjung dapat menemukan bahan baku pliek u siap masak untuk dicoba di dapur rumah bersama nasi putih hangat dan kerupuk mulieng khas Beureunuen.</p>`,
 			ENTitle:    "Sie Reuboh and Kuah Pliek U: Ancestral Flavors of Pidie's Kitchen",
 			ENSlug:     "sie-reuboh-kuah-pliek-u-ancestral-flavors-pidie",
 			ENSummary:  "Explore two iconic Acehnese dishes cherished in Pidie Regency: Sie Reuboh (clay-pot vinegar-braised beef) and Kuah Pliek U (fermented coconut vegetable curry).",

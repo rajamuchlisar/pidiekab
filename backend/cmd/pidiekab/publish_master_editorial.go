@@ -56,7 +56,7 @@ func publishMasterEditorialStory(ctx context.Context, dbPool *pgxpool.Pool, admi
 				alt_text_id, alt_text_en, source_url, rights_status, attribution, uploaded_by, created_at
 			) VALUES (
 				$1, 'pidie_hero_tangse_rumoh_aceh.jpg', 'image/jpeg', $2, 1920, 1080,
-				'Lanskap Fajar di Lembah Tangse dan Rumoh Aceh Tradisional',
+				'Pemandangan Fajar di Lembah Tangse dan Rumoh Aceh Tradisional',
 				'Dawn Landscape across Tangse Valley and Traditional Rumoh Aceh',
 				'https://pidiekab.web.id/', 'rights_cleared',
 				'Dokumentasi Editorial pidiekab.web.id', $3, NOW()
@@ -129,7 +129,7 @@ func publishMasterEditorialStory(ctx context.Context, dbPool *pgxpool.Pool, admi
 
 	idHTML := fmt.Sprintf(`
 <figure class="editorial-hero-banner">
-    <img src="%s" alt="Lanskap Fajar di Lembah Tangse dan Rumoh Aceh Tradisional" loading="eager" />
+    <img src="%s" alt="Pemandangan Fajar di Lembah Tangse dan Rumoh Aceh Tradisional" loading="eager" />
     <figcaption>Fajar menyingsing di lembah Tangse, Kabupaten Pidie: sawah terasering berbingkai kabut Bukit Barisan dan keanggunan arsitektur Rumoh Aceh. (Foto Dok. Editorial pidiekab.web.id)</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ func publishMasterEditorialStory(ctx context.Context, dbPool *pgxpool.Pool, admi
 
 <p>Beberapa kilometer ke arah selatan, di Keude Beureunuen, uap air mendidih mengepul pekat dari teko-teko saring kuningan di kedai kopi kayu. Aroma pekat biji Robusta Tangse yang disangrai dengan mentega dan gula tebu menyergap siapa saja yang melangkah masuk. Di meja-meja bundar marmer tua, gelas-gelas kaca bergoyang pelan tertimpa perbincangan hangat: tawar-menawar emas murni, kabar harga pinang kering, hingga percakapan telepon dengan sanak saudara yang sedang berniaga di Pasar Tanah Abang Jakarta atau Chow Kit Kuala Lumpur.</p>
 
-<p>Bagi penjelajah yang melintasinya, Kabupaten Pidie kerap tampak sebagai dataran hijau yang membentang dari pesisir utara hingga ngarai terjal pedalaman Bukit Barisan. Namun bagi mereka yang mau berhenti, menyesap kopinya, dan mendengarkan bisik anginnya, Pidie adalah sebuah ensiklopedia hidup. Sebuah negeri tempat memori kemaritiman purba, etos perantauan tanpa gentar, keteguhan tauhid para ulama, dan kehangatan tutur kata masyarakat berkelindan menjadi satu identitas yang tak lekang ditelan zaman.</p>
+<p>Bagi penjelajah yang melintasinya, Kabupaten Pidie kerap tampak sebagai dataran hijau yang membentang dari pesisir utara hingga ngarai terjal pedalaman Bukit Barisan. Namun bagi mereka yang mau berhenti, menyesap kopinya, dan mendengarkan bisik anginnya, Pidie adalah tempat memori kemaritiman purba, etos perantauan tanpa gentar, keteguhan tauhid para ulama, dan kehangatan tutur kata masyarakat menyatu menjadi satu identitas yang terus terjaga melintasi zaman.</p>
 
 <h2 class="editorial-chapter-title">I. Pidie Tempo Dulu: Gemerlap Bandar Lada Selat Malaka</h2>
 <p>Jauh sebelum peta modern membagi kawasan ini menjadi deretan kecamatan, pesisir Pidie telah tercatat dengan tinta emas dalam peta pelayaran dunia dengan nama <strong>Kerajaan Pedir</strong>.</p>
@@ -148,63 +148,63 @@ func publishMasterEditorialStory(ctx context.Context, dbPool *pgxpool.Pool, admi
 <p>Lada hitam dari lembah-lembah Pidie kala itu menjadi komoditas emas hitam yang diperebutkan para penguasa dunia. Kapal-kapal dagang mengangkut rempah dari kuala-kuala Pidie melintasi Samudra Hindia menuju Laut Merah dan Eropa. Sisa-sisa kemegahan maritim itu hari ini masih dapat dirasakan saat kita berdiri di pesisir Kuala Batee atau menyusuri jejak batu nisan kuno bertatahkan kaligrafi gaya <em>Plang Kling</em> di kawasan Muara Tiga dan Kembang Tanjong—prasasti abadi para saudagar mancanegara yang beristirahat di tanah ini.</p>
 
 <h2 class="editorial-chapter-title">II. Cerita di Balik Nama Tempat: Menapaki Toponimi dan Peta Peristiwa</h2>
-<p>Setiap jengkal tanah di Pidie memiliki kisah yang tertambat pada namanya. Toponimi di kawasan ini bukan sekadar penanda administratif, melainkan rekaman peristiwa, bentang alam, dan kearifan masa lalu:</p>
+<p>Setiap jengkal tanah di Pidie memiliki kisah yang tertambat pada namanya. Toponimi di kawasan ini merekam peristiwa, bentang alam, dan kearifan masa lalu:</p>
 <ul>
-    <li><strong>Sigli (Pusat Pesisir)</strong> — Tradisi lisan setempat mencatat bahwa nama Sigli berakar dari istilah <em>Si-Glee</em> (bukit pengawas pesisir) dan <em>Sikureung Lee</em> (pertemuan sembilan anak aliran air tawar ke muara laut). Di masa lampau, bukit pengawas pesisir ini dijadikan mercu pandang para syahbandar memantau perahu layar yang hendak berlabuh di muara Krueng Baro.</li>
-    <li><strong>Tangse (Lembah Sejuk di Balik Awan)</strong> — Terletak di ketinggian lebih dari 600 meter di atas permukaan laut, Tangse merujuk pada cekungan batu terjal tempat air pegunungan tertampung secara alami. Lembah ini sejak ratusan tahun lalu menjadi perlintasan strategis kafilah pembawa damar, rotan, dan kopi dari dataran tinggi.</li>
-    <li><strong>Mila &amp; Tiro (Tanah Karomah dan Benteng Pejuang)</strong> — Mila berakar dari nama tokoh agung masa lampau yang membangun peradaban gampong beririgasi rapi. Sementara Tiro menjadi masyhur di seantero dunia sebagai tanah kelahiran wangsa ulama-pejuang Teungku Chik di Tiro, yang namanya abadi dalam perlawanan mempertahankan martabat negeri.</li>
-    <li><strong>Laweung (Kuala Karst Purba)</strong> — Di ujung barat laut Pidie, Laweung merujuk pada gugusan bukit kapur karst dan teluk terlindung tempat para nelayan zaman dahulu membuang sauh (<em>meulaweung</em>) saat badai barat mengamuk di Selat Malaka.</li>
+    <li><strong>Sigli (Pusat Pesisir):</strong> Tradisi lisan setempat mencatat bahwa nama Sigli berakar dari istilah <em>Si-Glee</em> (bukit pengawas pesisir) dan <em>Sikureung Lee</em> (pertemuan sembilan anak aliran air tawar ke muara laut). Di masa lampau, bukit pengawas pesisir ini dijadikan tempat pantau para syahbandar mengamati perahu layar yang hendak berlabuh di muara Krueng Baro.</li>
+    <li><strong>Tangse (Lembah Sejuk di Balik Awan):</strong> Terletak di ketinggian lebih dari 600 meter di atas permukaan laut, Tangse merujuk pada cekungan batu terjal tempat air pegunungan tertampung secara alami. Lembah ini sejak ratusan tahun lalu menjadi perlintasan strategis kafilah pembawa damar, rotan, dan kopi dari dataran tinggi.</li>
+    <li><strong>Mila &amp; Tiro (Tanah Karomah dan Benteng Pejuang):</strong> Mila berakar dari nama tokoh agung masa lampau yang membangun peradaban gampong beririgasi rapi. Sementara Tiro menjadi masyhur sebagai tanah kelahiran wangsa ulama-pejuang Teungku Chik di Tiro yang namanya abadi dalam perlawanan mempertahankan martabat negeri.</li>
+    <li><strong>Laweung (Kuala Karst Purba):</strong> Di ujung barat laut Pidie, Laweung merujuk pada gugusan bukit kapur karst dan teluk terlindung tempat para nelayan zaman dahulu membuang sauh (<em>meulaweung</em>) saat badai barat mengamuk di Selat Malaka.</li>
 </ul>
 
 <h2 class="editorial-chapter-title">III. Pidie dan Perantauan: Filosofi 'Ulee Gle Meugisa u Laot'</h2>
 <p>Salah satu fenomena sosiologis paling menonjol dari masyarakat Pidie adalah keterikatan mereka pada <strong>budaya merantau (<em>jak mita raseuki</em>)</strong>. Mengapa merantau begitu mendarah daging dalam jiwa orang Pidie?</p>
 <p>Jawabannya terpatri pada kondisi geografis dan sejarah sosialnya. Dataran sawah di Pidie sangat subur namun memiliki batas alami yang padat: di utara terhalang laut lepas, di selatan terjepit lereng bukit cadas. Ketika keluarga bertambah besar, sawah pusaka tidak mungkin dibagi-bagi menjadi terlalu sempit. Dari sinilah lahir dorongan luhur: pemuda yang akil balig didorong melangkah ke luar batas gampong.</p>
 <blockquote class="editorial-pullquote">
-    <p>“Ulee gle meugisa u laot, ureung Pidie meugisa u gampong.”<br><small style="font-size:0.9rem;font-weight:400;color:#047857;">(Sebagaimana air pegunungan niscaya mengalir ke laut, demikianlah perantau Pidie: sejauh apa pun melangkah di rantau orang, hatinya selalu berpulang dan membangun gampong halamannya).</small></p>
+    <p>“Ulee gle meugisa u laot, ureung Pidie meugisa u gampong.”<br><small style="font-size:0.9rem;font-weight:400;color:#047857;">(Sebagaimana air pegunungan mengalir ke laut, perantau Pidie sejauh apa pun melangkah selalu pulang dan membangun gampong halamannya).</small></p>
 </blockquote>
 <p>Merantau bagi anak muda Pidie bukanlah pelarian, melainkan kawah candradimuka pendewasaan. Mereka berangkat ke kota-kota besar di Sumatra, Jawa, Semenanjung Melayu, hingga jazirah Arab bermodalkan kejujuran dan tekad baja. Etos kerja pedagang Pidie dikenal dengan prinsip: <em>“Tanyoë tabeudoh ngon akai, tameujalan ngon ieetikat, tapula ngon sabé”</em> (Kita bangkit dengan akal, melangkah dengan niat tulus, dan menanam rezeki dengan ketekunan). Kiriman devisa rantau inilah yang mendirikan meunasah megah beratap tumpang di gampong-gampong, menyekolahkan adik-adik di dayah, dan membiayai kenduri panen raya.</p>
 
-<h2 class="editorial-chapter-title">IV. Pasar dan Kehidupan Rakyat: Simfoni Beureunuen dan Berkah Melinjo</h2>
-<p>Jika ingin melihat detak nadi kehidupan rakyat Pidie yang sesungguhnya, datanglah ke <strong>Pasar Beureunuen</strong> di pagi hari. Beureunuen bukan sekadar pasar kecamatan; ia adalah bursa perdagangan tradisional paling dinamis di kawasan timur Aceh. Di sepanjang deretan pertokoan bertingkat dua bergaya art-deco dan ruko modern, etalase toko-toko emas berkilau cemerlang di bawah lampu pijar. Bagi masyarakat Pidie, emas (<em>manyam meuh</em>) adalah mata uang penyimpan nilai yang paling dipercaya (<em>safe haven</em>), mahar pernikahan, dan modal cadangan para pedagang.</p>
+<h2 class="editorial-chapter-title">IV. Pasar dan Kehidupan Rakyat: Pasar Beureunuen dan Berkah Melinjo</h2>
+<p>Aktivitas perdagangan rakyat Pidie terlihat jelas di <strong>Pasar Beureunuen</strong> pada pagi hari. Beureunuen menjadi bursa perdagangan tradisional paling aktif di kawasan timur Aceh. Di sepanjang deretan pertokoan bertingkat dua bergaya art-deco dan ruko modern, etalase toko emas berkilau di bawah lampu pijar. Bagi masyarakat Pidie, emas (<em>manyam meuh</em>) adalah penyimpan nilai yang dipercaya (<em>safe haven</em>), mahar pernikahan, dan modal cadangan para pedagang.</p>
 <p>Di lorong pasar basah, para petani dari pedalaman Tangse dan Geumpang menggelar hasil bumi: tandan pisang raja, cabai merah segar, durian hutan yang harum menyengat, dan karung-karung beras <em>Si-Puteh</em> yang pulen.</p>
 <p>Di pedesaan Kecamatan Delima, Meureudu, dan Ceurih, pohon melinjo (<em>muling</em>) yang tinggi menjulang menjadi tiang ekonomi kerakyatan berbasis perempuan. Melinjo disangrai dengan pasir pantai panas membara, dikupas panas-panas, lalu ditempa dengan palu besi pipih di atas talenan batu. Tiga kali ketukan: melinjo mengembang menjadi lembaran renyah transparan. Keahlian ini diwariskan turun-temurun, menghasilkan komoditas kuliner kebanggaan yang digemari lintas benua.</p>
 
 <h2 class="editorial-chapter-title">V. Jejak Ulama Pidie: Lentera Keilmuan dan Benteng Moral</h2>
 <p>Pidie sejak berabad-abad lampau dijuluki sebagai salah satu lumbung ulama dan rahim pendidikan Islam terkemuka di Sumatra. Hubungan antara ilmu agama dan kehidupan sehari-hari di sini begitu lekat, ibarat <em>zat ngon sifeut</em> (zat dan sifat yang tak terpisahkan).</p>
 <p>Sosok paling monumental yang lahir dari rahim tanah ini adalah <strong>Teungku Chik di Tiro (Muhammad Saman, 1836–1891)</strong>. Lahir di Gampong Dayah Meunasah Tiro, beliau menempuh pendidikan keilmuan Islam tradisional di berbagai dayah sebelum mendirikan kembali Dayah Tiro sebagai pusat kajian tafsir, fikih, dan adab. Ketika Perang Aceh berkecamuk membela kedaulatan tanah air, Teungku Chik di Tiro memimpin perjuangan berlandaskan keadilan spiritual dan mengobarkan semangat rakyat melalui bait-bait sastra religius epik <em>Hikayat Prang Sabi</em>.</p>
-<p>Jejak keilmuan ini diteruskan oleh dayah-dayah tradisional yang hingga kini berdiri kokoh di berbagai pelosok Pidie. Di rangkang-rangkang panggung kayu yang bersahaja, ribuan santri duduk bersila mengkaji kitab kuning. Ulama di Pidie bukan sekadar pengajar teks agama; mereka adalah penuntun moral, penengah sengketa sosial, dan penjaga marwah gampong.</p>
+<p>Jejak keilmuan ini diteruskan oleh dayah-dayah tradisional yang berdiri di berbagai pelosok Pidie. Di rangkang-rangkang panggung kayu yang bersahaja, ribuan santri duduk bersila mengkaji kitab kuning. Ulama di Pidie berperan sebagai pengajar teks agama sekaligus penuntun moral, penengah sengketa sosial, dan penjaga marwah gampong.</p>
 
 <h2 class="editorial-chapter-title">VI. Budaya, Adat &amp; Tradisi: Meunasah, Peusijuek, dan Meurukon</h2>
 <p>Keteraturan hidup masyarakat Pidie ditopang oleh tiang penyangga yang kokoh: <strong>Adat dan Meunasah</strong>. Di setiap gampong, Meunasah adalah balai komunal tempat salat berjamaah, tempat tetua adat (<em>Tuha Peuet</em>) dan kepala desa (<em>Keuchik</em>) bermusyawarah, serta tempat pemuda belajar mengaji dan mendengarkan hikayat para tetua.</p>
 <p>Ketika warga hendak merantau, memulai usaha baru, atau merayakan kelulusan, diadakanlah upacara <strong>Peusijuek</strong> (tepung tawar). Beras padi (<em>breueh padee</em>), dedaunan penyejuk (<em>on seunijuek</em>), dan air suci dipercikkan dengan lembut ke telapak tangan sembari melantunkan selawat, mendoakan agar jiwa senantiasa teduh dan langkah senantiasa berkah.</p>
-<p>Di malam-malam peringatan Maulid Nabi, di beranda meunasah kerap digelar seni pertunjukan vokal <strong>Meurukon</strong>. Dua kelompok pria duduk berhadapan tanpa alat musik, saling bertukar tanya-jawab seputar rukun iman, rukun Islam, dan filsafat tasawuf dalam lantunan syair bertempo cepat dan harmonis—sebuah bukti tingginya peradaban sastra tutur masyarakat Pidie.</p>
+<p>Di malam-malam peringatan Maulid Nabi, di beranda meunasah kerap digelar seni pertunjukan vokal <strong>Meurukon</strong>. Dua kelompok pria duduk berhadapan tanpa alat musik, saling bertukar tanya-jawab seputar rukun iman, rukun Islam, dan filsafat tasawuf dalam lantunan syair bertempo cepat, membuktikan tingginya tradisi sastra tutur masyarakat Pidie.</p>
 
 <h2 class="editorial-chapter-title">VII. Bahasa dan Istilah Pidie: Kehangatan Dialek Lugas</h2>
-<p>Dialek bahasa Aceh di Pidie memiliki karakter vokal yang sangat khas: bernas, ekspresif, berintonasi tegas, dan sarat intonasi meliuk di ujung kalimat. Orang Pidie dikenal dengan gaya bicaranya yang lugas, apa adanya, dan tidak suka kepura-puraan.</p>
+<p>Dialek bahasa Aceh di Pidie memiliki karakter vokal yang khas: bernas, ekspresif, berintonasi tegas, dan meliuk di ujung kalimat. Orang Pidie dikenal dengan gaya bicaranya yang lugas dan apa adanya.</p>
 <ul>
-    <li><em>“Hai Syedara!”</em> — Sapaan hangat yang menempatkan lawan bicara setara sebagai saudara kandung.</li>
-    <li><em>“Kiban haba gampong?”</em> — Pertanyaan pembuka menanyakan kabar kampung dan keluarga.</li>
-    <li><em>“Kupi si-glah pyoh si-sa’at”</em> — Ajakan duduk meminum segelas kopi meredakan ketegangan sebelum kembali berikhtiar.</li>
+    <li><em>“Hai Syedara!”</em>: sapaan hangat yang menempatkan lawan bicara setara sebagai saudara kandung.</li>
+    <li><em>“Kiban haba gampong?”</em>: pertanyaan pembuka menanyakan kabar kampung dan keluarga.</li>
+    <li><em>“Kupi si-glah pyoh si-sa’at”</em>: ajakan duduk meminum segelas kopi untuk meredakan ketegangan sebelum kembali berikhtiar.</li>
 </ul>
 
-<h2 class="editorial-chapter-title">VIII. Warisan Sejarah &amp; Situs Abadi: Jejak Kejayaan Silang Zaman</h2>
-<p>Bagi penikmat sejarah, menyusuri Pidie terasa seperti membuka lembaran babad kuno:</p>
+<h2 class="editorial-chapter-title">VIII. Warisan Sejarah &amp; Situs Bersejarah: Jejak Kejayaan Silang Zaman</h2>
+<p>Menyusuri Pidie terasa seperti membuka lembaran babad kuno:</p>
 <ul>
-    <li><strong>Masjid Po Teumeureuhom (Mila)</strong> — Didirikan oleh Sultan Alaidin Mansur Syah, masjid kayu beratap tumpang ini menyimpan ketenangan mistis dengan mata air kolam suci yang tak pernah surut.</li>
-    <li><strong>Benteng Kuta Asan (Sigli)</strong> — Dinding batu karang di muara pantai yang menjadi saksi ketangguhan barisan pertahanan rakyat Pidie menghadapi gempuran maritim akhir abad ke-19.</li>
-    <li><strong>Guha Tujoh (Laweung, Muara Tiga)</strong> — Gua alam perbukitan karst berkubah stalaktit megah dengan tujuh lorong alami yang di masa lampau menjadi tempat bertafakur para syekh sufi dan pos pertahanan gerilya.</li>
+    <li><strong>Masjid Po Teumeureuhom (Mila):</strong> didirikan oleh Sultan Alaidin Mansur Syah, masjid kayu beratap tumpang ini memiliki kolam kulah mata air alami yang tidak pernah surut.</li>
+    <li><strong>Benteng Kuta Asan (Sigli):</strong> dinding batu karang di muara pantai yang merekam ketangguhan barisan pertahanan rakyat Pidie menghadapi gempuran maritim akhir abad ke-19.</li>
+    <li><strong>Guha Tujoh (Laweung, Muara Tiga):</strong> gua alam perbukitan karst berkubah stalaktit dengan tujuh lorong alami yang di masa lampau menjadi tempat bertafakur para syekh sufi dan pos pertahanan gerilya.</li>
 </ul>
 
 <h2 class="editorial-chapter-title">IX. Pidie dari Masa ke Masa: Jalur Rel Kereta dan Kebangkitan Baru</h2>
-<p>Ingatan kolektif masyarakat Pidie tempo dulu juga terpatri kuat pada jalur kereta api uap <strong>Atjeh Tram (Atjeh Staatsspoorwegen / ASS)</strong>. Stasiun Kereta Api Sigli pada masa keemasannya adalah hub logistik tersibuk di pantai timur-utara Sumatra yang mengangkut kopi Tangse, emping melinjo, dan hasil laut menuju pelabuhan ekspor.</p>
-<p>Kini, Kabupaten Pidie menyongsong masa depan dengan kebanggaan baru: <strong>Kopi Robusta &amp; Arabika Tangse-Geumpang</strong> kini menjadi primadona komoditas spesialti di kafe-kafe urban Nusantara, sementara keajaiban alam geowisata ngarai <strong>Lingkok Kuwieng</strong> Padang Tiji dan arung jeram Krueng Geumpang mengundang penjelajah dunia menyelami keasrian alam tropis Sumatra.</p>
+<p>Ingatan kolektif masyarakat Pidie tempo dulu terpatri kuat pada jalur kereta api uap <strong>Atjeh Tram (Atjeh Staatsspoorwegen / ASS)</strong>. Stasiun Kereta Api Sigli pada masa keemasannya adalah pusat logistik tersibuk di pantai timur-utara Sumatra yang mengangkut kopi Tangse, emping melinjo, dan hasil laut menuju pelabuhan ekspor.</p>
+<p>Kini, Kabupaten Pidie mengembangkan komoditas baru: <strong>Kopi Robusta &amp; Arabika Tangse-Geumpang</strong> diminati di kafe-kafe urban Nusantara, sementara ngarai <strong>Lingkok Kuwieng</strong> Padang Tiji dan arung jeram Krueng Geumpang menarik wisatawan menjelajahi alam tropis Sumatra.</p>
 
 <blockquote class="editorial-pullquote">
-    <p>“Pidie bukan sekadar sebuah kabupaten di peta bumi. Ia adalah sebuah nyala api dalam dada: tentang keberanian merantau mengarungi samudra rezeki yang luas, ketulusan sujud di meunasah, dan kebanggaan tak terhingga untuk selalu pulang ke tanah Pedir.”</p>
+    <p>“Pidie adalah tanah kelahiran yang terus hidup di dada perantaunya: tentang keberanian mencari rezeki, ketulusan sujud di meunasah, dan keinginan untuk selalu pulang ke tanah Pedir.”</p>
 </blockquote>
 
 <div class="editorial-sources-box">
-    <h4>📚 Sumber Pustaka &amp; Rujukan Kredibel:</h4>
+    <h4>Sumber Pustaka &amp; Rujukan Kredibel:</h4>
     <ol>
         <li><strong>Pires, Tomé (1512–1515)</strong>. <em>The Suma Oriental of Tomé Pires: An Account of the East, from the Red Sea to Japan</em>. Diterjemahkan oleh Armando Cortesão. London: The Hakluyt Society.</li>
         <li><strong>Reid, Anthony (1988)</strong>. <em>Southeast Asia in the Age of Commerce, 1450–1680: Volume One: The Lands below the Winds</em>. New Haven: Yale University Press.</li>
@@ -218,7 +218,7 @@ func publishMasterEditorialStory(ctx context.Context, dbPool *pgxpool.Pool, admi
 `, imageURL)
 
 	idSummary := "Sebuah narasi editorial panjang tentang tanah lumbung pangan dan lada purba, filosofi merantau anak negeri, detak pasar rakyat, denyut spiritual dayah, hingga situs bersejarah yang tegak di antara deburan Selat Malaka dan kabut abadi Bukit Barisan."
-	idTitle := "Menyusuri Nafas Tanah Pedir: Merajut Ingatan, Saudagar, Ulama, dan Jejak Abadi di Jantung Pidie"
+	idTitle := "Menyusuri Napas Tanah Pedir: Ingatan Saudagar, Ulama, dan Jejak Sejarah di Jantung Pidie"
 
 	idBodyJSON, _ := json.Marshal(map[string]string{
 		"html":     idHTML,
