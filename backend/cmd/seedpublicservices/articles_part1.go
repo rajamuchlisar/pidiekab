@@ -1,4 +1,4 @@
-﻿package main
+package main
 
 func getArticles1to6() []ContentSeed {
 	return []ContentSeed{

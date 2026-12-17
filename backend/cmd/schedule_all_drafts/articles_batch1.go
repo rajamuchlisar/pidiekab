@@ -195,6 +195,7 @@ func getBatch1() []EditorialArticle {
   <li><strong>Rute Perjalanan:</strong> Terletak sekitar 28 kilometer di sebelah barat Kota Sigli, dapat dicapai dalam waktu 45 menit berkendara melalui rute simpang pasar Grong-Grong menuju arah barat Laweung dengan jalan aspal mulus.</li>
   <li><strong>Kewaspadaan Pasang Surut:</strong> Pengunjung disarankan berhati-hati saat berjalan di atas batuan karang yang licin akibat lumut basah, serta menghindari berenang di area tebing saat ombak pasang tinggi.</li>
   <li><strong>Dukungan Terhadap Nelayan Lokal:</strong> Membeli ikan segar langsung dari perahu nelayan setempat merupakan cara terbaik untuk menikmati komoditas laut kualitas terbaik sekaligus mendukung kemandirian ekonomi keluarga pesisir.</li>
+  <li><strong>Waktu Kunjungan Terbaik:</strong> Datanglah pada pukul 06.30 hingga 09.00 WIB untuk melihat pendaratan ikan segar, atau pukul 17.00 hingga 18.30 WIB untuk menikmati suasana senja di tepi tebing karang.</li>
 </ul>
 
 <p>Pantai Ujong Pi di Laweung memperlihatkan keragaman pesisir Kabupaten Pidie, tempat tebing karst dan aktivitas pelaut tradisional Aceh bertemu langsung dengan laut lepas.</p>

@@ -271,7 +271,7 @@ func getBatch2() []EditorialArticle {
 <h2>Khasiat Alami dan Filosofi Kesehatan Tradisional</h2>
 <p>Bagi masyarakat Pidie, mengonsumsi Lincah Busu memberi kesegaran di tengah teriknya siang hari tropis sekaligus manfaat kesehatan. Berdasarkan kearifan pengobatan tradisional Aceh, kandungan tanin tinggi dari buah rumbia muda dan pisang batu dipercaya membantu menjaga kesehatan pencernaan, meredakan sakit perut, serta memulihkan stamina tubuh.</p>
 
-<p>Lincah Busu mencerminkan kekayaan botani dan ketajaman rasa para leluhur Pidie dalam sajian rakyat yang bersahaja.</p>
+<p>Lincah Busu mencerminkan kekayaan botani dan ketajaman rasa para leluhur Pidie dalam sajian rakyat yang bersahaja. Pelancong yang melintas di kawasan Kecamatan Mutiara dan Pasar Beureunuen biasanya dapat menemukan penjaja Lincah Busu mulai pukul 11.00 WIB hingga sore hari, terutama saat cuaca cerah.</p>
 `,
 			ENTitle:    "Lincah Busu: The Authentic Traditional Fruit Salad of Busu Settlement",
 			ENSlug:     "lincah-busu-authentic-fruit-salad-busu-settlement",
