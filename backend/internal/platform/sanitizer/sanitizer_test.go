@@ -157,4 +157,13 @@ func TestSanitizeHTML_PreservesSafeContent(t *testing.T) {
 	if strings.Contains(cleaned, `href="/id/tentang-pidie/" rel="nofollow`) {
 		t.Errorf("local link should not have rel=nofollow, got %q", cleaned)
 	}
+
+	// Verify owner-whitelisted domain rajamuchlisar.my.id remains dofollow (no nofollow)
+	ownerCleaned := sanitizer.SanitizeHTML(`<p>Pemilik: <a href="https://www.rajamuchlisar.my.id/">Raja Muchlisar</a></p>`)
+	if strings.Contains(ownerCleaned, "nofollow") {
+		t.Errorf("owner domain rajamuchlisar.my.id should be dofollow (no nofollow), got %q", ownerCleaned)
+	}
+	if !strings.Contains(ownerCleaned, `rel="noopener" target="_blank"`) {
+		t.Errorf("owner domain should keep rel=noopener target=_blank, got %q", ownerCleaned)
+	}
 }

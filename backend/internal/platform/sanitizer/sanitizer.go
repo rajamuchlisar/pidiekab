@@ -238,8 +238,9 @@ func escapeAttr(val string) string {
 }
 
 func enforceSafeLinkAttrs(attrs string) string {
-	// Check if this is an external link
+	// Check if this is an external link and whether it is an owner-whitelisted dofollow domain
 	isExternal := false
+	isOwnerDofollow := false
 	hrefMatches := hrefAttrRegex.FindStringSubmatch(attrs)
 	if len(hrefMatches) > 1 {
 		val := extractAttrValue(hrefMatches[0])
@@ -247,6 +248,9 @@ func enforceSafeLinkAttrs(attrs string) string {
 		if strings.HasPrefix(lowVal, "http://") || strings.HasPrefix(lowVal, "https://") {
 			if !strings.Contains(lowVal, "pidiekab.web.id") && !strings.Contains(lowVal, "localhost") {
 				isExternal = true
+				if strings.Contains(lowVal, "rajamuchlisar.my.id") {
+					isOwnerDofollow = true
+				}
 			}
 		}
 	}
@@ -258,6 +262,10 @@ func enforceSafeLinkAttrs(attrs string) string {
 	// Remove any existing rel and target attributes
 	attrs = relAttrRegex.ReplaceAllString(attrs, "")
 	attrs = targetAttrRegex.ReplaceAllString(attrs, "")
+
+	if isOwnerDofollow {
+		return strings.TrimSpace(attrs) + ` rel="noopener" target="_blank"`
+	}
 
 	return strings.TrimSpace(attrs) + ` rel="nofollow noopener noreferrer" target="_blank"`
 }
