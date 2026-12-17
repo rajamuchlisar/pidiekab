@@ -136,8 +136,19 @@ func main() {
 			SELECT content_id FROM content_translations WHERE locale = 'id' AND slug = $1 LIMIT 1
 		`, art.IDSlug).Scan(&existingID)
 		if err == nil && existingID > 0 {
+			idBodyJSON, _ := json.Marshal(map[string]any{"html": art.IDBodyHTML, "markdown": art.IDBodyHTML})
+			_, updErr := pool.Exec(ctx, `
+				UPDATE content_translations
+				SET title = $2, summary = $3, body = $4, seo_title = $5, seo_description = $6,
+				    search_vector = setweight(to_tsvector('simple', COALESCE($2, '')), 'A') || setweight(to_tsvector('simple', COALESCE($3, '')), 'B'),
+				    updated_by = $7, updated_at = NOW()
+				WHERE content_id = $1 AND locale = 'id'
+			`, existingID, art.IDTitle, art.IDSummary, idBodyJSON, art.IDSEOTitle, art.IDSEODesc, adminID)
+			if updErr != nil {
+				log.Fatalf("failed to update existing ID translation for #%d: %v", existingID, updErr)
+			}
 			skipped++
-			fmt.Printf(" [=] Skipped existing slug: %s (Content #%d)\n", art.IDSlug, existingID)
+			fmt.Printf(" [=] Updated existing slug: %s (Content #%d)\n", art.IDSlug, existingID)
 			continue
 		}
 
