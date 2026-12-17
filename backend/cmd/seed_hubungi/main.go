@@ -25,7 +25,7 @@ func main() {
 	defer pool.Close()
 
 	var adminID int64
-	if err := pool.QueryRow(ctx, `SELECT id FROM admin_users ORDER BY id ASC LIMIT 1`).Scan(&adminID); err != nil {
+	if err := pool.QueryRow(ctx, `SELECT id FROM admins ORDER BY id ASC LIMIT 1`).Scan(&adminID); err != nil {
 		log.Fatalf("failed to find admin user: %v", err)
 	}
 
